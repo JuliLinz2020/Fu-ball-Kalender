@@ -1084,32 +1084,39 @@ UID:b75bc9a2@fussball-kalender.julian
 DTSTAMP:20260711T120102Z
 DTSTART:20261128T163000Z
 DTEND:20261128T183000Z
-SUMMARY:FC Blau-Weiß Linz – SK Sturm Graz II
+SUMMARY:FC Blau-Weiß Linz – SK Sturm Graz II (2:1)
 LOCATION:Hofmann Personal Stadion
 DESCRIPTION:Blau-Weiß Linz – 2. Liga. Quelle: offizieller Vereinsspielpl
- an.
+ an.\nEndstand: 2:1. Ergebnisquelle: https://blauweiss-linz.at/news/knapper
+ -heimsieg-gegen-sturm-ii/ (geprüft am 29.11.2026).
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 TRIGGER:-PT15M
 ACTION:DISPLAY
 DESCRIPTION:FC Blau-Weiß Linz – SK Sturm Graz II
 END:VALARM
+SEQUENCE:1
+LAST-MODIFIED:20261129T074558Z
 END:VEVENT
 BEGIN:VEVENT
 UID:c5f6947f@fussball-kalender.julian
 DTSTAMP:20260912T084334Z
 DTSTART:20261128T143000Z
 DTEND:20261128T163000Z
-SUMMARY:Hamburger SV – FC Bayern München
+SUMMARY:Hamburger SV – FC Bayern München (0:0)
 LOCATION:Volksparkstadion
 DESCRIPTION:FC Bayern München – Bundesliga. Quelle: offizieller Vereinss
- pielplan.
+ pielplan.\nEndstand: 0:0. Ergebnisquelle: https://www.bundesliga.com/de/bu
+ ndesliga/news/hamburger-sv-fc-bayern-muenchen-spieltag-11-spielbericht-hig
+ hlights-40181 (geprüft am 29.11.2026).
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 TRIGGER:-PT15M
 ACTION:DISPLAY
 DESCRIPTION:Hamburger SV – FC Bayern München
 END:VALARM
+SEQUENCE:1
+LAST-MODIFIED:20261129T074558Z
 END:VEVENT
 BEGIN:VEVENT
 UID:9e8af2f7@fussball-kalender.julian
