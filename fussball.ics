@@ -1123,15 +1123,19 @@ UID:9e8af2f7@fussball-kalender.julian
 DTSTAMP:20260905T084016Z
 DTSTART:20261129T160000Z
 DTEND:20261129T180000Z
-SUMMARY:FC Red Bull Salzburg – LASK
+SUMMARY:FC Red Bull Salzburg – LASK (1:1)
 LOCATION:Red Bull Arena
-DESCRIPTION:LASK – Bundesliga. Quelle: offizieller Vereinsspielplan.
+DESCRIPTION:LASK – Bundesliga. Quelle: offizieller Vereinsspielplan.\nEnd
+ stand: 1:1. Ergebnisquelle: https://www.bundesliga.at/de/spielbericht/sais
+ on-2026-2027/56739/matchcenter (geprüft am 30.11.2026).
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 TRIGGER:-PT15M
 ACTION:DISPLAY
 DESCRIPTION:FC Red Bull Salzburg – LASK
 END:VALARM
+SEQUENCE:1
+LAST-MODIFIED:20261130T073940Z
 END:VEVENT
 BEGIN:VEVENT
 UID:55bb689b@fussball-kalender.julian
