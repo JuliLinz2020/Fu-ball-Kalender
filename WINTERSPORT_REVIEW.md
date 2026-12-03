@@ -1,3 +1,31 @@
+# Wintersportkalender – geprüfter Stand 03.12.2026
+
+Aktuell **418 Einträge**, alle 417 bisherigen UIDs erhalten. Zwölf bestehende VEVENT-Blöcke aktualisiert, 405 unverändert, eine bestätigte neue Lahti-Qualifikation ergänzt. Bestehende Abo-URL unverändert.
+
+## Prüfung 03.12.2026
+
+- FIS AL/WC, AL/WSC, JP/WC und JP/WSC erneut vollständig abgerufen. Match nach Datum, Geschlecht, Disziplin; vorherige IDs erhalten. Zweite alpine Durchgänge anhand expliziter Run-2-Angaben kontrolliert.
+- WICHTIG: FIS-ICS verwendet STATUS:FREE selbst bei abgesagten Rennen. Die Absage steht in DESCRIPTION:Cancelled und auf der FIS-Ereignisseite. Daher auch DESCRIPTION und offizielle Ereignisseite prüfen, nicht nur STATUS.
+- Tremblant 05./06.12.2026: beide Damen-Riesenslaloms durch FIS explizit abgesagt. Beide Haupttermine UND ihre bestehenden zweiten Durchgänge mit STATUS:CANCELLED und Titel ABGESAGT markiert; sämtliche vier UIDs erhalten, SEQUENCE erhöht. Kein Ersatzrennen erfunden.
+- Copper Mountain Herren-Super-G 28.11.2026: FIS AL131697 explizit Cancelled. Bestehenden Termin ebenfalls abgesagt markiert und letzte FIS-Planzeit 20:30 MEZ notiert; keine tatsächlich erfolgte Startzeit behauptet.
+- Vier vorhandene Wisła-Qualifikationen konkretisiert: Damen 04.12. 14:15, Herren 04.12. 18:00, Damen 05.12. 11:15, Herren 06.12. 14:00, jeweils MEZ. Quelle offizieller PZN-Veranstaltungszeitplan, Datum/Bewerbsart durch FIS bestätigt. IDs fis-JP7821, fis-JP7804, fis-JP8014, fis-JP8015 jeweils @julian-wintersport erhalten. Keine unbestätigten Endzeiten.
+- Zusätzliche Damen-Qualifikation Lahti am 12.02.2027 laut neuem FIS-Eintrag JP8046 ergänzt, UID fis-JP8046@julian-wintersport. Startzeit noch offen; transparenter ganztägiger Marker.
+- Nachträgliche FIS-Zeitkorrekturen: Killington Damen-Slalom 29.11. erster Lauf 17:00 statt 16:30 MEZ, zweiter Lauf 20:00 statt 19:30 MEZ. Ruka Herren-Qualifikation 29.11. 13:15 statt 12:45 MEZ. Aktuelle FIS-UTC- und explizite Run-/Round-loc-Angaben verwendet; keine Intervalle geschätzt.
+- Åre 13.03.2027 weiterhin Konflikt: FIS 09:30, bisheriges Veranstalterprogramm 10:00. Vorläufige 10:00 unverändert.
+- IBU-Detail-API weiterhin HTTP 401 Unauthorized bei Events/Competitions. Öffentliche Seite enthält jetzt Hochfilzen: sechs Rennen 04.–06.12. mit Startzeiten erfolgreich gegen bestehenden Kalender geprüft, keine Abweichung. Keine erneute vollständige Prüfung aller 70 Biathlon-Rennstartzeiten behaupten; übrige Einträge unverändert erhalten. Elf Veranstaltungsblöcke aus öffentlicher Seitendarstellung verfügbar.
+- Generator nicht ungeprüft über Live-Kalender schreiben: würde handgeprüfte Absagen und Zeitkorrekturen teilweise zurücksetzen. Alle Absagemeldungen bei zukünftigen Änderungen erhalten, solange kein offiziell bestätigter Ersatztermin für denselben Bewerb vorliegt.
+
+Primärquellen:
+- https://www.fis-ski.com/DB/general/event-details.html?eventid=62810&sectorcode=AL (beide Tremblant-Rennen ausdrücklich Cancelled)
+- https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=131697
+- https://ing.pzn.pl/skoki-narciarskie/aktualnosci/wisla-szykuje-sie-na-puchar-swiata-za-miesiac-wielkie-swieto-skokow-narciarskich
+- https://www.fis-ski.com/DB/general/results.html?sectorcode=JP&raceid=8046
+- https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=131584
+- https://www.fis-ski.com/DB/general/results.html?sectorcode=JP&raceid=8044
+- https://www.biathlonworld.com/calendar (öffentliche Wettbewerbsdaten Hochfilzen)
+
+---
+
 # Wintersportkalender – geprüfter Stand 26.11.2026
 
 Aktuell **417 Einträge**. Alle 415 bisherigen UIDs erhalten; 408 bestehende VEVENT-Blöcke unverändert, sieben gezielt aktualisiert und zwei bestätigt neue Qualifikationen ergänzt. Abo-Adresse unverändert.
