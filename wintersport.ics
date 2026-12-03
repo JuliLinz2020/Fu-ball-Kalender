@@ -309,18 +309,20 @@ URL:https://calovo.de/f/sportschau/biathlon
 END:VEVENT
 BEGIN:VEVENT
 UID:437aae0aac05829ea8590fbe6f83@julian-wintersport
-DTSTAMP:20261024T081731Z
-DTSTART;TZID=Europe/Berlin:20261128T194500
-DTEND;TZID=Europe/Berlin:20261128T214500
-STATUS:CONFIRMED
-SEQUENCE:264
+DTSTAMP:20261203T075436Z
+DTSTART;TZID=Europe/Berlin:20261128T203000
+STATUS:CANCELLED
+SEQUENCE:265
 LOCATION:East Village\, Copper Mountain\, CO\, USA
-SUMMARY:Ski Alpin Copper Mountain Super-G (Männer)
+SUMMARY:ABGESAGT – Ski Alpin Copper Mountain Super-G (Männer)
 CATEGORIES:Ski alpin
 TRANSP:TRANSPARENT
-DESCRIPTION:Eigener gemeinsamer Wintersportkalender. Terminbasis: Sportscha
- u / calovo. Änderungen vorbehalten.
-URL:https://calovo.de/f/sportschau/ski-alpin
+DESCRIPTION:Herren-Super-G Copper Mountain am 28.11.2026 laut FIS abgesagt.
+  Letzte FIS-Planzeit 20:30 MEZ\; keine tatsächlich erfolgte Startzeit. Na
+ chgetragen 03.12.2026. UID als Absagemeldung erhalten.
+URL:https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=13
+ 1697
+LAST-MODIFIED:20261203T075436Z
 END:VEVENT
 BEGIN:VEVENT
 UID:7ef3faef4538a32de5b129954cef@julian-wintersport
@@ -419,18 +421,19 @@ LAST-MODIFIED:20261126T074017Z
 END:VEVENT
 BEGIN:VEVENT
 UID:2a5b16ee64d38f7decafc396254c@julian-wintersport
-DTSTAMP:20261024T081731Z
-DTSTART;TZID=Europe/Berlin:20261129T163000
-DTEND;TZID=Europe/Berlin:20261129T183000
+DTSTAMP:20261203T075436Z
+DTSTART;TZID=Europe/Berlin:20261129T170000
 STATUS:CONFIRMED
-SEQUENCE:264
+SEQUENCE:265
 LOCATION:Superstar\, Killington\, VT\, USA
 SUMMARY:Ski Alpin Killington Slalom (Frauen)
 CATEGORIES:Ski alpin
 TRANSP:TRANSPARENT
-DESCRIPTION:Eigener gemeinsamer Wintersportkalender. Terminbasis: Sportscha
- u / calovo. Änderungen vorbehalten.
-URL:https://calovo.de/f/sportschau/ski-alpin
+DESCRIPTION:Nachträgliche Zeitkorrektur laut aktueller FIS-Datenbank\, gep
+ rüft 03.12.2026. Österreichische Zeit. Ende nicht bestätigt.
+URL:https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=13
+ 1584
+LAST-MODIFIED:20261203T075436Z
 END:VEVENT
 BEGIN:VEVENT
 UID:416adb845ab6b40186c95bbcb173@julian-wintersport
@@ -585,35 +588,39 @@ URL:https://calovo.de/f/sportschau/skispringen
 END:VEVENT
 BEGIN:VEVENT
 UID:fis-JP7804@julian-wintersport
-DTSTAMP:20261024T081731Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
+DTSTAMP:20261203T075436Z
+SEQUENCE:1
+DTSTART;TZID=Europe/Berlin:20261204T180000
 SUMMARY:Skispringen – Qualifikation Wisla (Herren)
 LOCATION:Wisla
 CATEGORIES:Skispringen
 TRANSP:TRANSPARENT
-STATUS:TENTATIVE
-DESCRIPTION:Terminquelle: FIS Weltcupkalender 2026/27. Startzeit noch nicht
-  bestätigt\; vorläufig ganztägig. Änderungen möglich.
-URL:https://www.fis-ski.com/DB/general/results.html?sectorcode=JP&raceid=78
- 04
+STATUS:CONFIRMED
+DESCRIPTION:Qualifikationszeit laut offiziellem Programm des polnischen Ski
+ verbands PZN. Datum/Bewerb durch FIS bestätigt. Geprüft 03.12.2026\; Ös
+ terreichische Zeit. Ende nicht bestätigt\, Änderungen möglich.
+URL:https://ing.pzn.pl/skoki-narciarskie/aktualnosci/wisla-szykuje-sie-na-p
+ uchar-swiata-za-miesiac-wielkie-swieto-skokow-narciarskich
+X-JULIAN-TIME-STATUS:OFFICIAL-SCHEDULE
+LAST-MODIFIED:20261203T075436Z
 END:VEVENT
 BEGIN:VEVENT
 UID:fis-JP7821@julian-wintersport
-DTSTAMP:20261024T081731Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
+DTSTAMP:20261203T075436Z
+SEQUENCE:1
+DTSTART;TZID=Europe/Berlin:20261204T141500
 SUMMARY:Skispringen – Qualifikation Wisla (Damen)
 LOCATION:Wisla
 CATEGORIES:Skispringen
 TRANSP:TRANSPARENT
-STATUS:TENTATIVE
-DESCRIPTION:Terminquelle: FIS Weltcupkalender 2026/27. Startzeit noch nicht
-  bestätigt\; vorläufig ganztägig. Änderungen möglich.
-URL:https://www.fis-ski.com/DB/general/results.html?sectorcode=JP&raceid=78
- 21
+STATUS:CONFIRMED
+DESCRIPTION:Qualifikationszeit laut offiziellem Programm des polnischen Ski
+ verbands PZN. Datum/Bewerb durch FIS bestätigt. Geprüft 03.12.2026\; Ös
+ terreichische Zeit. Ende nicht bestätigt\, Änderungen möglich.
+URL:https://ing.pzn.pl/skoki-narciarskie/aktualnosci/wisla-szykuje-sie-na-p
+ uchar-swiata-za-miesiac-wielkie-swieto-skokow-narciarskich
+X-JULIAN-TIME-STATUS:OFFICIAL-SCHEDULE
+LAST-MODIFIED:20261203T075436Z
 END:VEVENT
 BEGIN:VEVENT
 UID:31c89c969ffde7b2e09f68e46c1f@julian-wintersport
@@ -663,18 +670,21 @@ URL:https://calovo.de/f/sportschau/biathlon
 END:VEVENT
 BEGIN:VEVENT
 UID:b27ab2be7b7b3aa131b0c35d48d7@julian-wintersport
-DTSTAMP:20261024T081731Z
+DTSTAMP:20261203T075436Z
 DTSTART;TZID=Europe/Berlin:20261205T170000
 DTEND;TZID=Europe/Berlin:20261205T190000
-STATUS:CONFIRMED
-SEQUENCE:264
+STATUS:CANCELLED
+SEQUENCE:265
 LOCATION:Tremblant Resort\, Kanada
-SUMMARY:Ski Alpin Tremblant Riesenslalom (Frauen)
+SUMMARY:ABGESAGT – Ski Alpin Tremblant Riesenslalom (Frauen)
 CATEGORIES:Ski alpin
 TRANSP:TRANSPARENT
-DESCRIPTION:Eigener gemeinsamer Wintersportkalender. Terminbasis: Sportscha
- u / calovo. Änderungen vorbehalten.
-URL:https://calovo.de/f/sportschau/ski-alpin
+DESCRIPTION:Tremblant-Riesenslalom am 05./06.12.2026 laut FIS abgesagt. Abs
+ age gilt auch für den zweiten Durchgang. Geprüft 03.12.2026. UID als Abs
+ agemeldung erhalten\; kein bestätigter Ersatztermin veröffentlicht.
+URL:https://www.fis-ski.com/DB/general/event-details.html?eventid=62810&sec
+ torcode=AL
+LAST-MODIFIED:20261203T075436Z
 END:VEVENT
 BEGIN:VEVENT
 UID:ce85a21142a4bc3c824ef29d8b41@julian-wintersport
@@ -708,19 +718,21 @@ URL:https://calovo.de/f/sportschau/biathlon
 END:VEVENT
 BEGIN:VEVENT
 UID:fis-JP8014@julian-wintersport
-DTSTAMP:20261024T081731Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261206
+DTSTAMP:20261203T075436Z
+SEQUENCE:1
+DTSTART;TZID=Europe/Berlin:20261205T111500
 SUMMARY:Skispringen – Qualifikation Wisla (Damen)
 LOCATION:Wisla
 CATEGORIES:Skispringen
 TRANSP:TRANSPARENT
-STATUS:TENTATIVE
-DESCRIPTION:Terminquelle: FIS Weltcupkalender 2026/27. Startzeit noch nicht
-  bestätigt\; vorläufig ganztägig. Änderungen möglich.
-URL:https://www.fis-ski.com/DB/general/results.html?sectorcode=JP&raceid=80
- 14
+STATUS:CONFIRMED
+DESCRIPTION:Qualifikationszeit laut offiziellem Programm des polnischen Ski
+ verbands PZN. Datum/Bewerb durch FIS bestätigt. Geprüft 03.12.2026\; Ös
+ terreichische Zeit. Ende nicht bestätigt\, Änderungen möglich.
+URL:https://ing.pzn.pl/skoki-narciarskie/aktualnosci/wisla-szykuje-sie-na-p
+ uchar-swiata-za-miesiac-wielkie-swieto-skokow-narciarskich
+X-JULIAN-TIME-STATUS:OFFICIAL-SCHEDULE
+LAST-MODIFIED:20261203T075436Z
 END:VEVENT
 BEGIN:VEVENT
 UID:2b310137b96d7e0f585753fe12a4@julian-wintersport
@@ -739,18 +751,21 @@ URL:https://calovo.de/f/sportschau/ski-alpin
 END:VEVENT
 BEGIN:VEVENT
 UID:58fa9338bc41ad7d7964dbb9281e@julian-wintersport
-DTSTAMP:20261024T081731Z
+DTSTAMP:20261203T075436Z
 DTSTART;TZID=Europe/Berlin:20261206T163000
 DTEND;TZID=Europe/Berlin:20261206T183000
-STATUS:CONFIRMED
-SEQUENCE:264
+STATUS:CANCELLED
+SEQUENCE:265
 LOCATION:Tremblant Resort\, Kanada
-SUMMARY:Ski Alpin Tremblant Riesenslalom (Frauen)
+SUMMARY:ABGESAGT – Ski Alpin Tremblant Riesenslalom (Frauen)
 CATEGORIES:Ski alpin
 TRANSP:TRANSPARENT
-DESCRIPTION:Eigener gemeinsamer Wintersportkalender. Terminbasis: Sportscha
- u / calovo. Änderungen vorbehalten.
-URL:https://calovo.de/f/sportschau/ski-alpin
+DESCRIPTION:Tremblant-Riesenslalom am 05./06.12.2026 laut FIS abgesagt. Abs
+ age gilt auch für den zweiten Durchgang. Geprüft 03.12.2026. UID als Abs
+ agemeldung erhalten\; kein bestätigter Ersatztermin veröffentlicht.
+URL:https://www.fis-ski.com/DB/general/event-details.html?eventid=62810&sec
+ torcode=AL
+LAST-MODIFIED:20261203T075436Z
 END:VEVENT
 BEGIN:VEVENT
 UID:5d89c32ee6ff6091c9677b610ad4@julian-wintersport
@@ -799,19 +814,21 @@ URL:https://calovo.de/f/sportschau/biathlon
 END:VEVENT
 BEGIN:VEVENT
 UID:fis-JP8015@julian-wintersport
-DTSTAMP:20261024T081731Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
+DTSTAMP:20261203T075436Z
+SEQUENCE:1
+DTSTART;TZID=Europe/Berlin:20261206T140000
 SUMMARY:Skispringen – Qualifikation Wisla (Herren)
 LOCATION:Wisla
 CATEGORIES:Skispringen
 TRANSP:TRANSPARENT
-STATUS:TENTATIVE
-DESCRIPTION:Terminquelle: FIS Weltcupkalender 2026/27. Startzeit noch nicht
-  bestätigt\; vorläufig ganztägig. Änderungen möglich.
-URL:https://www.fis-ski.com/DB/general/results.html?sectorcode=JP&raceid=80
- 15
+STATUS:CONFIRMED
+DESCRIPTION:Qualifikationszeit laut offiziellem Programm des polnischen Ski
+ verbands PZN. Datum/Bewerb durch FIS bestätigt. Geprüft 03.12.2026\; Ös
+ terreichische Zeit. Ende nicht bestätigt\, Änderungen möglich.
+URL:https://ing.pzn.pl/skoki-narciarskie/aktualnosci/wisla-szykuje-sie-na-p
+ uchar-swiata-za-miesiac-wielkie-swieto-skokow-narciarskich
+X-JULIAN-TIME-STATUS:OFFICIAL-SCHEDULE
+LAST-MODIFIED:20261203T075436Z
 END:VEVENT
 BEGIN:VEVENT
 UID:1db63cf8721e971bfb528eab80f1@julian-wintersport
@@ -4698,22 +4715,22 @@ URL:https://calovo.de/f/sportschau/skispringen
 END:VEVENT
 BEGIN:VEVENT
 UID:3ccc2e739e319f7670edb2e88480@julian-wintersport
-DTSTAMP:20261119T074128Z
-SEQUENCE:3
+DTSTAMP:20261203T075436Z
+SEQUENCE:4
 RELATED-TO;RELTYPE=PARENT:2a5b16ee64d38f7decafc396254c@julian-wintersport
 X-JULIAN-PHASE:SECOND-RUN
 CATEGORIES:Ski alpin
 TRANSP:TRANSPARENT
 LOCATION:Superstar\, Killington\, VT\, USA
-DTSTART;TZID=Europe/Berlin:20261129T193000
+DTSTART;TZID=Europe/Berlin:20261129T200000
 STATUS:CONFIRMED
 X-JULIAN-TIME-STATUS:OFFICIAL-SCHEDULE
 SUMMARY:Ski Alpin Killington Slalom (Frauen) – 2. Durchgang
-DESCRIPTION:2. Lauf 19:30 MEZ (13:30 Ortszeit Killington).
- Laut Veranstalter und FIS-Datenbank. Geprueft 19.11.2026.
- Ende nicht bestaetigt. Wetterbedingte Aenderungen moeglich.
-URL:https://killington.com/the-killington-cup
- 7_v1_21-10-2026.pdf
+DESCRIPTION:Nachträgliche Zeitkorrektur laut aktueller FIS-Datenbank\, gep
+ rüft 03.12.2026. Österreichische Zeit. Ende nicht bestätigt.
+URL:https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=13
+ 1584
+LAST-MODIFIED:20261203T075436Z
 END:VEVENT
 BEGIN:VEVENT
 UID:8ca0aec1c65ce0e8ba1f1d92fd7d@julian-wintersport
@@ -4833,8 +4850,8 @@ URL:https://calovo.de/f/sportschau/skispringen
 END:VEVENT
 BEGIN:VEVENT
 UID:47e55fa91574ea3fbb0631972169@julian-wintersport
-DTSTAMP:20261025T154029Z
-SEQUENCE:2
+DTSTAMP:20261203T075436Z
+SEQUENCE:3
 RELATED-TO;RELTYPE=PARENT:b27ab2be7b7b3aa131b0c35d48d7@julian-wintersport
 X-JULIAN-PHASE:SECOND-RUN
 CATEGORIES:Ski alpin
@@ -4842,14 +4859,16 @@ TRANSP:TRANSPARENT
 LOCATION:Tremblant Resort\, Kanada
 DTSTART;TZID=Europe/Berlin:20261205T200000
 DTEND;TZID=Europe/Berlin:20261205T210000
-STATUS:CONFIRMED
+STATUS:CANCELLED
 X-JULIAN-TIME-STATUS:OFFICIAL-SCHEDULE
-SUMMARY:Ski Alpin Tremblant Riesenslalom (Frauen) – 2. Durchgang
-DESCRIPTION:Separater 2. Durchgang. Start laut offiziellem Zeitplan. Geprü
- ft am 25.10.2026. Änderungen durch Jury/Wetter möglich. Endzeit als Plan
- ungswert.
-URL:https://assets.fis-ski.com/f/252177/x/8399f37ec9/complett_finaldoc_26_2
- 7_v1_21-10-2026.pdf
+SUMMARY:ABGESAGT – Ski Alpin Tremblant Riesenslalom (Frauen) – 2. Durch
+ gang
+DESCRIPTION:Tremblant-Riesenslalom am 05./06.12.2026 laut FIS abgesagt. Abs
+ age gilt auch für den zweiten Durchgang. Geprüft 03.12.2026. UID als Abs
+ agemeldung erhalten\; kein bestätigter Ersatztermin veröffentlicht.
+URL:https://www.fis-ski.com/DB/general/event-details.html?eventid=62810&sec
+ torcode=AL
+LAST-MODIFIED:20261203T075436Z
 END:VEVENT
 BEGIN:VEVENT
 UID:f5a73997a33fe01fe2c2d40cba82@julian-wintersport
@@ -4901,8 +4920,8 @@ URL:https://calovo.de/f/sportschau/skispringen
 END:VEVENT
 BEGIN:VEVENT
 UID:9cd3bd171025e4eb6e3dcfbcb940@julian-wintersport
-DTSTAMP:20261025T154029Z
-SEQUENCE:2
+DTSTAMP:20261203T075436Z
+SEQUENCE:3
 RELATED-TO;RELTYPE=PARENT:58fa9338bc41ad7d7964dbb9281e@julian-wintersport
 X-JULIAN-PHASE:SECOND-RUN
 CATEGORIES:Ski alpin
@@ -4910,14 +4929,16 @@ TRANSP:TRANSPARENT
 LOCATION:Tremblant Resort\, Kanada
 DTSTART;TZID=Europe/Berlin:20261206T193000
 DTEND;TZID=Europe/Berlin:20261206T203000
-STATUS:CONFIRMED
+STATUS:CANCELLED
 X-JULIAN-TIME-STATUS:OFFICIAL-SCHEDULE
-SUMMARY:Ski Alpin Tremblant Riesenslalom (Frauen) – 2. Durchgang
-DESCRIPTION:Separater 2. Durchgang. Start laut offiziellem Zeitplan. Geprü
- ft am 25.10.2026. Änderungen durch Jury/Wetter möglich. Endzeit als Plan
- ungswert.
-URL:https://assets.fis-ski.com/f/252177/x/8399f37ec9/complett_finaldoc_26_2
- 7_v1_21-10-2026.pdf
+SUMMARY:ABGESAGT – Ski Alpin Tremblant Riesenslalom (Frauen) – 2. Durch
+ gang
+DESCRIPTION:Tremblant-Riesenslalom am 05./06.12.2026 laut FIS abgesagt. Abs
+ age gilt auch für den zweiten Durchgang. Geprüft 03.12.2026. UID als Abs
+ agemeldung erhalten\; kein bestätigter Ersatztermin veröffentlicht.
+URL:https://www.fis-ski.com/DB/general/event-details.html?eventid=62810&sec
+ torcode=AL
+LAST-MODIFIED:20261203T075436Z
 END:VEVENT
 BEGIN:VEVENT
 UID:b7c1ebd99dc6ea13005feec7c5cf@julian-wintersport
@@ -7325,19 +7346,20 @@ DESCRIPTION:Zusätzliche Herren-Qualifikation am 24.01.2027 laut neuem FIS-
 END:VEVENT
 BEGIN:VEVENT
 UID:fis-JP8044@julian-wintersport
-DTSTAMP:20261126T074017Z
-SEQUENCE:0
-DTSTART;TZID=Europe/Berlin:20261129T124500
+DTSTAMP:20261203T075436Z
+SEQUENCE:1
+DTSTART;TZID=Europe/Berlin:20261129T131500
 SUMMARY:Skispringen – Qualifikation Ruka (Herren)
 CATEGORIES:Skispringen
 LOCATION:Ruka\, Finnland
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-JULIAN-TIME-STATUS:OFFICIAL-SCHEDULE
-URL:https://rukanordic.com/en/schedule/
-DESCRIPTION:Zusätzliche Qualifikation laut neuem FIS-Datenbankeintrag JP80
- 44. Startzeit laut offiziellem Veranstalterprogramm\, geprüft 26.11.2026.
-  Österreichische Zeit. Ende nicht bestätigt\; Änderungen möglich.
+URL:https://www.fis-ski.com/DB/general/results.html?sectorcode=JP&raceid=80
+ 44
+DESCRIPTION:Nachträgliche Zeitkorrektur laut aktueller FIS-Datenbank\, gep
+ rüft 03.12.2026. Österreichische Zeit. Ende nicht bestätigt.
+LAST-MODIFIED:20261203T075436Z
 END:VEVENT
 BEGIN:VEVENT
 UID:fis-JP8045@julian-wintersport
@@ -7355,6 +7377,24 @@ URL:https://www.fraham.at/Skisprung-Weltcup_der_Damen_in_Hinzenbach_erstmal
 DESCRIPTION:Zusätzliche Qualifikation laut neuem FIS-Datenbankeintrag JP80
  45. Startzeit laut offiziellem Veranstalterprogramm\, geprüft 26.11.2026.
   Österreichische Zeit. Ende nicht bestätigt\; Änderungen möglich.
+END:VEVENT
+BEGIN:VEVENT
+UID:fis-JP8046@julian-wintersport
+DTSTAMP:20261203T075436Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:Skispringen – Qualifikation Lahti (Damen)
+CATEGORIES:Skispringen
+LOCATION:Lahti\, Finnland
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+X-JULIAN-TIME-STATUS:UNCONFIRMED
+URL:https://www.fis-ski.com/DB/general/results.html?sectorcode=JP&raceid=80
+ 46
+DESCRIPTION:Zusätzliche Damen-Qualifikation am 12.02.2027 laut neuem FIS-D
+ atenbankeintrag JP8046\, geprüft 03.12.2026. Startzeit noch offen\; trans
+ parenter ganztägiger Terminmarker.
 END:VEVENT
 END:VCALENDAR
 
