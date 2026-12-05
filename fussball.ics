@@ -1178,18 +1178,19 @@ UID:54d4c125@fussball-kalender.julian
 DTSTAMP:20261107T093740Z
 DTSTART:20261204T193000Z
 DTEND:20261204T213000Z
-SUMMARY:FC Bayern München – SC Paderborn 07
+SUMMARY:FC Bayern München – SC Paderborn 07 (1:0)
 LOCATION:Allianz Arena
 DESCRIPTION:FC Bayern München – Bundesliga. Quelle: offizieller Vereinss
- pielplan.
+ pielplan.\nEndstand: 1:0 (DFB-Datencenter) https://datencenter.dfb.de/date
+ ncenter/bundesliga/2026-2027/12/fc-bayern-muenchen-sc-paderborn-07-2419453
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 TRIGGER:-PT15M
 ACTION:DISPLAY
 DESCRIPTION:FC Bayern München – SC Paderborn 07
 END:VALARM
-SEQUENCE:1
-LAST-MODIFIED:20261107T093740Z
+SEQUENCE:2
+LAST-MODIFIED:20261205T074252Z
 END:VEVENT
 BEGIN:VEVENT
 UID:593b8c26@fussball-kalender.julian
