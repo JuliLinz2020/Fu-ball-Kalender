@@ -1142,16 +1142,20 @@ UID:55bb689b@fussball-kalender.julian
 DTSTAMP:20260711T120102Z
 DTSTART:20261205T163000Z
 DTEND:20261205T183000Z
-SUMMARY:FC Blau-Weiß Linz – Schwarz-Weiß Bregenz
+SUMMARY:FC Blau-Weiß Linz – Schwarz-Weiß Bregenz (3:0)
 LOCATION:Hofmann Personal Stadion
 DESCRIPTION:Blau-Weiß Linz – 2. Liga. Quelle: offizieller Vereinsspielpl
- an.
+ an.\nEndstand: 3:0. Ergebnisquelle: https://blauweiss-linz.at/news/achter-
+ heimsieg-im-achten-spiel-blau-weiss-bleibt-auch-gegen-bregenz-makellos/ (g
+ eprüft am 06.12.2026).
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 TRIGGER:-PT15M
 ACTION:DISPLAY
 DESCRIPTION:FC Blau-Weiß Linz – Schwarz-Weiß Bregenz
 END:VALARM
+SEQUENCE:1
+LAST-MODIFIED:20261206T072547Z
 END:VEVENT
 BEGIN:VEVENT
 UID:dfb-pokal-bayern-2026-r3@fussball-kalender.julian
@@ -1197,15 +1201,19 @@ UID:593b8c26@fussball-kalender.julian
 DTSTAMP:20260905T084016Z
 DTSTART:20261205T183000Z
 DTEND:20261205T203000Z
-SUMMARY:SK Rapid – LASK
+SUMMARY:SK Rapid – LASK (0:1)
 LOCATION:Allianz Stadion
-DESCRIPTION:LASK – Bundesliga. Quelle: offizieller Vereinsspielplan.
+DESCRIPTION:LASK – Bundesliga. Quelle: offizieller Vereinsspielplan.\nEnd
+ stand: 0:1. Ergebnisquelle: https://www.bundesliga.at/de/spielbericht/sais
+ on-2026-2027/56745/matchcenter (geprüft am 06.12.2026).
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 TRIGGER:-PT15M
 ACTION:DISPLAY
 DESCRIPTION:SK Rapid – LASK
 END:VALARM
+SEQUENCE:1
+LAST-MODIFIED:20261206T072547Z
 END:VEVENT
 BEGIN:VEVENT
 UID:b6875a5@fussball-kalender.julian
