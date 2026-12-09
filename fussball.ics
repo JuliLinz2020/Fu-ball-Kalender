@@ -2283,16 +2283,20 @@ UID:ucl-bayern-2026-md6@fussball-kalender.julian
 DTSTAMP:20260829T180109Z
 DTSTART:20261208T200000Z
 DTEND:20261208T220000Z
-SUMMARY:FC Bayern München – Slavia Prag
+SUMMARY:FC Bayern München – Slavia Prag (3:5)
 LOCATION:Allianz Arena
 DESCRIPTION:FC Bayern München – UEFA Champions League\, Ligaphase Spielt
- ag 6. Quelle: offizielle UEFA-/Vereinsspielpläne.
+ ag 6. Quelle: offizielle UEFA-/Vereinsspielpläne.\nEndstand: 3:5. Ergebni
+ squelle: https://fcbayern.com/en/news/matchreports/2026/12/match-report-ch
+ ampions-league-fc-bayern-v-slavia-prague-081226 (geprüft am 09.12.2026).
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 TRIGGER:-PT15M
 ACTION:DISPLAY
 DESCRIPTION:FC Bayern München – Slavia Prag
 END:VALARM
+SEQUENCE:1
+LAST-MODIFIED:20261209T070519Z
 END:VEVENT
 BEGIN:VEVENT
 UID:ucl-lask-2026-md6@fussball-kalender.julian
