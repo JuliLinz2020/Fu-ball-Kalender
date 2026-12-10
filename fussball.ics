@@ -2303,16 +2303,21 @@ UID:ucl-lask-2026-md6@fussball-kalender.julian
 DTSTAMP:20260829T180109Z
 DTSTART:20261209T200000Z
 DTEND:20261209T220000Z
-SUMMARY:LASK – Fenerbahçe
+SUMMARY:LASK – Fenerbahçe (2:2)
 LOCATION:Oberösterreich Arena
 DESCRIPTION:LASK – UEFA Champions League\, Ligaphase Spieltag 6. Quelle: 
- offizielle UEFA-/Vereinsspielpläne.
+ offizielle UEFA-/Vereinsspielpläne.\nEndstand: 2:2. Ergebnisquelle: https
+ ://www.uefa.com/uefachampionsleague/news/02a8-2176fa83582b-d99f0b27f405-10
+ 00--champions-league-league-phase-fixtures-and-results-by-team/ (geprüft 
+ am 10.12.2026).
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 TRIGGER:-PT15M
 ACTION:DISPLAY
 DESCRIPTION:LASK – Fenerbahçe
 END:VALARM
+SEQUENCE:1
+LAST-MODIFIED:20261210T071943Z
 END:VEVENT
 BEGIN:VEVENT
 UID:ucl-lask-2026-md7@fussball-kalender.julian
