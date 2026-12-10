@@ -1,3 +1,40 @@
+# Wintersportkalender – geprüfter Stand 10.12.2026
+
+Aktuell **420 Einträge**. Alle 418 bisherigen UIDs erhalten; 400 bestehende VEVENT-Blöcke unverändert, 18 gezielt aktualisiert und zwei bestätigte neue Termine ergänzt. Abo-Adresse unverändert.
+
+## Prüfung 10.12.2026
+
+- Veröffentlichte ICS, Generator und bisherige Prüfdokumentation zuerst frisch aus main gelesen. Generator nicht blind ausgeführt; die unten dokumentierten sekundären Dubletten-/UID-Probleme bestehen weiterhin.
+- Alle vier offiziellen FIS-Dateien frisch gelesen: AL/WC 84, AL/WSC 15, JP/WC 115, JP/WSC 11. Datum, Bewerb, Geschlecht, Ort, Startzeiten, explizite Run-2-/Round-2-Zeiten und Absagehinweise geprüft. FIS STATUS:FREE nicht als Absageindikator verwenden; maßgeblich sind explizite Cancelled-Hinweise und Veranstalterbestätigung.
+- Beaver Creek Herren-Abfahrt 03.12.2026: bestehende UID ae86d8cbda2b8b30df5b0b5bdae9@julian-wintersport als CANCELLED erhalten, Titel als abgesagt markiert. Letzte FIS-Planzeit nach Verzögerungen 21:00 MEZ; Beschreibung stellt ausdrücklich klar, dass dies keine tatsächlich erfolgte Startzeit ist. Bisherige geschätzte Endzeit entfernt.
+- Offiziell bestätigtes Nachholrennen Val Gardena / Gröden am **17.12.2026, 12:00 MEZ** ergänzt: UID fis-AL135921@julian-wintersport. Neuer FIS-Eintrag und aktuelles Saslong-Programm stimmen überein. Ältere FISI-Meldung mit 11:45 ist durch die aktuellen übereinstimmenden Angaben überholt. Abgesagten Originaltermin nicht löschen; Ersatz ist separat bezeichnet. Die Rennen am 18./19.12. bleiben bereits korrekt um 12:00 eingetragen.
+- Titisee-Neustadt: Damen-Qualifikation JP7824 von bisherigem Datumsmarker 12.12. auf **11.12.2026, 11:45 MEZ** verlegt, gleiche UID. Herren-Qualifikation JP7809 am **12.12., 10:00 MEZ** konkretisiert. Datum jeweils FIS, Uhrzeit aktuelles direkt abrufbares Veranstalterprogramm. Für zweite Durchgänge nennt der Veranstalter nur „anschließend“; keine Uhrzeit daraus erfunden.
+- Engelberg: bestehende Qualifikationen am **18.12. Damen 12:15 / Herren 17:00 MEZ** konkretisiert. Neue zusätzliche Damen-Qualifikation am **20.12., 12:00 MEZ** ergänzt, UID fis-JP8047@julian-wintersport (neuer FIS-Eintrag plus Veranstalterprogramm). Keine zweite Qualifikationsrunde erzeugt.
+- Engelberg Herren-Einzel am **20.12., 16:00 MEZ** statt unbekannter Uhrzeit. Vier vorhandene zweite Durchgänge nun durch direktes aktuelles Veranstalterprogramm bestätigt: 19.12. Damen 14:15–14:45, Herren 17:10–17:45; 20.12. Damen 14:30–15:05, Herren 17:10–17:45. Alte vorläufige Kennzeichen entfernt; Endzeiten nur übernommen, wo ausdrücklich im Programm genannt. Erste Runde Herren 20.12. laut Programm bis 16:50.
+- Acht nachträglich in FIS ausdrücklich publizierte zweite Durchgangszeiten mit bestehenden Kind-UIDs nachgetragen: Ruka Herren 28.11. 17:36 und 29.11. 15:26; Hinzenbach Damen 28.11. 14:25 und 29.11. 11:11; Wisła Damen 04.12. 16:43 und 05.12. 13:38; Wisła Herren 05.12. 17:07 und 06.12. 16:47, jeweils MEZ. Aus expliziten Round-1-/Round-2-Ortszeiten und FIS-UTC abgeleitet, keine pauschale Dauer. Keine geschätzten Endzeiten.
+- Bereits eingetragene Absagen Tremblant 05./06.12. sowie Copper Mountain 28.11. erhalten. Kein weiterer offiziell bestätigter Tremblant-Ersatz in den gelesenen Daten.
+- Åre Herren-GS 13.03.2027 weiterhin Quellenkonflikt: aktuelle FIS-Datenbank 09:30, aktuelles Veranstalterprogramm 10:00. Vorläufige 10:00 mit SOURCE-CONFLICT unverändert; zweiter Lauf 13:00.
+- IBU-Detail-API erneut für Events und alle elf Competitions-Blöcke geprüft: weiterhin **HTTP 401 Unauthorized**. Öffentliche IBU-Seite erfolgreich gelesen: alle elf Veranstaltungsblöcke ohne Termin-/Statusänderung; sechs aktuelle Rennen Le Grand-Bornand 10.–13.12. mit bestehenden Startzeiten identisch (UTC nach Europe/Vienna umgerechnet).
+- Zusätzlich offizieller IBU Guide 2026/27 frisch geladen. Alle 70 WC-/WM-Plantermine abgeglichen: 68 stimmen nach Datum, Geschlecht, Disziplin und CET-Zeit exakt überein. Guide vertauscht in Hochfilzen die Herren-Verfolgung und -Staffel am 05./06.12.; aktuelle Veranstalterseite sowie IBU-Rennbericht/Startliste bestätigen die bereits korrekte Kalenderfassung (05.12. 14:30 Verfolgung, 06.12. 14:15 Staffel). Diese beiden Kalendertermine deshalb unverändert. Guide ist Planungsquelle, kein Ersatz für die gesperrte laufende Detail-API; kein vollständiger aktueller Statusabgleich aller 70 Rennen behauptet.
+- Vor Veröffentlichung geprüft: 420 eindeutige UIDs, alle bisherigen erhalten, ausschließlich 18 beabsichtigte alte Blöcke geändert, zwei neue; Datumsformate, Reihenfolge von Beginn/Ende, Verknüpfungen und Faltung der geänderten Blöcke gültig. SEQUENCE der geänderten Termine erhöht. Unbekannte Zeiten bleiben transparente Datumsmarker.
+
+Primärquellen:
+- https://www.fis-ski.com/DB/services/public/icalendar-feed-fis-events.html?seasoncode=2027&sectorcode=AL&categorycode=WC (zusätzlich AL/WSC, JP/WC und JP/WSC)
+- https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=131702
+- https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=135921
+- https://www.saslong.org/en/news/detail/a-third-world-cup-race-added-to-the-val-gardena-programme/
+- https://www.weltcupskispringen.com/kaufland-fis-skisprung-weltcup-2026/zeitplan
+- https://www.weltcup-engelberg.ch/de/tickets-events/programm
+- https://www.fis-ski.com/DB/general/results.html?sectorcode=JP&raceid=8047
+- https://worldcupare.com/en/info-programme/
+- https://www.biathlonworld.com/calendar
+- https://downloads.ctfassets.net/cz0vl36hcq0x/1JJs1W4nZJco447YLkK9BD/8175a070533e9c9210241a24d9d499ee/IBU_Guide_2026_2027_-_BW.pdf (WSC S.83; WC S.87–105; Zeiten ausdrücklich CET)
+- https://www.biathlon-hochfilzen.at/wettkampfprogramm.html
+- https://www.biathlonworld.com/de/news/eric-perrot-wins-hochfilzen-26-mens-pursuit/7vyLRw1cAVXYrhOlwnOY2h
+- https://www.biathlonworld.com/startlist/BT2627SWRLCP02SMPU
+
+---
+
 # Wintersportkalender – geprüfter Stand 03.12.2026
 
 Aktuell **418 Einträge**, alle 417 bisherigen UIDs erhalten. Zwölf bestehende VEVENT-Blöcke aktualisiert, 405 unverändert, eine bestätigte neue Lahti-Qualifikation ergänzt. Bestehende Abo-URL unverändert.
