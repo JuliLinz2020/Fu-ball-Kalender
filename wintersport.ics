@@ -512,18 +512,22 @@ URL:https://calovo.de/f/sportschau/biathlon
 END:VEVENT
 BEGIN:VEVENT
 UID:ae86d8cbda2b8b30df5b0b5bdae9@julian-wintersport
-DTSTAMP:20261024T081731Z
-DTSTART;TZID=Europe/Berlin:20261203T190000
-DTEND;TZID=Europe/Berlin:20261203T210000
-STATUS:CONFIRMED
-SEQUENCE:264
+DTSTAMP:20261210T081139Z
+DTSTART;TZID=Europe/Berlin:20261203T210000
+STATUS:CANCELLED
+SEQUENCE:265
 LOCATION:Birds of Prey / Golden Eagle\, Beaver Creek\, CO\, USA
-SUMMARY:Ski Alpin Beaver Creek Abfahrt (Männer)
+SUMMARY:ABGESAGT – Ski Alpin Beaver Creek Abfahrt (Männer)
 CATEGORIES:Ski alpin
 TRANSP:TRANSPARENT
-DESCRIPTION:Eigener gemeinsamer Wintersportkalender. Terminbasis: Sportscha
- u / calovo. Änderungen vorbehalten.
-URL:https://calovo.de/f/sportschau/ski-alpin
+DESCRIPTION:Herren-Abfahrt Beaver Creek am 03.12.2026 laut FIS abgesagt. Le
+ tzte FIS-Planzeit nach Verschiebungen 21:00 MEZ\; keine tatsächlich erfol
+ gte Startzeit. Nachholrennen laut FIS AL135921 und Veranstalter Saslong am
+  17.12.2026 um 12:00 MEZ in Gröden\, separat eingetragen. Geprüft 10.12.
+ 2026\; ursprüngliche UID als Absagemeldung erhalten.
+URL:https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=13
+ 1702
+LAST-MODIFIED:20261210T081139Z
 END:VEVENT
 BEGIN:VEVENT
 UID:44ec67b6a903d580256b72a921a2@julian-wintersport
@@ -988,35 +992,41 @@ URL:https://calovo.de/f/sportschau/biathlon
 END:VEVENT
 BEGIN:VEVENT
 UID:fis-JP7809@julian-wintersport
-DTSTAMP:20261024T081731Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
+DTSTAMP:20261210T081139Z
+SEQUENCE:1
+DTSTART;TZID=Europe/Berlin:20261212T100000
 SUMMARY:Skispringen – Qualifikation Titisee-Neustadt (Herren)
 LOCATION:Titisee-Neustadt
 CATEGORIES:Skispringen
 TRANSP:TRANSPARENT
-STATUS:TENTATIVE
-DESCRIPTION:Terminquelle: FIS Weltcupkalender 2026/27. Startzeit noch nicht
-  bestätigt\; vorläufig ganztägig. Änderungen möglich.
-URL:https://www.fis-ski.com/DB/general/results.html?sectorcode=JP&raceid=78
- 09
+STATUS:CONFIRMED
+DESCRIPTION:Qualifikation laut aktuellem offiziellen Veranstalterzeitplan\;
+  FIS bestätigt Datum und Bewerb. Damen-Qualifikation auf den 11.12. vorve
+ rlegt. Ende nicht bestätigt. Geprüft 10.12.2026. Österreichische Zeit\;
+  Änderungen durch Jury/Wetter möglich.
+URL:https://www.weltcupskispringen.com/kaufland-fis-skisprung-weltcup-2026/
+ zeitplan
+X-JULIAN-TIME-STATUS:OFFICIAL-SCHEDULE
+LAST-MODIFIED:20261210T081139Z
 END:VEVENT
 BEGIN:VEVENT
 UID:fis-JP7824@julian-wintersport
-DTSTAMP:20261024T081731Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
+DTSTAMP:20261210T081139Z
+SEQUENCE:1
+DTSTART;TZID=Europe/Berlin:20261211T114500
 SUMMARY:Skispringen – Qualifikation Titisee-Neustadt (Damen)
 LOCATION:Titisee-Neustadt
 CATEGORIES:Skispringen
 TRANSP:TRANSPARENT
-STATUS:TENTATIVE
-DESCRIPTION:Terminquelle: FIS Weltcupkalender 2026/27. Startzeit noch nicht
-  bestätigt\; vorläufig ganztägig. Änderungen möglich.
-URL:https://www.fis-ski.com/DB/general/results.html?sectorcode=JP&raceid=78
- 24
+STATUS:CONFIRMED
+DESCRIPTION:Qualifikation laut aktuellem offiziellen Veranstalterzeitplan\;
+  FIS bestätigt Datum und Bewerb. Damen-Qualifikation auf den 11.12. vorve
+ rlegt. Ende nicht bestätigt. Geprüft 10.12.2026. Österreichische Zeit\;
+  Änderungen durch Jury/Wetter möglich.
+URL:https://www.weltcupskispringen.com/kaufland-fis-skisprung-weltcup-2026/
+ zeitplan
+X-JULIAN-TIME-STATUS:OFFICIAL-SCHEDULE
+LAST-MODIFIED:20261210T081139Z
 END:VEVENT
 BEGIN:VEVENT
 UID:1032f4cd5d6c5c982c28569fa8df@julian-wintersport
@@ -1143,35 +1153,37 @@ URL:https://calovo.de/f/sportschau/ski-alpin
 END:VEVENT
 BEGIN:VEVENT
 UID:fis-JP7812@julian-wintersport
-DTSTAMP:20261024T081731Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
+DTSTAMP:20261210T081139Z
+SEQUENCE:1
+DTSTART;TZID=Europe/Berlin:20261218T121500
 SUMMARY:Skispringen – Qualifikation Engelberg (Damen)
 LOCATION:Engelberg
 CATEGORIES:Skispringen
 TRANSP:TRANSPARENT
-STATUS:TENTATIVE
-DESCRIPTION:Terminquelle: FIS Weltcupkalender 2026/27. Startzeit noch nicht
-  bestätigt\; vorläufig ganztägig. Änderungen möglich.
-URL:https://www.fis-ski.com/DB/general/results.html?sectorcode=JP&raceid=78
- 12
+STATUS:CONFIRMED
+DESCRIPTION:Qualifikation laut aktuellem offiziellen Engelberger Programm. 
+ Datum/Bewerb durch FIS bestätigt. Ende nicht übernommen. Geprüft 10.12.
+ 2026. Österreichische Zeit\; Änderungen durch Jury/Wetter möglich.
+URL:https://www.weltcup-engelberg.ch/de/tickets-events/programm
+X-JULIAN-TIME-STATUS:OFFICIAL-SCHEDULE
+LAST-MODIFIED:20261210T081139Z
 END:VEVENT
 BEGIN:VEVENT
 UID:fis-JP7813@julian-wintersport
-DTSTAMP:20261024T081731Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
+DTSTAMP:20261210T081139Z
+SEQUENCE:1
+DTSTART;TZID=Europe/Berlin:20261218T170000
 SUMMARY:Skispringen – Qualifikation Engelberg (Herren)
 LOCATION:Engelberg
 CATEGORIES:Skispringen
 TRANSP:TRANSPARENT
-STATUS:TENTATIVE
-DESCRIPTION:Terminquelle: FIS Weltcupkalender 2026/27. Startzeit noch nicht
-  bestätigt\; vorläufig ganztägig. Änderungen möglich.
-URL:https://www.fis-ski.com/DB/general/results.html?sectorcode=JP&raceid=78
- 13
+STATUS:CONFIRMED
+DESCRIPTION:Qualifikation laut aktuellem offiziellen Engelberger Programm. 
+ Datum/Bewerb durch FIS bestätigt. Ende nicht übernommen. Geprüft 10.12.
+ 2026. Österreichische Zeit\; Änderungen durch Jury/Wetter möglich.
+URL:https://www.weltcup-engelberg.ch/de/tickets-events/programm
+X-JULIAN-TIME-STATUS:OFFICIAL-SCHEDULE
+LAST-MODIFIED:20261210T081139Z
 END:VEVENT
 BEGIN:VEVENT
 UID:5cc72e65595f4cef178072e8f5d9@julian-wintersport
@@ -1265,19 +1277,22 @@ URL:https://calovo.de/f/sportschau/ski-alpin
 END:VEVENT
 BEGIN:VEVENT
 UID:691a6970daabd9e4b316e80e8fa4@julian-wintersport
-DTSTAMP:20261024T081731Z
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
+DTSTAMP:20261210T081139Z
+DTSTART;TZID=Europe/Berlin:20261220T160000
+DTEND;TZID=Europe/Berlin:20261220T165000
 STATUS:CONFIRMED
-SEQUENCE:584
+SEQUENCE:585
 LOCATION:Groß-Titlis-Schanze HS 140\, Engelberg\, Schweiz
 SUMMARY:Skispringen Engelberg HS 140 Einzel (Männer)
 CATEGORIES:Skispringen
 TRANSP:TRANSPARENT
-DESCRIPTION:Eigener gemeinsamer Wintersportkalender. Terminbasis: Sportscha
- u / calovo. Änderungen vorbehalten. Startzeit noch nicht bestätigt\; des
- halb vorläufig ganztägig.
-URL:https://calovo.de/f/sportschau/skispringen
+DESCRIPTION:Herren-Einzel\, erster Durchgang laut aktuellem offiziellen Eng
+ elberger Programm. Ende dieses Durchgangs laut Programm 16:50. Zweiter Dur
+ chgang separat eingetragen. Geprüft 10.12.2026. Österreichische Zeit\; 
+ Änderungen durch Jury/Wetter möglich.
+URL:https://www.weltcup-engelberg.ch/de/tickets-events/programm
+X-JULIAN-TIME-STATUS:OFFICIAL-SCHEDULE
+LAST-MODIFIED:20261210T081139Z
 END:VEVENT
 BEGIN:VEVENT
 UID:800c91347fc27e1c57a26084443c@julian-wintersport
@@ -4647,27 +4662,25 @@ LAST-MODIFIED:20261126T074017Z
 END:VEVENT
 BEGIN:VEVENT
 UID:500114b8ea5ad64f625caa57532e@julian-wintersport
-DTSTAMP:20261025T153149Z
-SEQUENCE:1
+DTSTAMP:20261210T081139Z
+SEQUENCE:2
 RELATED-TO;RELTYPE=PARENT:e4f9bc5ac01519ae73a09da53e07@julian-wintersport
 X-JULIAN-PHASE:SECOND-RUN
 CATEGORIES:Skispringen
 TRANSP:TRANSPARENT
 LOCATION:Energie AG-Skisprung Arena HS 90\, Hinzenbach\, Österreich
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
-STATUS:TENTATIVE
-X-JULIAN-TIME-STATUS:UNCONFIRMED
-SUMMARY:Skispringen Hinzenbach HS 90 Einzel (Frauen) – 2. Durchgang – U
- hrzeit offen
-DESCRIPTION:Terminmarker\, kein ganztägiger Wettkampf. Startzeit des 2. Du
- rchgang noch nicht verifiziert\; Start nach dem ersten Durchgang gemäß o
- ffiziellem Ablauf und Wetter. Keine geschätzte Uhrzeit. Der Marker erhäl
- t nach Bekanntgabe der Zeit dieselbe UID. Datum/Ort wie beim Haupttermin\;
-  Änderungen möglich. Zweiter Wertungsdurchgang dieses Tages\; nicht auto
- matisch Finaldurchgang. Je nach Wettkampfformat sind weitere Durchgänge m
- öglich\; kein zweiter Qualifikationsdurchgang.
-URL:https://calovo.de/f/sportschau/skispringen
+DTSTART;TZID=Europe/Berlin:20261128T142500
+STATUS:CONFIRMED
+X-JULIAN-TIME-STATUS:OFFICIAL-SCHEDULE
+SUMMARY:Skispringen Hinzenbach HS 90 Einzel (Frauen) – 2. Durchgang
+DESCRIPTION:Nachträglich bestätigte Startzeit des zweiten Wertungsdurchga
+ ngs ausdrücklich laut Round 2 loc in der aktuellen FIS-Datenbank. Keine g
+ eschätzte Start-/Endzeit\; kein zweiter Qualifikationsdurchgang. Geprüft
+  10.12.2026. Österreichische Zeit\; Änderungen durch Jury/Wetter möglic
+ h.
+URL:https://www.fis-ski.com/DB/general/results.html?sectorcode=JP&raceid=78
+ 19
+LAST-MODIFIED:20261210T081139Z
 END:VEVENT
 BEGIN:VEVENT
 UID:857c22ca5a198fe9aede0387f9a1@julian-wintersport
@@ -4691,27 +4704,25 @@ URL:https://assets.fis-ski.com/f/252177/x/8399f37ec9/complett_finaldoc_26_2
 END:VEVENT
 BEGIN:VEVENT
 UID:b4a00732e2cb6ab5efd56821f4c2@julian-wintersport
-DTSTAMP:20261025T153149Z
-SEQUENCE:1
+DTSTAMP:20261210T081139Z
+SEQUENCE:2
 RELATED-TO;RELTYPE=PARENT:e3bb41c3ee252973a213d70e2a60@julian-wintersport
 X-JULIAN-PHASE:SECOND-RUN
 CATEGORIES:Skispringen
 TRANSP:TRANSPARENT
 LOCATION:Rukatunturi HS 142\, Finnland
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
-STATUS:TENTATIVE
-X-JULIAN-TIME-STATUS:UNCONFIRMED
-SUMMARY:Skispringen Ruka HS 142 Einzel (Männer) – 2. Durchgang – Uhrze
- it offen
-DESCRIPTION:Terminmarker\, kein ganztägiger Wettkampf. Startzeit des 2. Du
- rchgang noch nicht verifiziert\; Start nach dem ersten Durchgang gemäß o
- ffiziellem Ablauf und Wetter. Keine geschätzte Uhrzeit. Der Marker erhäl
- t nach Bekanntgabe der Zeit dieselbe UID. Datum/Ort wie beim Haupttermin\;
-  Änderungen möglich. Zweiter Wertungsdurchgang dieses Tages\; nicht auto
- matisch Finaldurchgang. Je nach Wettkampfformat sind weitere Durchgänge m
- öglich\; kein zweiter Qualifikationsdurchgang.
-URL:https://calovo.de/f/sportschau/skispringen
+DTSTART;TZID=Europe/Berlin:20261128T173600
+STATUS:CONFIRMED
+X-JULIAN-TIME-STATUS:OFFICIAL-SCHEDULE
+SUMMARY:Skispringen Ruka HS 142 Einzel (Männer) – 2. Durchgang
+DESCRIPTION:Nachträglich bestätigte Startzeit des zweiten Wertungsdurchga
+ ngs ausdrücklich laut Round 2 loc in der aktuellen FIS-Datenbank. Keine g
+ eschätzte Start-/Endzeit\; kein zweiter Qualifikationsdurchgang. Geprüft
+  10.12.2026. Österreichische Zeit\; Änderungen durch Jury/Wetter möglic
+ h.
+URL:https://www.fis-ski.com/DB/general/results.html?sectorcode=JP&raceid=78
+ 02
+LAST-MODIFIED:20261210T081139Z
 END:VEVENT
 BEGIN:VEVENT
 UID:3ccc2e739e319f7670edb2e88480@julian-wintersport
@@ -4754,99 +4765,91 @@ URL:https://assets.fis-ski.com/f/252177/x/8399f37ec9/complett_finaldoc_26_2
 END:VEVENT
 BEGIN:VEVENT
 UID:ab752f43e72f447c1faff02f5585@julian-wintersport
-DTSTAMP:20261025T153149Z
-SEQUENCE:1
+DTSTAMP:20261210T081139Z
+SEQUENCE:2
 RELATED-TO;RELTYPE=PARENT:b56c8183c30ead60de90c66449c0@julian-wintersport
 X-JULIAN-PHASE:SECOND-RUN
 CATEGORIES:Skispringen
 TRANSP:TRANSPARENT
 LOCATION:Rukatunturi HS 142\, Finnland
-DTSTART;VALUE=DATE:20261129
-DTEND;VALUE=DATE:20261130
-STATUS:TENTATIVE
-X-JULIAN-TIME-STATUS:UNCONFIRMED
-SUMMARY:Skispringen Ruka HS 142 Einzel (Männer) – 2. Durchgang – Uhrze
- it offen
-DESCRIPTION:Terminmarker\, kein ganztägiger Wettkampf. Startzeit des 2. Du
- rchgang noch nicht verifiziert\; Start nach dem ersten Durchgang gemäß o
- ffiziellem Ablauf und Wetter. Keine geschätzte Uhrzeit. Der Marker erhäl
- t nach Bekanntgabe der Zeit dieselbe UID. Datum/Ort wie beim Haupttermin\;
-  Änderungen möglich. Zweiter Wertungsdurchgang dieses Tages\; nicht auto
- matisch Finaldurchgang. Je nach Wettkampfformat sind weitere Durchgänge m
- öglich\; kein zweiter Qualifikationsdurchgang.
-URL:https://calovo.de/f/sportschau/skispringen
+DTSTART;TZID=Europe/Berlin:20261129T152600
+STATUS:CONFIRMED
+X-JULIAN-TIME-STATUS:OFFICIAL-SCHEDULE
+SUMMARY:Skispringen Ruka HS 142 Einzel (Männer) – 2. Durchgang
+DESCRIPTION:Nachträglich bestätigte Startzeit des zweiten Wertungsdurchga
+ ngs ausdrücklich laut Round 2 loc in der aktuellen FIS-Datenbank. Keine g
+ eschätzte Start-/Endzeit\; kein zweiter Qualifikationsdurchgang. Geprüft
+  10.12.2026. Österreichische Zeit\; Änderungen durch Jury/Wetter möglic
+ h.
+URL:https://www.fis-ski.com/DB/general/results.html?sectorcode=JP&raceid=78
+ 03
+LAST-MODIFIED:20261210T081139Z
 END:VEVENT
 BEGIN:VEVENT
 UID:e96821a6a230f78512f7b99ee73b@julian-wintersport
-DTSTAMP:20261025T153149Z
-SEQUENCE:1
+DTSTAMP:20261210T081139Z
+SEQUENCE:2
 RELATED-TO;RELTYPE=PARENT:6a232f0a70037087b8613d43f1aa@julian-wintersport
 X-JULIAN-PHASE:SECOND-RUN
 CATEGORIES:Skispringen
 TRANSP:TRANSPARENT
 LOCATION:Energie AG-Skisprung Arena HS 90\, Hinzenbach\, Österreich
-DTSTART;VALUE=DATE:20261129
-DTEND;VALUE=DATE:20261130
-STATUS:TENTATIVE
-X-JULIAN-TIME-STATUS:UNCONFIRMED
-SUMMARY:Skispringen Hinzenbach HS 90 Einzel (Frauen) – 2. Durchgang – U
- hrzeit offen
-DESCRIPTION:Terminmarker\, kein ganztägiger Wettkampf. Startzeit des 2. Du
- rchgang noch nicht verifiziert\; Start nach dem ersten Durchgang gemäß o
- ffiziellem Ablauf und Wetter. Keine geschätzte Uhrzeit. Der Marker erhäl
- t nach Bekanntgabe der Zeit dieselbe UID. Datum/Ort wie beim Haupttermin\;
-  Änderungen möglich. Zweiter Wertungsdurchgang dieses Tages\; nicht auto
- matisch Finaldurchgang. Je nach Wettkampfformat sind weitere Durchgänge m
- öglich\; kein zweiter Qualifikationsdurchgang.
-URL:https://calovo.de/f/sportschau/skispringen
+DTSTART;TZID=Europe/Berlin:20261129T111100
+STATUS:CONFIRMED
+X-JULIAN-TIME-STATUS:OFFICIAL-SCHEDULE
+SUMMARY:Skispringen Hinzenbach HS 90 Einzel (Frauen) – 2. Durchgang
+DESCRIPTION:Nachträglich bestätigte Startzeit des zweiten Wertungsdurchga
+ ngs ausdrücklich laut Round 2 loc in der aktuellen FIS-Datenbank. Keine g
+ eschätzte Start-/Endzeit\; kein zweiter Qualifikationsdurchgang. Geprüft
+  10.12.2026. Österreichische Zeit\; Änderungen durch Jury/Wetter möglic
+ h.
+URL:https://www.fis-ski.com/DB/general/results.html?sectorcode=JP&raceid=78
+ 20
+LAST-MODIFIED:20261210T081139Z
 END:VEVENT
 BEGIN:VEVENT
 UID:d7bab556eca3e243cb47605b5b38@julian-wintersport
-DTSTAMP:20261025T153149Z
-SEQUENCE:1
+DTSTAMP:20261210T081139Z
+SEQUENCE:2
 RELATED-TO;RELTYPE=PARENT:fec8112f81c62a7127b00b482dc9@julian-wintersport
 X-JULIAN-PHASE:SECOND-RUN
 CATEGORIES:Skispringen
 TRANSP:TRANSPARENT
 LOCATION:Adam-Malysz-Schanze HS 134\, Wisla\, Polen
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-STATUS:TENTATIVE
-X-JULIAN-TIME-STATUS:UNCONFIRMED
-SUMMARY:Skispringen Wisla HS 134 Einzel (Frauen) – 2. Durchgang – Uhrze
- it offen
-DESCRIPTION:Terminmarker\, kein ganztägiger Wettkampf. Startzeit des 2. Du
- rchgang noch nicht verifiziert\; Start nach dem ersten Durchgang gemäß o
- ffiziellem Ablauf und Wetter. Keine geschätzte Uhrzeit. Der Marker erhäl
- t nach Bekanntgabe der Zeit dieselbe UID. Datum/Ort wie beim Haupttermin\;
-  Änderungen möglich. Zweiter Wertungsdurchgang dieses Tages\; nicht auto
- matisch Finaldurchgang. Je nach Wettkampfformat sind weitere Durchgänge m
- öglich\; kein zweiter Qualifikationsdurchgang.
-URL:https://calovo.de/f/sportschau/skispringen
+DTSTART;TZID=Europe/Berlin:20261204T164300
+STATUS:CONFIRMED
+X-JULIAN-TIME-STATUS:OFFICIAL-SCHEDULE
+SUMMARY:Skispringen Wisla HS 134 Einzel (Frauen) – 2. Durchgang
+DESCRIPTION:Nachträglich bestätigte Startzeit des zweiten Wertungsdurchga
+ ngs ausdrücklich laut Round 2 loc in der aktuellen FIS-Datenbank. Keine g
+ eschätzte Start-/Endzeit\; kein zweiter Qualifikationsdurchgang. Geprüft
+  10.12.2026. Österreichische Zeit\; Änderungen durch Jury/Wetter möglic
+ h.
+URL:https://www.fis-ski.com/DB/general/results.html?sectorcode=JP&raceid=78
+ 22
+LAST-MODIFIED:20261210T081139Z
 END:VEVENT
 BEGIN:VEVENT
 UID:473aa69a4b3699c4afbd58dff42c@julian-wintersport
-DTSTAMP:20261025T153149Z
-SEQUENCE:1
+DTSTAMP:20261210T081139Z
+SEQUENCE:2
 RELATED-TO;RELTYPE=PARENT:ce85a21142a4bc3c824ef29d8b41@julian-wintersport
 X-JULIAN-PHASE:SECOND-RUN
 CATEGORIES:Skispringen
 TRANSP:TRANSPARENT
 LOCATION:Adam-Malysz-Schanze HS 134\, Wisla\, Polen
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261206
-STATUS:TENTATIVE
-X-JULIAN-TIME-STATUS:UNCONFIRMED
-SUMMARY:Skispringen Wisla HS 134 Einzel (Männer) – 2. Durchgang – Uhrz
- eit offen
-DESCRIPTION:Terminmarker\, kein ganztägiger Wettkampf. Startzeit des 2. Du
- rchgang noch nicht verifiziert\; Start nach dem ersten Durchgang gemäß o
- ffiziellem Ablauf und Wetter. Keine geschätzte Uhrzeit. Der Marker erhäl
- t nach Bekanntgabe der Zeit dieselbe UID. Datum/Ort wie beim Haupttermin\;
-  Änderungen möglich. Zweiter Wertungsdurchgang dieses Tages\; nicht auto
- matisch Finaldurchgang. Je nach Wettkampfformat sind weitere Durchgänge m
- öglich\; kein zweiter Qualifikationsdurchgang.
-URL:https://calovo.de/f/sportschau/skispringen
+DTSTART;TZID=Europe/Berlin:20261205T170700
+STATUS:CONFIRMED
+X-JULIAN-TIME-STATUS:OFFICIAL-SCHEDULE
+SUMMARY:Skispringen Wisla HS 134 Einzel (Männer) – 2. Durchgang
+DESCRIPTION:Nachträglich bestätigte Startzeit des zweiten Wertungsdurchga
+ ngs ausdrücklich laut Round 2 loc in der aktuellen FIS-Datenbank. Keine g
+ eschätzte Start-/Endzeit\; kein zweiter Qualifikationsdurchgang. Geprüft
+  10.12.2026. Österreichische Zeit\; Änderungen durch Jury/Wetter möglic
+ h.
+URL:https://www.fis-ski.com/DB/general/results.html?sectorcode=JP&raceid=78
+ 05
+LAST-MODIFIED:20261210T081139Z
 END:VEVENT
 BEGIN:VEVENT
 UID:47e55fa91574ea3fbb0631972169@julian-wintersport
@@ -4872,51 +4875,47 @@ LAST-MODIFIED:20261203T075436Z
 END:VEVENT
 BEGIN:VEVENT
 UID:f5a73997a33fe01fe2c2d40cba82@julian-wintersport
-DTSTAMP:20261025T153149Z
-SEQUENCE:1
+DTSTAMP:20261210T081139Z
+SEQUENCE:2
 RELATED-TO;RELTYPE=PARENT:31c89c969ffde7b2e09f68e46c1f@julian-wintersport
 X-JULIAN-PHASE:SECOND-RUN
 CATEGORIES:Skispringen
 TRANSP:TRANSPARENT
 LOCATION:Adam-Malysz-Schanze HS 134\, Wisla\, Polen
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261206
-STATUS:TENTATIVE
-X-JULIAN-TIME-STATUS:UNCONFIRMED
-SUMMARY:Skispringen Wisla HS 134 Einzel (Frauen) – 2. Durchgang – Uhrze
- it offen
-DESCRIPTION:Terminmarker\, kein ganztägiger Wettkampf. Startzeit des 2. Du
- rchgang noch nicht verifiziert\; Start nach dem ersten Durchgang gemäß o
- ffiziellem Ablauf und Wetter. Keine geschätzte Uhrzeit. Der Marker erhäl
- t nach Bekanntgabe der Zeit dieselbe UID. Datum/Ort wie beim Haupttermin\;
-  Änderungen möglich. Zweiter Wertungsdurchgang dieses Tages\; nicht auto
- matisch Finaldurchgang. Je nach Wettkampfformat sind weitere Durchgänge m
- öglich\; kein zweiter Qualifikationsdurchgang.
-URL:https://calovo.de/f/sportschau/skispringen
+DTSTART;TZID=Europe/Berlin:20261205T133800
+STATUS:CONFIRMED
+X-JULIAN-TIME-STATUS:OFFICIAL-SCHEDULE
+SUMMARY:Skispringen Wisla HS 134 Einzel (Frauen) – 2. Durchgang
+DESCRIPTION:Nachträglich bestätigte Startzeit des zweiten Wertungsdurchga
+ ngs ausdrücklich laut Round 2 loc in der aktuellen FIS-Datenbank. Keine g
+ eschätzte Start-/Endzeit\; kein zweiter Qualifikationsdurchgang. Geprüft
+  10.12.2026. Österreichische Zeit\; Änderungen durch Jury/Wetter möglic
+ h.
+URL:https://www.fis-ski.com/DB/general/results.html?sectorcode=JP&raceid=78
+ 23
+LAST-MODIFIED:20261210T081139Z
 END:VEVENT
 BEGIN:VEVENT
 UID:412c5ef175b896b37baf10e2f6c4@julian-wintersport
-DTSTAMP:20261025T153149Z
-SEQUENCE:1
+DTSTAMP:20261210T081139Z
+SEQUENCE:2
 RELATED-TO;RELTYPE=PARENT:7010146355957fb81c3aa32889e3@julian-wintersport
 X-JULIAN-PHASE:SECOND-RUN
 CATEGORIES:Skispringen
 TRANSP:TRANSPARENT
 LOCATION:Adam-Malysz-Schanze HS 134\, Wisla\, Polen
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
-STATUS:TENTATIVE
-X-JULIAN-TIME-STATUS:UNCONFIRMED
-SUMMARY:Skispringen Wisla HS 134 Einzel (Männer) – 2. Durchgang – Uhrz
- eit offen
-DESCRIPTION:Terminmarker\, kein ganztägiger Wettkampf. Startzeit des 2. Du
- rchgang noch nicht verifiziert\; Start nach dem ersten Durchgang gemäß o
- ffiziellem Ablauf und Wetter. Keine geschätzte Uhrzeit. Der Marker erhäl
- t nach Bekanntgabe der Zeit dieselbe UID. Datum/Ort wie beim Haupttermin\;
-  Änderungen möglich. Zweiter Wertungsdurchgang dieses Tages\; nicht auto
- matisch Finaldurchgang. Je nach Wettkampfformat sind weitere Durchgänge m
- öglich\; kein zweiter Qualifikationsdurchgang.
-URL:https://calovo.de/f/sportschau/skispringen
+DTSTART;TZID=Europe/Berlin:20261206T164700
+STATUS:CONFIRMED
+X-JULIAN-TIME-STATUS:OFFICIAL-SCHEDULE
+SUMMARY:Skispringen Wisla HS 134 Einzel (Männer) – 2. Durchgang
+DESCRIPTION:Nachträglich bestätigte Startzeit des zweiten Wertungsdurchga
+ ngs ausdrücklich laut Round 2 loc in der aktuellen FIS-Datenbank. Keine g
+ eschätzte Start-/Endzeit\; kein zweiter Qualifikationsdurchgang. Geprüft
+  10.12.2026. Österreichische Zeit\; Änderungen durch Jury/Wetter möglic
+ h.
+URL:https://www.fis-ski.com/DB/general/results.html?sectorcode=JP&raceid=78
+ 06
+LAST-MODIFIED:20261210T081139Z
 END:VEVENT
 BEGIN:VEVENT
 UID:9cd3bd171025e4eb6e3dcfbcb940@julian-wintersport
@@ -5122,103 +5121,87 @@ URL:https://assets.fis-ski.com/f/252177/x/8399f37ec9/complett_finaldoc_26_2
 END:VEVENT
 BEGIN:VEVENT
 UID:7cfbef8626ad4f4cd4204ce820e0@julian-wintersport
-DTSTAMP:20261025T154029Z
-SEQUENCE:2
+DTSTAMP:20261210T081139Z
+SEQUENCE:3
 RELATED-TO;RELTYPE=PARENT:5cc72e65595f4cef178072e8f5d9@julian-wintersport
 X-JULIAN-PHASE:SECOND-RUN
 CATEGORIES:Skispringen
 TRANSP:TRANSPARENT
 LOCATION:Groß-Titlis-Schanze HS 140\, Engelberg\, Schweiz
 DTSTART;TZID=Europe/Berlin:20261219T141500
-DTEND;TZID=Europe/Berlin:20261219T150000
-STATUS:TENTATIVE
-X-JULIAN-TIME-STATUS:PUBLISHED-PROVISIONAL
-SUMMARY:Skispringen Engelberg HS 140 Einzel (Frauen) – 2. Durchgang – v
- orläufig
-DESCRIPTION:Separater 2. Durchgang. Start laut offiziellem Zeitplan. Geprü
- ft am 25.10.2026. Änderungen durch Jury/Wetter möglich. Endzeit als Plan
- ungswert. Vorläufige veröffentlichte Planzeit aus dem offiziellen Verans
- talterprogramm (indexierter Stand vom 23.10.2026). Die direkt abrufbare Se
- ite liefert teilweise eine ältere Programmfassung\; deshalb als vorläufi
- g gekennzeichnet. Zweiter Wertungsdurchgang dieses Tages\; nicht automatis
- ch Finaldurchgang. Je nach Wettkampfformat sind weitere Durchgänge mögli
- ch\; kein zweiter Qualifikationsdurchgang.
+DTEND;TZID=Europe/Berlin:20261219T144500
+STATUS:CONFIRMED
+X-JULIAN-TIME-STATUS:OFFICIAL-SCHEDULE
+SUMMARY:Skispringen Engelberg HS 140 Einzel (Frauen) – 2. Durchgang
+DESCRIPTION:Separater zweiter Wertungsdurchgang. Beginn und Ende ausdrückl
+ ich laut aktuellem offiziellen Engelberger Programm\; bisheriger Quellenko
+ nflikt damit geklärt. Geprüft 10.12.2026. Österreichische Zeit\; Änder
+ ungen durch Jury/Wetter möglich.
 URL:https://www.weltcup-engelberg.ch/de/tickets-events/programm
+LAST-MODIFIED:20261210T081139Z
 END:VEVENT
 BEGIN:VEVENT
 UID:9d68ab2eb4fd990fb4bba858285a@julian-wintersport
-DTSTAMP:20261025T154029Z
-SEQUENCE:2
+DTSTAMP:20261210T081139Z
+SEQUENCE:3
 RELATED-TO;RELTYPE=PARENT:c2c7f60fbd831d44720447205fe3@julian-wintersport
 X-JULIAN-PHASE:SECOND-RUN
 CATEGORIES:Skispringen
 TRANSP:TRANSPARENT
 LOCATION:Groß-Titlis-Schanze HS 140\, Engelberg\, Schweiz
 DTSTART;TZID=Europe/Berlin:20261219T171000
-DTEND;TZID=Europe/Berlin:20261219T175500
-STATUS:TENTATIVE
-X-JULIAN-TIME-STATUS:PUBLISHED-PROVISIONAL
-SUMMARY:Skispringen Engelberg HS 140 Einzel (Männer) – 2. Durchgang – 
- vorläufig
-DESCRIPTION:Separater 2. Durchgang. Start laut offiziellem Zeitplan. Geprü
- ft am 25.10.2026. Änderungen durch Jury/Wetter möglich. Endzeit als Plan
- ungswert. Vorläufige veröffentlichte Planzeit aus dem offiziellen Verans
- talterprogramm (indexierter Stand vom 23.10.2026). Die direkt abrufbare Se
- ite liefert teilweise eine ältere Programmfassung\; deshalb als vorläufi
- g gekennzeichnet. Zweiter Wertungsdurchgang dieses Tages\; nicht automatis
- ch Finaldurchgang. Je nach Wettkampfformat sind weitere Durchgänge mögli
- ch\; kein zweiter Qualifikationsdurchgang.
+DTEND;TZID=Europe/Berlin:20261219T174500
+STATUS:CONFIRMED
+X-JULIAN-TIME-STATUS:OFFICIAL-SCHEDULE
+SUMMARY:Skispringen Engelberg HS 140 Einzel (Männer) – 2. Durchgang
+DESCRIPTION:Separater zweiter Wertungsdurchgang. Beginn und Ende ausdrückl
+ ich laut aktuellem offiziellen Engelberger Programm\; bisheriger Quellenko
+ nflikt damit geklärt. Geprüft 10.12.2026. Österreichische Zeit\; Änder
+ ungen durch Jury/Wetter möglich.
 URL:https://www.weltcup-engelberg.ch/de/tickets-events/programm
+LAST-MODIFIED:20261210T081139Z
 END:VEVENT
 BEGIN:VEVENT
 UID:2d1eec1987e552e7f64fa235c34b@julian-wintersport
-DTSTAMP:20261025T154029Z
-SEQUENCE:2
+DTSTAMP:20261210T081139Z
+SEQUENCE:3
 RELATED-TO;RELTYPE=PARENT:800c91347fc27e1c57a26084443c@julian-wintersport
 X-JULIAN-PHASE:SECOND-RUN
 CATEGORIES:Skispringen
 TRANSP:TRANSPARENT
 LOCATION:Groß-Titlis-Schanze HS 140\, Engelberg\, Schweiz
 DTSTART;TZID=Europe/Berlin:20261220T143000
-DTEND;TZID=Europe/Berlin:20261220T151500
-STATUS:TENTATIVE
-X-JULIAN-TIME-STATUS:PUBLISHED-PROVISIONAL
-SUMMARY:Skispringen Engelberg HS 140 Einzel (Frauen) – 2. Durchgang – v
- orläufig
-DESCRIPTION:Separater 2. Durchgang. Start laut offiziellem Zeitplan. Geprü
- ft am 25.10.2026. Änderungen durch Jury/Wetter möglich. Endzeit als Plan
- ungswert. Vorläufige veröffentlichte Planzeit aus dem offiziellen Verans
- talterprogramm (indexierter Stand vom 23.10.2026). Die direkt abrufbare Se
- ite liefert teilweise eine ältere Programmfassung\; deshalb als vorläufi
- g gekennzeichnet. Zweiter Wertungsdurchgang dieses Tages\; nicht automatis
- ch Finaldurchgang. Je nach Wettkampfformat sind weitere Durchgänge mögli
- ch\; kein zweiter Qualifikationsdurchgang.
+DTEND;TZID=Europe/Berlin:20261220T150500
+STATUS:CONFIRMED
+X-JULIAN-TIME-STATUS:OFFICIAL-SCHEDULE
+SUMMARY:Skispringen Engelberg HS 140 Einzel (Frauen) – 2. Durchgang
+DESCRIPTION:Separater zweiter Wertungsdurchgang. Beginn und Ende ausdrückl
+ ich laut aktuellem offiziellen Engelberger Programm\; bisheriger Quellenko
+ nflikt damit geklärt. Geprüft 10.12.2026. Österreichische Zeit\; Änder
+ ungen durch Jury/Wetter möglich.
 URL:https://www.weltcup-engelberg.ch/de/tickets-events/programm
+LAST-MODIFIED:20261210T081139Z
 END:VEVENT
 BEGIN:VEVENT
 UID:3c2f07780bf9531cf5f705293443@julian-wintersport
-DTSTAMP:20261025T154029Z
-SEQUENCE:2
+DTSTAMP:20261210T081139Z
+SEQUENCE:3
 RELATED-TO;RELTYPE=PARENT:691a6970daabd9e4b316e80e8fa4@julian-wintersport
 X-JULIAN-PHASE:SECOND-RUN
 CATEGORIES:Skispringen
 TRANSP:TRANSPARENT
 LOCATION:Groß-Titlis-Schanze HS 140\, Engelberg\, Schweiz
 DTSTART;TZID=Europe/Berlin:20261220T171000
-DTEND;TZID=Europe/Berlin:20261220T175500
-STATUS:TENTATIVE
-X-JULIAN-TIME-STATUS:PUBLISHED-PROVISIONAL
-SUMMARY:Skispringen Engelberg HS 140 Einzel (Männer) – 2. Durchgang – 
- vorläufig
-DESCRIPTION:Separater 2. Durchgang. Start laut offiziellem Zeitplan. Geprü
- ft am 25.10.2026. Änderungen durch Jury/Wetter möglich. Endzeit als Plan
- ungswert. Vorläufige veröffentlichte Planzeit aus dem offiziellen Verans
- talterprogramm (indexierter Stand vom 23.10.2026). Die direkt abrufbare Se
- ite liefert teilweise eine ältere Programmfassung\; deshalb als vorläufi
- g gekennzeichnet. Zweiter Wertungsdurchgang dieses Tages\; nicht automatis
- ch Finaldurchgang. Je nach Wettkampfformat sind weitere Durchgänge mögli
- ch\; kein zweiter Qualifikationsdurchgang.
+DTEND;TZID=Europe/Berlin:20261220T174500
+STATUS:CONFIRMED
+X-JULIAN-TIME-STATUS:OFFICIAL-SCHEDULE
+SUMMARY:Skispringen Engelberg HS 140 Einzel (Männer) – 2. Durchgang
+DESCRIPTION:Separater zweiter Wertungsdurchgang. Beginn und Ende ausdrückl
+ ich laut aktuellem offiziellen Engelberger Programm\; bisheriger Quellenko
+ nflikt damit geklärt. Geprüft 10.12.2026. Österreichische Zeit\; Änder
+ ungen durch Jury/Wetter möglich.
 URL:https://www.weltcup-engelberg.ch/de/tickets-events/programm
+LAST-MODIFIED:20261210T081139Z
 END:VEVENT
 BEGIN:VEVENT
 UID:3dbc28ec8ed67345d304c8fea4a1@julian-wintersport
@@ -7395,6 +7378,45 @@ URL:https://www.fis-ski.com/DB/general/results.html?sectorcode=JP&raceid=80
 DESCRIPTION:Zusätzliche Damen-Qualifikation am 12.02.2027 laut neuem FIS-D
  atenbankeintrag JP8046\, geprüft 03.12.2026. Startzeit noch offen\; trans
  parenter ganztägiger Terminmarker.
+END:VEVENT
+BEGIN:VEVENT
+UID:fis-AL135921@julian-wintersport
+DTSTAMP:20261210T081139Z
+LAST-MODIFIED:20261210T081139Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Berlin:20261217T120000
+SUMMARY:Ski alpin Val Gardena / Gröden – Abfahrt (Herren) – Nachholren
+ nen Beaver Creek
+CATEGORIES:Ski alpin
+LOCATION:Val Gardena / Gröden\, Italien
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-JULIAN-TIME-STATUS:OFFICIAL-SCHEDULE
+URL:https://www.saslong.org/en/news/detail/a-third-world-cup-race-added-to-
+ the-val-gardena-programme/
+DESCRIPTION:Offizielles Nachholrennen für die abgesagte Herren-Abfahrt Bea
+ ver Creek vom 03.12.2026. FIS AL135921 und aktuelles Saslong-Veranstalterp
+ rogramm bestätigen 17.12.2026\, 12:00 MEZ. Frühere FISI-Meldung mit 11:4
+ 5 überholt durch aktuelle übereinstimmende FIS-/Veranstalterzeit. Geprü
+ ft 10.12.2026. Keine bestätigte Endzeit.
+END:VEVENT
+BEGIN:VEVENT
+UID:fis-JP8047@julian-wintersport
+DTSTAMP:20261210T081139Z
+LAST-MODIFIED:20261210T081139Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Berlin:20261220T120000
+SUMMARY:Skispringen – Qualifikation Engelberg (Damen)
+CATEGORIES:Skispringen
+LOCATION:Engelberg\, Schweiz
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-JULIAN-TIME-STATUS:OFFICIAL-SCHEDULE
+URL:https://www.weltcup-engelberg.ch/de/tickets-events/programm
+DESCRIPTION:Zusätzliche Damen-Qualifikation am 20.12.2026 laut neuem FIS-D
+ atenbankeintrag JP8047. Offizielles Engelberger Programm bestätigt Beginn
+  12:00 MEZ. Geprüft 10.12.2026. Kein zweiter Qualifikationsdurchgang\; ke
+ ine geschätzte Endzeit.
 END:VEVENT
 END:VCALENDAR
 
