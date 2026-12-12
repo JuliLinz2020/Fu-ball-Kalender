@@ -1220,18 +1220,18 @@ UID:b6875a5@fussball-kalender.julian
 DTSTAMP:20261031T094922Z
 DTSTART:20261211T193000Z
 DTEND:20261211T213000Z
-SUMMARY:ASK Voitsberg – FC Blau-Weiß Linz
+SUMMARY:ASK Voitsberg – FC Blau-Weiß Linz (2:1)
 LOCATION:Münzer Bioindustrie Sportpark
-DESCRIPTION:Blau-Weiß Linz – 2. Liga. Quelle: offizieller Vereinsspielpl
- an.
+DESCRIPTION:Blau-Weiß Linz – 2. Liga. Endstand: 2:1. Quelle: https://www
+ .bundesliga.at/de/spielbericht/saison-2026-2027/56920/matchcenter
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 TRIGGER:-PT15M
 ACTION:DISPLAY
 DESCRIPTION:ASK Voitsberg – FC Blau-Weiß Linz
 END:VALARM
-SEQUENCE:1
-LAST-MODIFIED:20261031T094922Z
+SEQUENCE:2
+LAST-MODIFIED:20261212T073449Z
 END:VEVENT
 BEGIN:VEVENT
 UID:d07553b4@fussball-kalender.julian
