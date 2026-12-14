@@ -1238,33 +1238,38 @@ UID:d07553b4@fussball-kalender.julian
 DTSTAMP:20261107T093740Z
 DTSTART:20261213T163000Z
 DTEND:20261213T183000Z
-SUMMARY:TSG Hoffenheim – FC Bayern München
+SUMMARY:TSG Hoffenheim – FC Bayern München (3:1)
 LOCATION:SNP Arena
 DESCRIPTION:FC Bayern München – Bundesliga. Quelle: offizieller Vereinss
- pielplan.
+ pielplan.\nEndstand: 3:1. Ergebnisquelle: https://datencenter.dfb.de/en/da
+ ta-center/bundesliga/2026-2027/13/2419476
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 TRIGGER:-PT15M
 ACTION:DISPLAY
 DESCRIPTION:TSG Hoffenheim – FC Bayern München
 END:VALARM
-SEQUENCE:1
-LAST-MODIFIED:20261107T093740Z
+SEQUENCE:2
+LAST-MODIFIED:20261214T080905Z
 END:VEVENT
 BEGIN:VEVENT
 UID:e165320d@fussball-kalender.julian
 DTSTAMP:20260905T084016Z
 DTSTART:20261213T160000Z
 DTEND:20261213T180000Z
-SUMMARY:LASK – FK Austria Wien
+SUMMARY:LASK – FK Austria Wien (4:1)
 LOCATION:Raiffeisen Arena
-DESCRIPTION:LASK – Bundesliga. Quelle: offizieller Vereinsspielplan.
+DESCRIPTION:LASK – Bundesliga. Quelle: offizieller Vereinsspielplan.\nEnd
+ stand: 4:1. Ergebnisquelle: https://www.bundesliga.at/de/spielbericht/sais
+ on-2026-2027/56751/matchcenter
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 TRIGGER:-PT15M
 ACTION:DISPLAY
 DESCRIPTION:LASK – FK Austria Wien
 END:VALARM
+SEQUENCE:1
+LAST-MODIFIED:20261214T080905Z
 END:VEVENT
 BEGIN:VEVENT
 UID:222d2874@fussball-kalender.julian
