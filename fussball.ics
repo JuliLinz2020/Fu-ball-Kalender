@@ -1363,13 +1363,15 @@ LAST-MODIFIED:20261107T093740Z
 END:VEVENT
 BEGIN:VEVENT
 UID:84063b02@fussball-kalender.julian
-DTSTAMP:20260711T120102Z
-DTSTART:20270122T230000Z
-DTEND:20270124T225900Z
-SUMMARY:Termin vorläufig: WSG Tirol – LASK
+DTSTAMP:20261215T060754Z
+LAST-MODIFIED:20261215T060754Z
+SEQUENCE:1
+DTSTART:20270123T183000Z
+DTEND:20270123T203000Z
+SUMMARY:WSG Tirol – LASK
 LOCATION:Tivoli
-DESCRIPTION:LASK – Bundesliga. Quelle: offizieller Vereinsspielplan. Datu
- m und Anstoßzeit sind noch nicht endgültig festgelegt.
+DESCRIPTION:LASK – Bundesliga. Anstoß offiziell bestätigt. Quelle: http
+ s://www.lask.at/de/m/news/spieltermine-fuer-die-runden-17-bis-22-fixiert
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1385,13 +1387,15 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:8c4b0727@fussball-kalender.julian
-DTSTAMP:20260711T120102Z
-DTSTART:20270129T230000Z
-DTEND:20270131T225900Z
-SUMMARY:Termin vorläufig: LASK – SK Sturm Graz
+DTSTAMP:20261215T060754Z
+LAST-MODIFIED:20261215T060754Z
+SEQUENCE:1
+DTSTART:20270131T133000Z
+DTEND:20270131T153000Z
+SUMMARY:LASK – SK Sturm Graz
 LOCATION:Raiffeisen Arena
-DESCRIPTION:LASK – Bundesliga. Quelle: offizieller Vereinsspielplan. Datu
- m und Anstoßzeit sind noch nicht endgültig festgelegt.
+DESCRIPTION:LASK – Bundesliga. Anstoß offiziell bestätigt. Quelle: http
+ s://www.lask.at/de/m/news/spieltermine-fuer-die-runden-17-bis-22-fixiert
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1407,13 +1411,15 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2b74afeb@fussball-kalender.julian
-DTSTAMP:20260711T120102Z
-DTSTART:20270205T230000Z
-DTEND:20270207T225900Z
-SUMMARY:Termin vorläufig: LASK – RZ Pellets WAC
+DTSTAMP:20261215T060754Z
+LAST-MODIFIED:20261215T060754Z
+SEQUENCE:1
+DTSTART:20270207T160000Z
+DTEND:20270207T180000Z
+SUMMARY:LASK – RZ Pellets WAC
 LOCATION:Raiffeisen Arena
-DESCRIPTION:LASK – Bundesliga. Quelle: offizieller Vereinsspielplan. Datu
- m und Anstoßzeit sind noch nicht endgültig festgelegt.
+DESCRIPTION:LASK – Bundesliga. Anstoß offiziell bestätigt. Quelle: http
+ s://www.lask.at/de/m/news/spieltermine-fuer-die-runden-17-bis-22-fixiert
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1447,13 +1453,15 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:3acd4934@fussball-kalender.julian
-DTSTAMP:20260711T120102Z
-DTSTART:20270212T230000Z
-DTEND:20270214T225900Z
-SUMMARY:Termin vorläufig: SCR Altach – LASK
+DTSTAMP:20261215T060754Z
+LAST-MODIFIED:20261215T060754Z
+SEQUENCE:1
+DTSTART:20270214T133000Z
+DTEND:20270214T153000Z
+SUMMARY:SCR Altach – LASK
 LOCATION:Stadion Schnabelholz
-DESCRIPTION:LASK – Bundesliga. Quelle: offizieller Vereinsspielplan. Datu
- m und Anstoßzeit sind noch nicht endgültig festgelegt.
+DESCRIPTION:LASK – Bundesliga. Anstoß offiziell bestätigt. Quelle: http
+ s://www.lask.at/de/m/news/spieltermine-fuer-die-runden-17-bis-22-fixiert
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1469,13 +1477,15 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:65a3c197@fussball-kalender.julian
-DTSTAMP:20260711T120102Z
-DTSTART:20270219T230000Z
-DTEND:20270221T225900Z
-SUMMARY:Termin vorläufig: GAK – LASK
+DTSTAMP:20261215T060754Z
+LAST-MODIFIED:20261215T060754Z
+SEQUENCE:1
+DTSTART:20270221T160000Z
+DTEND:20270221T180000Z
+SUMMARY:GAK – LASK
 LOCATION:Merkur Arena
-DESCRIPTION:LASK – Bundesliga. Quelle: offizieller Vereinsspielplan. Datu
- m und Anstoßzeit sind noch nicht endgültig festgelegt.
+DESCRIPTION:LASK – Bundesliga. Anstoß offiziell bestätigt. Quelle: http
+ s://www.lask.at/de/m/news/spieltermine-fuer-die-runden-17-bis-22-fixiert
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1491,13 +1501,15 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:64da79a6@fussball-kalender.julian
-DTSTAMP:20260711T120102Z
-DTSTART:20270226T230000Z
-DTEND:20270228T225900Z
-SUMMARY:Termin vorläufig: LASK – SC Austria Lustenau
+DTSTAMP:20261215T060754Z
+LAST-MODIFIED:20261215T060754Z
+SEQUENCE:1
+DTSTART:20270228T160000Z
+DTEND:20270228T180000Z
+SUMMARY:LASK – SC Austria Lustenau
 LOCATION:Raiffeisen Arena
-DESCRIPTION:LASK – Bundesliga. Quelle: offizieller Vereinsspielplan. Datu
- m und Anstoßzeit sind noch nicht endgültig festgelegt.
+DESCRIPTION:LASK – Bundesliga. Anstoß offiziell bestätigt. Quelle: http
+ s://www.lask.at/de/m/news/spieltermine-fuer-die-runden-17-bis-22-fixiert
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
