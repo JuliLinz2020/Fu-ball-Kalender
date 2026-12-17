@@ -896,21 +896,22 @@ URL:https://calovo.de/f/sportschau/biathlon
 END:VEVENT
 BEGIN:VEVENT
 UID:30788b74711381acbd148d253c9b@julian-wintersport
-DTSTAMP:20261105T075326Z
-DTSTART;TZID=Europe/Berlin:20261212T190000
+DTSTAMP:20261217T072544Z
+DTSTART;TZID=Europe/Berlin:20261212T193000
 STATUS:CONFIRMED
-SEQUENCE:266
+SEQUENCE:267
 LOCATION:Birds of Prey / Golden Eagle\, Beaver Creek\, CO\, USA
 SUMMARY:Ski Alpin Beaver Creek Abfahrt (Frauen)
 CATEGORIES:Ski alpin
 TRANSP:TRANSPARENT
-DESCRIPTION:Start 19:00 MEZ jetzt übereinstimmend in FIS-Datenbank (aktual
- isiert 02.11.2026) und FIS-Infosheet. Geprüft am 05.11.2026. Quellenwider
- spruch aufgelöst. Ende nicht bestätigt.
+DESCRIPTION:Nachträgliche Zeitkorrektur Beaver Creek Damen-Abfahrt vom 12.
+ 12.2026. Aktuelle FIS-Datenbank nennt 11:30 Ortszeit / 18:30 UTC\, entspre
+ chend 19:30 MEZ statt bisher 19:00. Geprüft 17.12.2026. Österreichische 
+ Zeit. Ende nicht bestätigt\; Änderungen durch Jury/Wetter möglich.
 URL:https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=13
  1602
 X-JULIAN-TIME-STATUS:OFFICIAL-SCHEDULE
-LAST-MODIFIED:20261105T075326Z
+LAST-MODIFIED:20261217T072544Z
 END:VEVENT
 BEGIN:VEVENT
 UID:54e63b6c26ede0ec3ac2b0d59d14@julian-wintersport
@@ -1401,35 +1402,41 @@ URL:https://calovo.de/f/sportschau/ski-alpin
 END:VEVENT
 BEGIN:VEVENT
 UID:fis-JP7827@julian-wintersport
-DTSTAMP:20261024T081731Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20261228
-DTEND;VALUE=DATE:20261229
+DTSTAMP:20261217T072544Z
+SEQUENCE:1
+DTSTART;TZID=Europe/Berlin:20261228T133000
 SUMMARY:Skispringen – Qualifikation Oberstdorf (Damen)
 LOCATION:Oberstdorf
 CATEGORIES:Skispringen
 TRANSP:TRANSPARENT
-STATUS:TENTATIVE
-DESCRIPTION:Terminquelle: FIS Weltcupkalender 2026/27. Startzeit noch nicht
-  bestätigt\; vorläufig ganztägig. Änderungen möglich.
-URL:https://www.fis-ski.com/DB/general/results.html?sectorcode=JP&raceid=78
- 27
+STATUS:CONFIRMED
+DESCRIPTION:Veröffentlichte offizielle Planzeit der Qualifikation laut akt
+ ueller ortsspezifischer Veranstalterseite der Vierschanzentournee\; Datum\
+ , Geschlecht und Bewerb stimmen mit FIS überein. Geprüft 17.12.2026. Ös
+ terreichische Zeit. Ende nicht bestätigt\; Änderungen durch Jury/Wetter 
+ möglich.
+URL:https://www.vierschanzentournee.com/oberstdorf/
+LAST-MODIFIED:20261217T072544Z
+X-JULIAN-TIME-STATUS:OFFICIAL-SCHEDULE
 END:VEVENT
 BEGIN:VEVENT
 UID:fis-JP7828@julian-wintersport
-DTSTAMP:20261024T081731Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20261228
-DTEND;VALUE=DATE:20261229
+DTSTAMP:20261217T072544Z
+SEQUENCE:1
+DTSTART;TZID=Europe/Berlin:20261228T174500
 SUMMARY:Skispringen – Qualifikation Oberstdorf (Herren)
 LOCATION:Oberstdorf
 CATEGORIES:Skispringen
 TRANSP:TRANSPARENT
-STATUS:TENTATIVE
-DESCRIPTION:Terminquelle: FIS Weltcupkalender 2026/27. Startzeit noch nicht
-  bestätigt\; vorläufig ganztägig. Änderungen möglich.
-URL:https://www.fis-ski.com/DB/general/results.html?sectorcode=JP&raceid=78
- 28
+STATUS:CONFIRMED
+DESCRIPTION:Veröffentlichte offizielle Planzeit der Qualifikation laut akt
+ ueller ortsspezifischer Veranstalterseite der Vierschanzentournee\; Datum\
+ , Geschlecht und Bewerb stimmen mit FIS überein. Geprüft 17.12.2026. Ös
+ terreichische Zeit. Ende nicht bestätigt\; Änderungen durch Jury/Wetter 
+ möglich.
+URL:https://www.vierschanzentournee.com/oberstdorf/
+LAST-MODIFIED:20261217T072544Z
+X-JULIAN-TIME-STATUS:OFFICIAL-SCHEDULE
 END:VEVENT
 BEGIN:VEVENT
 UID:a2f06aeddce38531c64bf3c51baf@julian-wintersport
@@ -1494,35 +1501,41 @@ URL:https://calovo.de/f/sportschau/skispringen
 END:VEVENT
 BEGIN:VEVENT
 UID:fis-JP7831@julian-wintersport
-DTSTAMP:20261024T081731Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
+DTSTAMP:20261217T072544Z
+SEQUENCE:1
+DTSTART;TZID=Europe/Berlin:20261231T121500
 SUMMARY:Skispringen – Qualifikation Garmisch-Partenkirchen (Damen)
 LOCATION:Garmisch-Partenkirchen
 CATEGORIES:Skispringen
 TRANSP:TRANSPARENT
-STATUS:TENTATIVE
-DESCRIPTION:Terminquelle: FIS Weltcupkalender 2026/27. Startzeit noch nicht
-  bestätigt\; vorläufig ganztägig. Änderungen möglich.
-URL:https://www.fis-ski.com/DB/general/results.html?sectorcode=JP&raceid=78
- 31
+STATUS:CONFIRMED
+DESCRIPTION:Veröffentlichte offizielle Planzeit der Qualifikation laut akt
+ ueller ortsspezifischer Veranstalterseite der Vierschanzentournee\; Datum\
+ , Geschlecht und Bewerb stimmen mit FIS überein. Geprüft 17.12.2026. Ös
+ terreichische Zeit. Ende nicht bestätigt\; Änderungen durch Jury/Wetter 
+ möglich.
+URL:https://www.vierschanzentournee.com/garmisch-partenkirchen/
+LAST-MODIFIED:20261217T072544Z
+X-JULIAN-TIME-STATUS:OFFICIAL-SCHEDULE
 END:VEVENT
 BEGIN:VEVENT
 UID:fis-JP7832@julian-wintersport
-DTSTAMP:20261024T081731Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
+DTSTAMP:20261217T072544Z
+SEQUENCE:1
+DTSTART;TZID=Europe/Berlin:20261231T163000
 SUMMARY:Skispringen – Qualifikation Garmisch-Partenkirchen (Herren)
 LOCATION:Garmisch-Partenkirchen
 CATEGORIES:Skispringen
 TRANSP:TRANSPARENT
-STATUS:TENTATIVE
-DESCRIPTION:Terminquelle: FIS Weltcupkalender 2026/27. Startzeit noch nicht
-  bestätigt\; vorläufig ganztägig. Änderungen möglich.
-URL:https://www.fis-ski.com/DB/general/results.html?sectorcode=JP&raceid=78
- 32
+STATUS:CONFIRMED
+DESCRIPTION:Veröffentlichte offizielle Planzeit der Qualifikation laut akt
+ ueller ortsspezifischer Veranstalterseite der Vierschanzentournee\; Datum\
+ , Geschlecht und Bewerb stimmen mit FIS überein. Geprüft 17.12.2026. Ös
+ terreichische Zeit. Ende nicht bestätigt\; Änderungen durch Jury/Wetter 
+ möglich.
+URL:https://www.vierschanzentournee.com/garmisch-partenkirchen/
+LAST-MODIFIED:20261217T072544Z
+X-JULIAN-TIME-STATUS:OFFICIAL-SCHEDULE
 END:VEVENT
 BEGIN:VEVENT
 UID:245d2b38845ebe11518eb81422ef@julian-wintersport
@@ -1602,35 +1615,41 @@ URL:https://calovo.de/f/sportschau/ski-alpin
 END:VEVENT
 BEGIN:VEVENT
 UID:fis-JP7836@julian-wintersport
-DTSTAMP:20261024T081731Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20270102
-DTEND;VALUE=DATE:20270103
+DTSTAMP:20261217T072544Z
+SEQUENCE:1
+DTSTART;TZID=Europe/Berlin:20270102T133000
 SUMMARY:Skispringen – Qualifikation Innsbruck (Damen)
 LOCATION:Innsbruck
 CATEGORIES:Skispringen
 TRANSP:TRANSPARENT
-STATUS:TENTATIVE
-DESCRIPTION:Terminquelle: FIS Weltcupkalender 2026/27. Startzeit noch nicht
-  bestätigt\; vorläufig ganztägig. Änderungen möglich.
-URL:https://www.fis-ski.com/DB/general/results.html?sectorcode=JP&raceid=78
- 36
+STATUS:CONFIRMED
+DESCRIPTION:Veröffentlichte offizielle Planzeit der Qualifikation laut akt
+ ueller ortsspezifischer Veranstalterseite der Vierschanzentournee\; Datum\
+ , Geschlecht und Bewerb stimmen mit FIS überein. Geprüft 17.12.2026. Ös
+ terreichische Zeit. Ende nicht bestätigt\; Änderungen durch Jury/Wetter 
+ möglich.
+URL:https://www.vierschanzentournee.com/innsbruck/
+LAST-MODIFIED:20261217T072544Z
+X-JULIAN-TIME-STATUS:OFFICIAL-SCHEDULE
 END:VEVENT
 BEGIN:VEVENT
 UID:fis-JP7837@julian-wintersport
-DTSTAMP:20261024T081731Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20270102
-DTEND;VALUE=DATE:20270103
+DTSTAMP:20261217T072544Z
+SEQUENCE:1
+DTSTART;TZID=Europe/Berlin:20270102T174500
 SUMMARY:Skispringen – Qualifikation Innsbruck (Herren)
 LOCATION:Innsbruck
 CATEGORIES:Skispringen
 TRANSP:TRANSPARENT
-STATUS:TENTATIVE
-DESCRIPTION:Terminquelle: FIS Weltcupkalender 2026/27. Startzeit noch nicht
-  bestätigt\; vorläufig ganztägig. Änderungen möglich.
-URL:https://www.fis-ski.com/DB/general/results.html?sectorcode=JP&raceid=78
- 37
+STATUS:CONFIRMED
+DESCRIPTION:Veröffentlichte offizielle Planzeit der Qualifikation laut akt
+ ueller ortsspezifischer Veranstalterseite der Vierschanzentournee\; Datum\
+ , Geschlecht und Bewerb stimmen mit FIS überein. Geprüft 17.12.2026. Ös
+ terreichische Zeit. Ende nicht bestätigt\; Änderungen durch Jury/Wetter 
+ möglich.
+URL:https://www.vierschanzentournee.com/innsbruck/
+LAST-MODIFIED:20261217T072544Z
+X-JULIAN-TIME-STATUS:OFFICIAL-SCHEDULE
 END:VEVENT
 BEGIN:VEVENT
 UID:40ab371724ab9fb81003409c8c71@julian-wintersport
@@ -1724,51 +1743,61 @@ URL:https://calovo.de/f/sportschau/ski-alpin
 END:VEVENT
 BEGIN:VEVENT
 UID:8ca473aa67922b45fe972e7558f7@julian-wintersport
-DTSTAMP:20261024T081731Z
-DTSTART;VALUE=DATE:20270105
-DTEND;VALUE=DATE:20270106
+DTSTAMP:20261217T072544Z
+DTSTART;TZID=Europe/Berlin:20270105T141500
 STATUS:CONFIRMED
-SEQUENCE:584
+SEQUENCE:585
 LOCATION:Paul-Außerleitner-Schanze HS 142\, Bischofshofen\, Österreich
 SUMMARY:Skispringen Vierschanzentournee Bischofshofen (Frauen)
 CATEGORIES:Skispringen
 TRANSP:TRANSPARENT
-DESCRIPTION:Eigener gemeinsamer Wintersportkalender. Terminbasis: Sportscha
- u / calovo. Änderungen vorbehalten. Startzeit noch nicht bestätigt\; des
- halb vorläufig ganztägig.
-URL:https://calovo.de/f/sportschau/skispringen
+DESCRIPTION:Veröffentlichte offizielle Planzeit des ersten Wertungsdurchga
+ ngs laut aktueller Bischofshofen-Veranstalterseite. Zweiter Durchgang weit
+ erhin ohne eigene bestätigte Uhrzeit\; vorhandene Kind-UID bleibt als tra
+ nsparenter Datumsmarker erhalten. Geprüft 17.12.2026. Österreichische Ze
+ it. Ende nicht bestätigt\; Änderungen durch Jury/Wetter möglich.
+URL:https://www.vierschanzentournee.com/bischofshofen/
+LAST-MODIFIED:20261217T072544Z
+X-JULIAN-TIME-STATUS:OFFICIAL-SCHEDULE
 END:VEVENT
 BEGIN:VEVENT
 UID:fis-JP7840@julian-wintersport
-DTSTAMP:20261024T081731Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20270105
-DTEND;VALUE=DATE:20270106
+DTSTAMP:20261217T072544Z
+SEQUENCE:1
+DTSTART;TZID=Europe/Berlin:20270105T121500
 SUMMARY:Skispringen – Qualifikation Bischofshofen (Damen)
 LOCATION:Bischofshofen
 CATEGORIES:Skispringen
 TRANSP:TRANSPARENT
-STATUS:TENTATIVE
-DESCRIPTION:Terminquelle: FIS Weltcupkalender 2026/27. Startzeit noch nicht
-  bestätigt\; vorläufig ganztägig. Änderungen möglich.
-URL:https://www.fis-ski.com/DB/general/results.html?sectorcode=JP&raceid=78
- 40
+STATUS:CONFIRMED
+DESCRIPTION:Veröffentlichte offizielle Planzeit der Qualifikation laut akt
+ ueller ortsspezifischer Veranstalterseite der Vierschanzentournee\; Datum\
+ , Geschlecht und Bewerb stimmen mit FIS überein. Aktuelle Bischofshofen-S
+ eite und deutsche Tournee-Vorschau nennen 12:15\; ältere englische Ticket
+ meldung mit 12:30 ist überholt. Geprüft 17.12.2026. Österreichische Zei
+ t. Ende nicht bestätigt\; Änderungen durch Jury/Wetter möglich.
+URL:https://www.vierschanzentournee.com/bischofshofen/
+LAST-MODIFIED:20261217T072544Z
+X-JULIAN-TIME-STATUS:OFFICIAL-SCHEDULE
 END:VEVENT
 BEGIN:VEVENT
 UID:fis-JP7841@julian-wintersport
-DTSTAMP:20261024T081731Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20270105
-DTEND;VALUE=DATE:20270106
+DTSTAMP:20261217T072544Z
+SEQUENCE:1
+DTSTART;TZID=Europe/Berlin:20270105T164000
 SUMMARY:Skispringen – Qualifikation Bischofshofen (Herren)
 LOCATION:Bischofshofen
 CATEGORIES:Skispringen
 TRANSP:TRANSPARENT
-STATUS:TENTATIVE
-DESCRIPTION:Terminquelle: FIS Weltcupkalender 2026/27. Startzeit noch nicht
-  bestätigt\; vorläufig ganztägig. Änderungen möglich.
-URL:https://www.fis-ski.com/DB/general/results.html?sectorcode=JP&raceid=78
- 41
+STATUS:CONFIRMED
+DESCRIPTION:Veröffentlichte offizielle Planzeit der Qualifikation laut akt
+ ueller ortsspezifischer Veranstalterseite der Vierschanzentournee\; Datum\
+ , Geschlecht und Bewerb stimmen mit FIS überein. Geprüft 17.12.2026. Ös
+ terreichische Zeit. Ende nicht bestätigt\; Änderungen durch Jury/Wetter 
+ möglich.
+URL:https://www.vierschanzentournee.com/bischofshofen/
+LAST-MODIFIED:20261217T072544Z
+X-JULIAN-TIME-STATUS:OFFICIAL-SCHEDULE
 END:VEVENT
 BEGIN:VEVENT
 UID:0a9f7f429641cb3a89732714a21d@julian-wintersport
@@ -1819,19 +1848,22 @@ URL:https://calovo.de/f/sportschau/skispringen
 END:VEVENT
 BEGIN:VEVENT
 UID:b9a36d7167058dd7780c108e0b84@julian-wintersport
-DTSTAMP:20261024T081731Z
-DTSTART;VALUE=DATE:20270106
-DTEND;VALUE=DATE:20270107
+DTSTAMP:20261217T072544Z
+DTSTART;TZID=Europe/Berlin:20270106T163000
 STATUS:CONFIRMED
-SEQUENCE:584
+SEQUENCE:585
 LOCATION:Paul-Außerleitner-Schanze HS 142\, Bischofshofen\, Österreich
 SUMMARY:Skispringen Vierschanzentournee Bischofshofen (Männer)
 CATEGORIES:Skispringen
 TRANSP:TRANSPARENT
-DESCRIPTION:Eigener gemeinsamer Wintersportkalender. Terminbasis: Sportscha
- u / calovo. Änderungen vorbehalten. Startzeit noch nicht bestätigt\; des
- halb vorläufig ganztägig.
-URL:https://calovo.de/f/sportschau/skispringen
+DESCRIPTION:Veröffentlichte offizielle Planzeit des ersten Wertungsdurchga
+ ngs laut aktueller Bischofshofen-Veranstalterseite. Zweiter Durchgang weit
+ erhin ohne eigene bestätigte Uhrzeit\; vorhandene Kind-UID bleibt als tra
+ nsparenter Datumsmarker erhalten. Geprüft 17.12.2026. Österreichische Ze
+ it. Ende nicht bestätigt\; Änderungen durch Jury/Wetter möglich.
+URL:https://www.vierschanzentournee.com/bischofshofen/
+LAST-MODIFIED:20261217T072544Z
+X-JULIAN-TIME-STATUS:OFFICIAL-SCHEDULE
 END:VEVENT
 BEGIN:VEVENT
 UID:bd0c1409b3183f662406c736f29b@julian-wintersport
@@ -4961,143 +4993,139 @@ URL:https://assets.fis-ski.com/f/252177/x/8399f37ec9/complett_finaldoc_26_2
 END:VEVENT
 BEGIN:VEVENT
 UID:0cbc27e0f61208a36ca2bee60c36@julian-wintersport
-DTSTAMP:20261025T153149Z
-SEQUENCE:1
+DTSTAMP:20261217T072544Z
+SEQUENCE:2
 RELATED-TO;RELTYPE=PARENT:3049eea37341fb7bcc568c1d2802@julian-wintersport
 X-JULIAN-PHASE:SECOND-RUN
 CATEGORIES:Skispringen
 TRANSP:TRANSPARENT
 LOCATION:Hochfirstschanze HS 142\, Titisee-Neustadt\, Deutschland
-DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20261212
-STATUS:TENTATIVE
-X-JULIAN-TIME-STATUS:UNCONFIRMED
+DTSTART;TZID=Europe/Berlin:20261211T171500
+STATUS:CONFIRMED
+X-JULIAN-TIME-STATUS:OFFICIAL-SCHEDULE
 SUMMARY:Skispringen Titisee-Neustadt HS 142 Team (Männer) – 2. Durchgang
-  – Uhrzeit offen
-DESCRIPTION:Terminmarker\, kein ganztägiger Wettkampf. Startzeit des 2. Du
- rchgang noch nicht verifiziert\; Start nach dem ersten Durchgang gemäß o
- ffiziellem Ablauf und Wetter. Keine geschätzte Uhrzeit. Der Marker erhäl
- t nach Bekanntgabe der Zeit dieselbe UID. Datum/Ort wie beim Haupttermin\;
-  Änderungen möglich. Zweiter Wertungsdurchgang dieses Tages\; nicht auto
- matisch Finaldurchgang. Je nach Wettkampfformat sind weitere Durchgänge m
- öglich\; kein zweiter Qualifikationsdurchgang.
-URL:https://calovo.de/f/sportschau/skispringen
+DESCRIPTION:Nachträglich bestätigte Startzeit des zweiten Wertungsdurchga
+ ngs Titisee-Neustadt ausdrücklich laut Round 2 loc in der aktuellen FIS-D
+ atenbank. Keine geschätzte Start-/Endzeit\; kein zweiter Qualifikationsdu
+ rchgang. Geprüft 17.12.2026. Österreichische Zeit. Ende nicht bestätigt
+ \; Änderungen durch Jury/Wetter möglich.
+URL:https://www.fis-ski.com/DB/general/results.html?sectorcode=JP&raceid=78
+ 08
+LAST-MODIFIED:20261217T072544Z
 END:VEVENT
 BEGIN:VEVENT
 UID:41170a845d3c55e2a20cc97c68d5@julian-wintersport
-DTSTAMP:20261025T153149Z
-SEQUENCE:1
+DTSTAMP:20261217T072544Z
+SEQUENCE:2
 RELATED-TO;RELTYPE=PARENT:89e6b5ce7e2b62c8169adc9030ab@julian-wintersport
 X-JULIAN-PHASE:SECOND-RUN
 CATEGORIES:Skispringen
 TRANSP:TRANSPARENT
 LOCATION:Hochfirstschanze HS 142\, Titisee-Neustadt\, Deutschland
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
-STATUS:TENTATIVE
-X-JULIAN-TIME-STATUS:UNCONFIRMED
+DTSTART;TZID=Europe/Berlin:20261212T164500
+STATUS:CONFIRMED
+X-JULIAN-TIME-STATUS:OFFICIAL-SCHEDULE
 SUMMARY:Skispringen Titisee-Neustadt HS 142 Einzel (Männer) – 2. Durchga
- ng – Uhrzeit offen
-DESCRIPTION:Terminmarker\, kein ganztägiger Wettkampf. Startzeit des 2. Du
- rchgang noch nicht verifiziert\; Start nach dem ersten Durchgang gemäß o
- ffiziellem Ablauf und Wetter. Keine geschätzte Uhrzeit. Der Marker erhäl
- t nach Bekanntgabe der Zeit dieselbe UID. Datum/Ort wie beim Haupttermin\;
-  Änderungen möglich. Zweiter Wertungsdurchgang dieses Tages\; nicht auto
- matisch Finaldurchgang. Je nach Wettkampfformat sind weitere Durchgänge m
- öglich\; kein zweiter Qualifikationsdurchgang.
-URL:https://calovo.de/f/sportschau/skispringen
+ ng
+DESCRIPTION:Nachträglich bestätigte Startzeit des zweiten Wertungsdurchga
+ ngs Titisee-Neustadt ausdrücklich laut Round 2 loc in der aktuellen FIS-D
+ atenbank. Keine geschätzte Start-/Endzeit\; kein zweiter Qualifikationsdu
+ rchgang. Geprüft 17.12.2026. Österreichische Zeit. Ende nicht bestätigt
+ \; Änderungen durch Jury/Wetter möglich.
+URL:https://www.fis-ski.com/DB/general/results.html?sectorcode=JP&raceid=78
+ 10
+LAST-MODIFIED:20261217T072544Z
 END:VEVENT
 BEGIN:VEVENT
 UID:43a7551373a8a95bd3d50a7aa9e1@julian-wintersport
-DTSTAMP:20261025T153149Z
-SEQUENCE:1
+DTSTAMP:20261217T072544Z
+SEQUENCE:2
 RELATED-TO;RELTYPE=PARENT:54e63b6c26ede0ec3ac2b0d59d14@julian-wintersport
 X-JULIAN-PHASE:SECOND-RUN
 CATEGORIES:Skispringen
 TRANSP:TRANSPARENT
 LOCATION:Hochfirstschanze HS 142\, Titisee-Neustadt\, Deutschland
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
-STATUS:TENTATIVE
-X-JULIAN-TIME-STATUS:UNCONFIRMED
+DTSTART;TZID=Europe/Berlin:20261212T135200
+STATUS:CONFIRMED
+X-JULIAN-TIME-STATUS:OFFICIAL-SCHEDULE
 SUMMARY:Skispringen Titisee-Neustadt HS 142 Einzel (Frauen) – 2. Durchgan
- g – Uhrzeit offen
-DESCRIPTION:Terminmarker\, kein ganztägiger Wettkampf. Startzeit des 2. Du
- rchgang noch nicht verifiziert\; Start nach dem ersten Durchgang gemäß o
- ffiziellem Ablauf und Wetter. Keine geschätzte Uhrzeit. Der Marker erhäl
- t nach Bekanntgabe der Zeit dieselbe UID. Datum/Ort wie beim Haupttermin\;
-  Änderungen möglich. Zweiter Wertungsdurchgang dieses Tages\; nicht auto
- matisch Finaldurchgang. Je nach Wettkampfformat sind weitere Durchgänge m
- öglich\; kein zweiter Qualifikationsdurchgang.
-URL:https://calovo.de/f/sportschau/skispringen
+ g
+DESCRIPTION:Nachträglich bestätigte Startzeit des zweiten Wertungsdurchga
+ ngs Titisee-Neustadt ausdrücklich laut Round 2 loc in der aktuellen FIS-D
+ atenbank. Keine geschätzte Start-/Endzeit\; kein zweiter Qualifikationsdu
+ rchgang. Geprüft 17.12.2026. Österreichische Zeit. Ende nicht bestätigt
+ \; Änderungen durch Jury/Wetter möglich.
+URL:https://www.fis-ski.com/DB/general/results.html?sectorcode=JP&raceid=78
+ 25
+LAST-MODIFIED:20261217T072544Z
 END:VEVENT
 BEGIN:VEVENT
 UID:61539e60dd3a01d69d193d8a9d92@julian-wintersport
-DTSTAMP:20261025T154029Z
-SEQUENCE:2
+DTSTAMP:20261217T072544Z
+SEQUENCE:3
 RELATED-TO;RELTYPE=PARENT:65441efa4c973fd768e5d7b36eab@julian-wintersport
 X-JULIAN-PHASE:SECOND-RUN
 CATEGORIES:Ski alpin
 TRANSP:TRANSPARENT
 LOCATION:La face de Bellevarde\, Val dIsere\, Frankreich
-DTSTART;TZID=Europe/Berlin:20261212T130000
-DTEND;TZID=Europe/Berlin:20261212T140000
+DTSTART;TZID=Europe/Berlin:20261212T131500
 STATUS:CONFIRMED
 X-JULIAN-TIME-STATUS:OFFICIAL-SCHEDULE
 SUMMARY:Ski Alpin Val dIsere Riesenslalom (Männer) – 2. Durchgang
-DESCRIPTION:Separater 2. Durchgang. Start laut offiziellem Zeitplan. Geprü
- ft am 25.10.2026. Änderungen durch Jury/Wetter möglich. Endzeit als Plan
- ungswert.
-URL:https://assets.fis-ski.com/f/252177/x/8399f37ec9/complett_finaldoc_26_2
- 7_v1_21-10-2026.pdf
+DESCRIPTION:Nachträgliche Zeitkorrektur Val d’Isère Herren-Riesenslalom
+  vom 12.12.2026. FIS nennt ausdrücklich 13:15 für den zweiten Lauf statt
+  bisher 13:00\; erster Lauf 10:00 unverändert. Geprüft 17.12.2026. Öste
+ rreichische Zeit. Ende nicht bestätigt\; Änderungen durch Jury/Wetter m
+ öglich.
+URL:https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=13
+ 1706
+LAST-MODIFIED:20261217T072544Z
 END:VEVENT
 BEGIN:VEVENT
 UID:340b65db36b8cc9b8079721971fa@julian-wintersport
-DTSTAMP:20261025T153149Z
-SEQUENCE:1
+DTSTAMP:20261217T072544Z
+SEQUENCE:2
 RELATED-TO;RELTYPE=PARENT:d68f766b316c8a43af0fa2fd4541@julian-wintersport
 X-JULIAN-PHASE:SECOND-RUN
 CATEGORIES:Skispringen
 TRANSP:TRANSPARENT
 LOCATION:Hochfirstschanze HS 142\, Titisee-Neustadt\, Deutschland
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
-STATUS:TENTATIVE
-X-JULIAN-TIME-STATUS:UNCONFIRMED
+DTSTART;TZID=Europe/Berlin:20261213T165400
+STATUS:CONFIRMED
+X-JULIAN-TIME-STATUS:OFFICIAL-SCHEDULE
 SUMMARY:Skispringen Titisee-Neustadt HS 142 Einzel (Männer) – 2. Durchga
- ng – Uhrzeit offen
-DESCRIPTION:Terminmarker\, kein ganztägiger Wettkampf. Startzeit des 2. Du
- rchgang noch nicht verifiziert\; Start nach dem ersten Durchgang gemäß o
- ffiziellem Ablauf und Wetter. Keine geschätzte Uhrzeit. Der Marker erhäl
- t nach Bekanntgabe der Zeit dieselbe UID. Datum/Ort wie beim Haupttermin\;
-  Änderungen möglich. Zweiter Wertungsdurchgang dieses Tages\; nicht auto
- matisch Finaldurchgang. Je nach Wettkampfformat sind weitere Durchgänge m
- öglich\; kein zweiter Qualifikationsdurchgang.
-URL:https://calovo.de/f/sportschau/skispringen
+ ng
+DESCRIPTION:Nachträglich bestätigte Startzeit des zweiten Wertungsdurchga
+ ngs Titisee-Neustadt ausdrücklich laut Round 2 loc in der aktuellen FIS-D
+ atenbank. Keine geschätzte Start-/Endzeit\; kein zweiter Qualifikationsdu
+ rchgang. Geprüft 17.12.2026. Österreichische Zeit. Ende nicht bestätigt
+ \; Änderungen durch Jury/Wetter möglich.
+URL:https://www.fis-ski.com/DB/general/results.html?sectorcode=JP&raceid=78
+ 11
+LAST-MODIFIED:20261217T072544Z
 END:VEVENT
 BEGIN:VEVENT
 UID:3a6db6144c7b906abb20af7678a4@julian-wintersport
-DTSTAMP:20261025T153149Z
-SEQUENCE:1
+DTSTAMP:20261217T072544Z
+SEQUENCE:2
 RELATED-TO;RELTYPE=PARENT:7f6fe551d1ead0e43dab410edb13@julian-wintersport
 X-JULIAN-PHASE:SECOND-RUN
 CATEGORIES:Skispringen
 TRANSP:TRANSPARENT
 LOCATION:Hochfirstschanze HS 142\, Titisee-Neustadt\, Deutschland
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
-STATUS:TENTATIVE
-X-JULIAN-TIME-STATUS:UNCONFIRMED
+DTSTART;TZID=Europe/Berlin:20261213T141000
+STATUS:CONFIRMED
+X-JULIAN-TIME-STATUS:OFFICIAL-SCHEDULE
 SUMMARY:Skispringen Titisee-Neustadt HS 142 Einzel (Frauen) – 2. Durchgan
- g – Uhrzeit offen
-DESCRIPTION:Terminmarker\, kein ganztägiger Wettkampf. Startzeit des 2. Du
- rchgang noch nicht verifiziert\; Start nach dem ersten Durchgang gemäß o
- ffiziellem Ablauf und Wetter. Keine geschätzte Uhrzeit. Der Marker erhäl
- t nach Bekanntgabe der Zeit dieselbe UID. Datum/Ort wie beim Haupttermin\;
-  Änderungen möglich. Zweiter Wertungsdurchgang dieses Tages\; nicht auto
- matisch Finaldurchgang. Je nach Wettkampfformat sind weitere Durchgänge m
- öglich\; kein zweiter Qualifikationsdurchgang.
-URL:https://calovo.de/f/sportschau/skispringen
+ g
+DESCRIPTION:Nachträglich bestätigte Startzeit des zweiten Wertungsdurchga
+ ngs Titisee-Neustadt ausdrücklich laut Round 2 loc in der aktuellen FIS-D
+ atenbank. Keine geschätzte Start-/Endzeit\; kein zweiter Qualifikationsdu
+ rchgang. Geprüft 17.12.2026. Österreichische Zeit. Ende nicht bestätigt
+ \; Änderungen durch Jury/Wetter möglich.
+URL:https://www.fis-ski.com/DB/general/results.html?sectorcode=JP&raceid=78
+ 26
+LAST-MODIFIED:20261217T072544Z
 END:VEVENT
 BEGIN:VEVENT
 UID:bb9d66cd52aa510e4f0d8f96da79@julian-wintersport
