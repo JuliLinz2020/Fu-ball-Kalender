@@ -1,3 +1,39 @@
+# Wintersportkalender – geprüfter Stand 17.12.2026
+
+Weiterhin **420 Einträge**. Alle 420 bestehenden UIDs erhalten; 17 vorhandene VEVENT-Blöcke gezielt aktualisiert, 403 unverändert. Keine neue eindeutige Veranstaltung gegenüber dem zuletzt veröffentlichten Stand gefunden. Abo-Adresse unverändert.
+
+## Prüfung 17.12.2026
+
+- Veröffentlichte ICS, Generator und vollständige Prüfdokumentation zuerst frisch aus main gelesen. Generator wegen der dokumentierten sekundären Dubletten-/UID-Probleme nicht blind ausgeführt. Änderungen ausschließlich gegen die Live-Datei vorgenommen.
+- Alle vier offiziellen FIS-Dateien frisch abgerufen: AL/WC 84, AL/WSC 15, JP/WC 115, JP/WSC 11. Wettbewerbe nach Datum, Geschlecht, Disziplin und Kategorie mit dem Kalender abgeglichen; explizite Run-2-/Round-2-Zeiten separat geprüft. Keine neue eindeutige FIS-Veranstaltung oder zusätzliche Qualifikation festgestellt. JP7914 bezeichnet die Gesamtwertung der Tournee, kein zusätzliches Springen.
+- Beaver Creek Damen-Abfahrt vom **12.12.2026** nachträglich auf **19:30 MEZ statt 19:00** korrigiert (FIS AL131602: 11:30 lokale Zeit = 18:30 UTC). Bestehende UID 30788b74711381acbd148d253c9b@julian-wintersport erhalten. FIS-Ergebnisseite bestätigt die lokale Startzeit.
+- Val d’Isère Herren-Riesenslalom vom **12.12.2026, zweiter Lauf** nachträglich auf **13:15 MEZ statt 13:00** korrigiert (FIS AL131706). UID 61539e60dd3a01d69d193d8a9d92@julian-wintersport erhalten. Erster Lauf unverändert 10:00. Aktuelle FIS-Ergebnisseite nennt Run 2 ausdrücklich um 13:15.
+- Fünf bestehende zweite Durchgänge Titisee-Neustadt mit nachträglich publizierten FIS-Zeiten konkretisiert: Herren-Team 11.12. **17:15**, Herren-Einzel 12.12. **16:45** und 13.12. **16:54**, Damen-Einzel 12.12. **13:52** und 13.12. **14:10**, jeweils MEZ. Explizite Round-2-Ortszeiten der FIS, keine pauschalen Intervalle und keine zweite Qualifikationsrunde. Bestehende Kind-UIDs erhalten.
+- Acht vorhandene Qualifikationen der Vierschanzentournee anhand der aktuellen offiziellen ortsspezifischen Veranstalterseiten mit veröffentlichten Planzeiten versehen (Damen / Herren, jeweils MEZ): **Oberstdorf 28.12.2026 13:30 / 17:45; Garmisch-Partenkirchen 31.12.2026 12:15 / 16:30; Innsbruck 02.01.2027 13:30 / 17:45; Bischofshofen 05.01.2027 12:15 / 16:40.** Alle acht bestehenden fis-JP-UIDs erhalten; Datum/Geschlecht/Bewerb durch FIS bestätigt. Ältere englische Ticketmeldung mit Bischofshofen-Damen 12:30 ist durch die aktuelle ortsspezifische Seite und neuere deutsche Vorschau mit 12:15 überholt.
+- Bischofshofen-Hauptbewerbe erstmals mit veröffentlichter Planzeit konkretisiert: **Damen 05.01.2027 14:15**, **Herren 06.01.2027 16:30 MEZ**. Die beiden bisherigen UIDs erhalten. Veranstalter nennt zweite Durchgänge nur „anschließend“: vorhandene zweite Durchgänge bleiben transparente Datumsmarker ohne erfundene Uhrzeit.
+- Offizielle Engelberg-Programme für 18.–20.12. sowie Saslong/Gröden 17.–19.12. erneut gelesen, stimmen mit dem zuletzt korrigierten Kalender überein. Nachholabfahrt Gröden am 17.12. weiterhin 12:00 MEZ. Bereits eingetragene Absagen Beaver Creek 03.12., Tremblant 05./06.12. und Copper Mountain 28.11. durch aktuelle FIS-Absagehinweise bestätigt und erhalten. Kein weiterer bestätigter Tremblant-Ersatz in den gelesenen Daten.
+- Åre Herren-GS 13.03.2027 weiterhin Quellenkonflikt: aktuelle FIS-Datenbank 09:30, aktuelle Veranstalterseite 10:00. Vorläufige 10:00/SOURCE-CONFLICT unverändert erhalten; zweiter Lauf 13:00.
+- IBU-Detail-API erneut für Events und Competitions aller elf WC-/WM-Blöcke geprüft: weiterhin **HTTP 401 Unauthorized**. Öffentliche IBU-Kalenderseite erfolgreich frisch gelesen: elf Veranstaltungsblöcke verfügbar, keine neue erkennbare Blockverschiebung/-absage. Sie enthält jetzt die vier Pokljuka-Rennen vom 02./03.01.2027; alle vier Startzeiten stimmen nach UTC-Umrechnung exakt mit dem Kalender überein: 02.01. Herren-Sprint 11:25, Damen-Sprint 14:10; 03.01. Herren-Staffel 11:35, Damen-Staffel 14:15 MEZ. Biathlon-Einträge unverändert.
+- Die übrigen 66 Biathlon-Rennstartzeiten/-status heute wegen der gesperrten Detail-API nicht vollständig erneut aktuell prüfbar. Der vollständige Abgleich des offiziellen IBU-Saisonführers vom 10.12. bleibt dokumentiert, wird heute nicht als neue Live-Prüfung aller 70 Rennen ausgegeben.
+- Vor Veröffentlichung geprüft: unverändert 420 eindeutige UIDs, ausschließlich die 17 beabsichtigten alten Blöcke geändert; alle übrigen 403 Blöcke unverändert. Datumsformate, Beginn/Ende, Verknüpfungen sowie UTF-8-Faltung der Änderungen gültig. SEQUENCE bei allen Änderungen erhöht; unbestätigte Endzeiten entfernt. Verbleibende 103 Datumsmarker einschließlich Gesamtwertungen und unbekannter Durchgänge erhalten.
+
+Primärquellen:
+- https://www.fis-ski.com/DB/services/public/icalendar-feed-fis-events.html?seasoncode=2027&sectorcode=AL&categorycode=WC (zusätzlich AL/WSC, JP/WC, JP/WSC)
+- https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=131602
+- https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=131706
+- https://www.fis-ski.com/DB/general/results.html?sectorcode=JP&raceid=7808 (weitere geprüfte zweite Durchgänge JP7810, JP7811, JP7825, JP7826)
+- https://www.vierschanzentournee.com/oberstdorf/
+- https://www.vierschanzentournee.com/garmisch-partenkirchen/
+- https://www.vierschanzentournee.com/innsbruck/
+- https://www.vierschanzentournee.com/bischofshofen/
+- https://www.vierschanzentournee.com/news/grunes-licht-fur-die-jubilaumstournee/
+- https://www.weltcup-engelberg.ch/de/tickets-events/programm
+- https://www.saslong.org/en/races/raceguide/
+- https://worldcupare.com/en/info-programme/
+- https://www.biathlonworld.com/calendar
+
+---
+
 # Wintersportkalender – geprüfter Stand 10.12.2026
 
 Aktuell **420 Einträge**. Alle 418 bisherigen UIDs erhalten; 400 bestehende VEVENT-Blöcke unverändert, 18 gezielt aktualisiert und zwei bestätigte neue Termine ergänzt. Abo-Adresse unverändert.
