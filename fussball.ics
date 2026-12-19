@@ -1276,18 +1276,20 @@ UID:222d2874@fussball-kalender.julian
 DTSTAMP:20261107T093740Z
 DTSTART:20261218T193000Z
 DTEND:20261218T213000Z
-SUMMARY:FC Bayern München – SV Werder Bremen
+SUMMARY:FC Bayern München – SV Werder Bremen (2:0)
 LOCATION:Allianz Arena
 DESCRIPTION:FC Bayern München – Bundesliga. Quelle: offizieller Vereinss
- pielplan.
+ pielplan.\nEndstand: 2:0. Ergebnisquelle: https://www.bundesliga.com/de/bu
+ ndesliga/news/fc-bayern-muenchen-sv-werder-bremen-spieltag-14-spielbericht
+ -highlights-40477 (geprüft am 19.12.2026).
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 TRIGGER:-PT15M
 ACTION:DISPLAY
 DESCRIPTION:FC Bayern München – SV Werder Bremen
 END:VALARM
-SEQUENCE:1
-LAST-MODIFIED:20261107T093740Z
+SEQUENCE:2
+LAST-MODIFIED:20261219T075214Z
 END:VEVENT
 BEGIN:VEVENT
 UID:271d875@fussball-kalender.julian
