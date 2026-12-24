@@ -1,3 +1,44 @@
+# Wintersportkalender – geprüfter Stand 24.12.2026
+
+Aktuell **422 Einträge**. Alle 420 bisherigen UIDs erhalten; elf bestehende VEVENT-Blöcke gezielt aktualisiert, 409 unverändert, zwei neue Einträge (Nachholrennen samt zweitem Lauf) ergänzt. Abo-Adresse unverändert.
+
+## Prüfung 24.12.2026
+
+- Veröffentlichte ICS, Generator und Prüfdokumentation zuerst frisch aus main gelesen. Generator wegen der dokumentierten sekundären Dubletten-/UID-Probleme nicht blind ausgeführt. Änderungen ausschließlich gegen die veröffentlichte Datei vorgenommen.
+- Alle vier offiziellen FIS-Dateien frisch abgerufen: AL/WC 85, AL/WSC 15, JP/WC 115, JP/WSC 11. Datum, Geschlecht, Disziplin, Startzeit, ausdrückliche zweite Lauf-/Durchgangszeiten und Absagehinweise in Beschreibung/Titel geprüft. Ein neuer eindeutiger Hauptbewerb: AL135937. Keine neue eindeutige Skisprung-Qualifikation. JP7914 ist eine Tourneegesamtwertung.
+- Vier zusätzliche Hauptbewerbe abgesagt: **Gröden Herren-Super-G 18.12.2026 (AL131711), Gröden Herren-Abfahrt 19.12.2026 (AL131712), St. Moritz Damen-Super-G 19.12.2026 (AL131605), St. Moritz Damen-GS 20.12.2026 (AL131606)**. FIS nennt ausdrücklich Cancelled; Saslong-Veranstaltermeldungen und St.-Moritz-Veranstalter bestätigen die Absagen. Vier Haupt-UIDs und bestehende GS-Kind-UID als CANCELLED erhalten, Titel ABGESAGT. Bei Gröden letzte FIS-Planzeit nach Verzögerung 13:30 MEZ eingetragen und ausdrücklich als nicht tatsächlich erfolgter Start erläutert; unbestätigte Endzeiten entfernt.
+- St. Moritz GS zweiter Lauf ebenfalls abgesagt, bestehende UID 3dbc28ec8ed67345d304c8fea4a1@julian-wintersport erhalten. Damit fünf Absageblöcke aktualisiert.
+- Bestätigtes **Tremblant-Nachholrennen Kronplatz am 20.01.2027, Damen-GS: erster Lauf 10:30, zweiter Lauf 13:30 MEZ** ergänzt. Aktuelle FIS AL135937 und FISI-Meldung vom 18.12.2026 stimmen überein. Haupt-UID fis-AL135937@julian-wintersport, stabile Kind-UID aus second_run_uid. Keine geschätzten Endzeiten. Die abgesagten Originaltermine Tremblant 05.12. (Haupt- und Kind-UID) erhalten und deren Beschreibung um den bestätigten Ersatz ergänzt. Tremblant 06.12. bleibt ohne konkret bestätigten Ersatz.
+- Für Gröden-Ersatzrennen nennt die aktuelle Saslong-Meldung eine geplante zusätzliche Kvitfjell-Veranstaltung, jedoch keinen eindeutig zuordenbaren konkreten Ersatztermin mit Datum/Disziplin/Startzeit. Keine neue Veranstaltung aus bloßen Kvitfjell-/Saalbach-Optionen konstruiert. Offene Ersatzzuordnung weiter beobachten.
+- Nachträgliche FIS-Zeitkorrektur **Alta Badia Herren-GS am 20.12., zweiter Lauf 14:00 statt 13:30 MEZ**. Bestehende UID ef4aa93f8b5023fd69440c2cc6f7@julian-wintersport erhalten.
+- Drei nachträgliche Engelberg-Zeitkorrekturen laut explizitem Round 2 loc: **Herren 19.12. 17:06 statt 17:10; Herren 20.12. 17:07 statt 17:10; Damen 20.12. 14:28 statt 14:30 MEZ**. Bestehende Kind-UIDs erhalten und alte Programm-Endzeiten entfernt, da deren Aktualität nach tatsächlicher Startverschiebung nicht bestätigt ist. Damen 19.12. weiterhin 14:15. Keine zweite Qualifikationsrunde erzeugt.
+- Aktuelle offizielle Tourneevorschau und Oberstdorfer Veranstalterzeitplan erneut gelesen; vorhandene Qualifikations-/Hauptzeiten stimmen überein. Zweite Tournee-Durchgänge weiterhin nur „anschließend“, daher keine Uhrzeiten erfunden. Bereits dokumentierte frühere Absagen erhalten.
+- Åre Herren-GS 13.03.2027 bleibt Quellenkonflikt: aktuelle FIS-Datenbank 09:30, aktuelle Veranstalterseite 10:00. Vorläufige 10:00/SOURCE-CONFLICT erhalten; zweiter Lauf 13:00.
+- **IBU-Detail-API wieder erreichbar**: Events und sämtliche elf Competitions-Blöcke erfolgreich frisch abgerufen, keine HTTP-401-Sperre mehr in diesem Durchlauf. Alle **70 Weltcup-/WM-Rennstartzeiten** gegen die ICS nach Datum, Geschlecht und Disziplin geprüft, UTC nach Europe/Vienna umgerechnet: alle unverändert korrekt. ScheduleStatus für alle geprüft: 18 FINISHED, 52 SCHEDULED, keine neue Absage oder Verschiebung. Keine Rennresultate als Kalenderstatus missverstanden; vorhandene Biathlon-UIDs unverändert.
+- Zusätzlich öffentliche IBU-Seite frisch gelesen: elf Veranstaltungsblöcke ohne Termin-/Statusänderung gegenüber 17.12.; vier Pokljuka-Rennen 02./03.01.2027 mit identischen Startzeiten. Frühere Einschränkung eines nur teilweisen IBU-Abgleichs gilt für diese Prüfung nicht mehr.
+- Vor Veröffentlichung geprüft: 422 eindeutige UIDs, alle 420 bisherigen erhalten; ausschließlich elf alte Blöcke geändert, 409 unverändert, zwei neue. Datumsformate, Beginn/Ende, Verknüpfungen und UTF-8-Faltung der Änderungen gültig. SEQUENCE bei allen Änderungen erhöht. Unbekannte Zeiten bleiben unbekannt.
+
+Primärquellen:
+- https://www.fis-ski.com/DB/services/public/icalendar-feed-fis-events.html?seasoncode=2027&sectorcode=AL&categorycode=WC (zusätzlich AL/WSC, JP/WC, JP/WSC)
+- https://www.saslong.org/en/news/detail/super-g-start-pushed-back-to-1-pm/
+- https://www.saslong.org/en/news/detail/downhill-in-val-gardenagroeden-canceled-fog-stops-the-race/
+- https://www.saslong.org/en/news/detail/plancker-on-the-cancellations-it-hurts-a-lot/
+- https://www.fis-ski.com/DB/general/event-details.html?eventid=62812&sectorcode=AL
+- https://www.skiweltcup-stmoritz.ch/en
+- https://www.fis-ski.com/DB/general/event-details.html?eventid=62810&sectorcode=AL
+- https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=135937
+- https://www.fisi.org/kronplatz-raddoppia-sulla-erta-si-recupera-uno-dei-due-giganti-non-disputati-a-tremblant/
+- https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=131713
+- https://www.fis-ski.com/DB/general/results.html?sectorcode=JP&raceid=7815 (außerdem JP7816 und JP7817)
+- https://www.vierschanzentournee.com/news/grunes-licht-fur-die-jubilaumstournee/
+- https://www.arena-ticket-allgaeu.de/veranstaltungen/vierschanzentournee/zeitplan.html
+- https://worldcupare.com/en/info-programme/
+- https://biathlonresults.com/modules/sportapi/api/Events?SeasonId=2627&Level=1
+- https://biathlonresults.com/modules/sportapi/api/Competitions?EventId=BT2627SWRLCP04 (alle CP01–CP10 sowie CH__ geprüft)
+- https://www.biathlonworld.com/calendar
+
+---
+
 # Wintersportkalender – geprüfter Stand 17.12.2026
 
 Weiterhin **420 Einträge**. Alle 420 bestehenden UIDs erhalten; 17 vorhandene VEVENT-Blöcke gezielt aktualisiert, 403 unverändert. Keine neue eindeutige Veranstaltung gegenüber dem zuletzt veröffentlichten Stand gefunden. Abo-Adresse unverändert.
