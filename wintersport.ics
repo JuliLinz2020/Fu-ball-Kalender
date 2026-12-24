@@ -674,21 +674,24 @@ URL:https://calovo.de/f/sportschau/biathlon
 END:VEVENT
 BEGIN:VEVENT
 UID:b27ab2be7b7b3aa131b0c35d48d7@julian-wintersport
-DTSTAMP:20261203T075436Z
+DTSTAMP:20261224T071604Z
 DTSTART;TZID=Europe/Berlin:20261205T170000
 DTEND;TZID=Europe/Berlin:20261205T190000
 STATUS:CANCELLED
-SEQUENCE:265
+SEQUENCE:266
 LOCATION:Tremblant Resort\, Kanada
 SUMMARY:ABGESAGT – Ski Alpin Tremblant Riesenslalom (Frauen)
 CATEGORIES:Ski alpin
 TRANSP:TRANSPARENT
-DESCRIPTION:Tremblant-Riesenslalom am 05./06.12.2026 laut FIS abgesagt. Abs
- age gilt auch für den zweiten Durchgang. Geprüft 03.12.2026. UID als Abs
- agemeldung erhalten\; kein bestätigter Ersatztermin veröffentlicht.
+DESCRIPTION:Tremblant Damen-Riesenslalom am 05.12.2026 abgesagt\; Absage gi
+ lt für beide Durchgänge. FIS bestätigt Nachholrennen Kronplatz am 20.01
+ .2027\, erster Lauf 10:30\, zweiter Lauf 13:30 MEZ. Ersatz separat mit UID
+  fis-AL135937@julian-wintersport und stabilem Kindtermin eingetragen. Gepr
+ üft 24.12.2026. Diese ursprüngliche UID bleibt als Absagemeldung erhalte
+ n.
 URL:https://www.fis-ski.com/DB/general/event-details.html?eventid=62810&sec
  torcode=AL
-LAST-MODIFIED:20261203T075436Z
+LAST-MODIFIED:20261224T071604Z
 END:VEVENT
 BEGIN:VEVENT
 UID:ce85a21142a4bc3c824ef29d8b41@julian-wintersport
@@ -1139,18 +1142,23 @@ URL:https://calovo.de/f/sportschau/ski-alpin
 END:VEVENT
 BEGIN:VEVENT
 UID:b372fd56e738460d6613cedaeeb9@julian-wintersport
-DTSTAMP:20261024T081731Z
-DTSTART;TZID=Europe/Berlin:20261218T120000
-DTEND;TZID=Europe/Berlin:20261218T140000
-STATUS:CONFIRMED
-SEQUENCE:264
+DTSTAMP:20261224T071604Z
+DTSTART;TZID=Europe/Berlin:20261218T133000
+STATUS:CANCELLED
+SEQUENCE:265
 LOCATION:Saslong\, Gröden\, Italien
-SUMMARY:Ski Alpin Val Gardena / Gröden Super-G (Männer)
+SUMMARY:ABGESAGT – Ski Alpin Val Gardena / Gröden Super-G (Männer)
 CATEGORIES:Ski alpin
 TRANSP:TRANSPARENT
-DESCRIPTION:Eigener gemeinsamer Wintersportkalender. Terminbasis: Sportscha
- u / calovo. Änderungen vorbehalten.
-URL:https://calovo.de/f/sportschau/ski-alpin
+DESCRIPTION:Wettbewerb laut aktueller FIS-Datenbank und Veranstalter abgesa
+ gt. Absage gilt auch für den zugehörigen zweiten Durchgang. Geprüft 24.
+ 12.2026\; bestehende UID als Absagemeldung erhalten. Angezeigte Uhrzeit is
+ t die letzte veröffentlichte Planzeit\, keine tatsächlich erfolgte Start
+ zeit. Noch kein ausreichend konkretisierter Ersatztermin für diesen Bewer
+ b in den geprüften FIS-Einträgen.
+URL:https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=13
+ 1711
+LAST-MODIFIED:20261224T071604Z
 END:VEVENT
 BEGIN:VEVENT
 UID:fis-JP7812@julian-wintersport
@@ -1203,18 +1211,23 @@ URL:https://calovo.de/f/sportschau/skispringen
 END:VEVENT
 BEGIN:VEVENT
 UID:98bdb74991b2ee2130e4705c530d@julian-wintersport
-DTSTAMP:20261024T081731Z
+DTSTAMP:20261224T071604Z
 DTSTART;TZID=Europe/Berlin:20261219T103000
-DTEND;TZID=Europe/Berlin:20261219T123000
-STATUS:CONFIRMED
-SEQUENCE:264
+STATUS:CANCELLED
+SEQUENCE:265
 LOCATION:Engiadina\, St. Moritz\, Schweiz
-SUMMARY:Ski Alpin St. Moritz Super-G (Frauen)
+SUMMARY:ABGESAGT – Ski Alpin St. Moritz Super-G (Frauen)
 CATEGORIES:Ski alpin
 TRANSP:TRANSPARENT
-DESCRIPTION:Eigener gemeinsamer Wintersportkalender. Terminbasis: Sportscha
- u / calovo. Änderungen vorbehalten.
-URL:https://calovo.de/f/sportschau/ski-alpin
+DESCRIPTION:Wettbewerb laut aktueller FIS-Datenbank und Veranstalter abgesa
+ gt. Absage gilt auch für den zugehörigen zweiten Durchgang. Geprüft 24.
+ 12.2026\; bestehende UID als Absagemeldung erhalten. Angezeigte Uhrzeit is
+ t die letzte veröffentlichte Planzeit\, keine tatsächlich erfolgte Start
+ zeit. Noch kein ausreichend konkretisierter Ersatztermin für diesen Bewer
+ b in den geprüften FIS-Einträgen.
+URL:https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=13
+ 1605
+LAST-MODIFIED:20261224T071604Z
 END:VEVENT
 BEGIN:VEVENT
 UID:c2c7f60fbd831d44720447205fe3@julian-wintersport
@@ -1233,33 +1246,43 @@ URL:https://calovo.de/f/sportschau/skispringen
 END:VEVENT
 BEGIN:VEVENT
 UID:f99d0f7b426eed8e5865363220e3@julian-wintersport
-DTSTAMP:20261024T081731Z
-DTSTART;TZID=Europe/Berlin:20261219T120000
-DTEND;TZID=Europe/Berlin:20261219T140000
-STATUS:CONFIRMED
-SEQUENCE:264
+DTSTAMP:20261224T071604Z
+DTSTART;TZID=Europe/Berlin:20261219T133000
+STATUS:CANCELLED
+SEQUENCE:265
 LOCATION:Saslong\, Gröden\, Italien
-SUMMARY:Ski Alpin Val Gardena / Gröden Abfahrt (Männer)
+SUMMARY:ABGESAGT – Ski Alpin Val Gardena / Gröden Abfahrt (Männer)
 CATEGORIES:Ski alpin
 TRANSP:TRANSPARENT
-DESCRIPTION:Eigener gemeinsamer Wintersportkalender. Terminbasis: Sportscha
- u / calovo. Änderungen vorbehalten.
-URL:https://calovo.de/f/sportschau/ski-alpin
+DESCRIPTION:Wettbewerb laut aktueller FIS-Datenbank und Veranstalter abgesa
+ gt. Absage gilt auch für den zugehörigen zweiten Durchgang. Geprüft 24.
+ 12.2026\; bestehende UID als Absagemeldung erhalten. Angezeigte Uhrzeit is
+ t die letzte veröffentlichte Planzeit\, keine tatsächlich erfolgte Start
+ zeit. Noch kein ausreichend konkretisierter Ersatztermin für diesen Bewer
+ b in den geprüften FIS-Einträgen.
+URL:https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=13
+ 1712
+LAST-MODIFIED:20261224T071604Z
 END:VEVENT
 BEGIN:VEVENT
 UID:10e7940d641ac6de1b9124135126@julian-wintersport
-DTSTAMP:20261024T081731Z
+DTSTAMP:20261224T071604Z
 DTSTART;TZID=Europe/Berlin:20261220T093000
-DTEND;TZID=Europe/Berlin:20261220T113000
-STATUS:CONFIRMED
-SEQUENCE:264
+STATUS:CANCELLED
+SEQUENCE:265
 LOCATION:Engiadina\, St. Moritz\, Schweiz
-SUMMARY:Ski Alpin St. Moritz Riesenslalom (Frauen)
+SUMMARY:ABGESAGT – Ski Alpin St. Moritz Riesenslalom (Frauen)
 CATEGORIES:Ski alpin
 TRANSP:TRANSPARENT
-DESCRIPTION:Eigener gemeinsamer Wintersportkalender. Terminbasis: Sportscha
- u / calovo. Änderungen vorbehalten.
-URL:https://calovo.de/f/sportschau/ski-alpin
+DESCRIPTION:Wettbewerb laut aktueller FIS-Datenbank und Veranstalter abgesa
+ gt. Absage gilt auch für den zugehörigen zweiten Durchgang. Geprüft 24.
+ 12.2026\; bestehende UID als Absagemeldung erhalten. Angezeigte Uhrzeit is
+ t die letzte veröffentlichte Planzeit\, keine tatsächlich erfolgte Start
+ zeit. Noch kein ausreichend konkretisierter Ersatztermin für diesen Bewer
+ b in den geprüften FIS-Einträgen.
+URL:https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=13
+ 1606
+LAST-MODIFIED:20261224T071604Z
 END:VEVENT
 BEGIN:VEVENT
 UID:1ddf87ddc7f18d9d84e59e9edd23@julian-wintersport
@@ -4885,8 +4908,8 @@ LAST-MODIFIED:20261210T081139Z
 END:VEVENT
 BEGIN:VEVENT
 UID:47e55fa91574ea3fbb0631972169@julian-wintersport
-DTSTAMP:20261203T075436Z
-SEQUENCE:3
+DTSTAMP:20261224T071604Z
+SEQUENCE:4
 RELATED-TO;RELTYPE=PARENT:b27ab2be7b7b3aa131b0c35d48d7@julian-wintersport
 X-JULIAN-PHASE:SECOND-RUN
 CATEGORIES:Ski alpin
@@ -4898,12 +4921,15 @@ STATUS:CANCELLED
 X-JULIAN-TIME-STATUS:OFFICIAL-SCHEDULE
 SUMMARY:ABGESAGT – Ski Alpin Tremblant Riesenslalom (Frauen) – 2. Durch
  gang
-DESCRIPTION:Tremblant-Riesenslalom am 05./06.12.2026 laut FIS abgesagt. Abs
- age gilt auch für den zweiten Durchgang. Geprüft 03.12.2026. UID als Abs
- agemeldung erhalten\; kein bestätigter Ersatztermin veröffentlicht.
+DESCRIPTION:Tremblant Damen-Riesenslalom am 05.12.2026 abgesagt\; Absage gi
+ lt für beide Durchgänge. FIS bestätigt Nachholrennen Kronplatz am 20.01
+ .2027\, erster Lauf 10:30\, zweiter Lauf 13:30 MEZ. Ersatz separat mit UID
+  fis-AL135937@julian-wintersport und stabilem Kindtermin eingetragen. Gepr
+ üft 24.12.2026. Diese ursprüngliche UID bleibt als Absagemeldung erhalte
+ n.
 URL:https://www.fis-ski.com/DB/general/event-details.html?eventid=62810&sec
  torcode=AL
-LAST-MODIFIED:20261203T075436Z
+LAST-MODIFIED:20261224T071604Z
 END:VEVENT
 BEGIN:VEVENT
 UID:f5a73997a33fe01fe2c2d40cba82@julian-wintersport
@@ -5170,106 +5196,111 @@ LAST-MODIFIED:20261210T081139Z
 END:VEVENT
 BEGIN:VEVENT
 UID:9d68ab2eb4fd990fb4bba858285a@julian-wintersport
-DTSTAMP:20261210T081139Z
-SEQUENCE:3
+DTSTAMP:20261224T071604Z
+SEQUENCE:4
 RELATED-TO;RELTYPE=PARENT:c2c7f60fbd831d44720447205fe3@julian-wintersport
 X-JULIAN-PHASE:SECOND-RUN
 CATEGORIES:Skispringen
 TRANSP:TRANSPARENT
 LOCATION:Groß-Titlis-Schanze HS 140\, Engelberg\, Schweiz
-DTSTART;TZID=Europe/Berlin:20261219T171000
-DTEND;TZID=Europe/Berlin:20261219T174500
+DTSTART;TZID=Europe/Berlin:20261219T170600
 STATUS:CONFIRMED
 X-JULIAN-TIME-STATUS:OFFICIAL-SCHEDULE
 SUMMARY:Skispringen Engelberg HS 140 Einzel (Männer) – 2. Durchgang
-DESCRIPTION:Separater zweiter Wertungsdurchgang. Beginn und Ende ausdrückl
- ich laut aktuellem offiziellen Engelberger Programm\; bisheriger Quellenko
- nflikt damit geklärt. Geprüft 10.12.2026. Österreichische Zeit\; Änder
- ungen durch Jury/Wetter möglich.
-URL:https://www.weltcup-engelberg.ch/de/tickets-events/programm
-LAST-MODIFIED:20261210T081139Z
+DESCRIPTION:Nachträgliche Zeitkorrektur des zweiten Wertungsdurchgangs aus
+ drücklich laut aktueller FIS-Datenbank (Run 2 loc / Round 2 loc). Keine g
+ eschätzte Start-/Endzeit\; kein zweiter Qualifikationsdurchgang. Geprüft
+  24.12.2026. Österreichische Zeit. Ende nicht bestätigt.
+URL:https://www.fis-ski.com/DB/general/results.html?sectorcode=JP&raceid=78
+ 15
+LAST-MODIFIED:20261224T071604Z
 END:VEVENT
 BEGIN:VEVENT
 UID:2d1eec1987e552e7f64fa235c34b@julian-wintersport
-DTSTAMP:20261210T081139Z
-SEQUENCE:3
+DTSTAMP:20261224T071604Z
+SEQUENCE:4
 RELATED-TO;RELTYPE=PARENT:800c91347fc27e1c57a26084443c@julian-wintersport
 X-JULIAN-PHASE:SECOND-RUN
 CATEGORIES:Skispringen
 TRANSP:TRANSPARENT
 LOCATION:Groß-Titlis-Schanze HS 140\, Engelberg\, Schweiz
-DTSTART;TZID=Europe/Berlin:20261220T143000
-DTEND;TZID=Europe/Berlin:20261220T150500
+DTSTART;TZID=Europe/Berlin:20261220T142800
 STATUS:CONFIRMED
 X-JULIAN-TIME-STATUS:OFFICIAL-SCHEDULE
 SUMMARY:Skispringen Engelberg HS 140 Einzel (Frauen) – 2. Durchgang
-DESCRIPTION:Separater zweiter Wertungsdurchgang. Beginn und Ende ausdrückl
- ich laut aktuellem offiziellen Engelberger Programm\; bisheriger Quellenko
- nflikt damit geklärt. Geprüft 10.12.2026. Österreichische Zeit\; Änder
- ungen durch Jury/Wetter möglich.
-URL:https://www.weltcup-engelberg.ch/de/tickets-events/programm
-LAST-MODIFIED:20261210T081139Z
+DESCRIPTION:Nachträgliche Zeitkorrektur des zweiten Wertungsdurchgangs aus
+ drücklich laut aktueller FIS-Datenbank (Run 2 loc / Round 2 loc). Keine g
+ eschätzte Start-/Endzeit\; kein zweiter Qualifikationsdurchgang. Geprüft
+  24.12.2026. Österreichische Zeit. Ende nicht bestätigt.
+URL:https://www.fis-ski.com/DB/general/results.html?sectorcode=JP&raceid=78
+ 17
+LAST-MODIFIED:20261224T071604Z
 END:VEVENT
 BEGIN:VEVENT
 UID:3c2f07780bf9531cf5f705293443@julian-wintersport
-DTSTAMP:20261210T081139Z
-SEQUENCE:3
+DTSTAMP:20261224T071604Z
+SEQUENCE:4
 RELATED-TO;RELTYPE=PARENT:691a6970daabd9e4b316e80e8fa4@julian-wintersport
 X-JULIAN-PHASE:SECOND-RUN
 CATEGORIES:Skispringen
 TRANSP:TRANSPARENT
 LOCATION:Groß-Titlis-Schanze HS 140\, Engelberg\, Schweiz
-DTSTART;TZID=Europe/Berlin:20261220T171000
-DTEND;TZID=Europe/Berlin:20261220T174500
+DTSTART;TZID=Europe/Berlin:20261220T170700
 STATUS:CONFIRMED
 X-JULIAN-TIME-STATUS:OFFICIAL-SCHEDULE
 SUMMARY:Skispringen Engelberg HS 140 Einzel (Männer) – 2. Durchgang
-DESCRIPTION:Separater zweiter Wertungsdurchgang. Beginn und Ende ausdrückl
- ich laut aktuellem offiziellen Engelberger Programm\; bisheriger Quellenko
- nflikt damit geklärt. Geprüft 10.12.2026. Österreichische Zeit\; Änder
- ungen durch Jury/Wetter möglich.
-URL:https://www.weltcup-engelberg.ch/de/tickets-events/programm
-LAST-MODIFIED:20261210T081139Z
+DESCRIPTION:Nachträgliche Zeitkorrektur des zweiten Wertungsdurchgangs aus
+ drücklich laut aktueller FIS-Datenbank (Run 2 loc / Round 2 loc). Keine g
+ eschätzte Start-/Endzeit\; kein zweiter Qualifikationsdurchgang. Geprüft
+  24.12.2026. Österreichische Zeit. Ende nicht bestätigt.
+URL:https://www.fis-ski.com/DB/general/results.html?sectorcode=JP&raceid=78
+ 16
+LAST-MODIFIED:20261224T071604Z
 END:VEVENT
 BEGIN:VEVENT
 UID:3dbc28ec8ed67345d304c8fea4a1@julian-wintersport
-DTSTAMP:20261025T154029Z
-SEQUENCE:2
+DTSTAMP:20261224T071604Z
+SEQUENCE:3
 RELATED-TO;RELTYPE=PARENT:10e7940d641ac6de1b9124135126@julian-wintersport
 X-JULIAN-PHASE:SECOND-RUN
 CATEGORIES:Ski alpin
 TRANSP:TRANSPARENT
 LOCATION:Engiadina\, St. Moritz\, Schweiz
 DTSTART;TZID=Europe/Berlin:20261220T123000
-DTEND;TZID=Europe/Berlin:20261220T133000
-STATUS:CONFIRMED
+STATUS:CANCELLED
 X-JULIAN-TIME-STATUS:OFFICIAL-SCHEDULE
-SUMMARY:Ski Alpin St. Moritz Riesenslalom (Frauen) – 2. Durchgang
-DESCRIPTION:Separater 2. Durchgang. Start laut offiziellem Zeitplan. Geprü
- ft am 25.10.2026. Änderungen durch Jury/Wetter möglich. Endzeit als Plan
- ungswert.
-URL:https://assets.fis-ski.com/f/252177/x/8399f37ec9/complett_finaldoc_26_2
- 7_v1_21-10-2026.pdf
+SUMMARY:ABGESAGT – Ski Alpin St. Moritz Riesenslalom (Frauen) – 2. Durc
+ hgang
+DESCRIPTION:Wettbewerb laut aktueller FIS-Datenbank und Veranstalter abgesa
+ gt. Absage gilt auch für den zugehörigen zweiten Durchgang. Geprüft 24.
+ 12.2026\; bestehende UID als Absagemeldung erhalten. Angezeigte Uhrzeit is
+ t die letzte veröffentlichte Planzeit\, keine tatsächlich erfolgte Start
+ zeit. Noch kein ausreichend konkretisierter Ersatztermin für diesen Bewer
+ b in den geprüften FIS-Einträgen.
+URL:https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=13
+ 1606
+LAST-MODIFIED:20261224T071604Z
 END:VEVENT
 BEGIN:VEVENT
 UID:ef4aa93f8b5023fd69440c2cc6f7@julian-wintersport
-DTSTAMP:20261025T154029Z
-SEQUENCE:2
+DTSTAMP:20261224T071604Z
+SEQUENCE:3
 RELATED-TO;RELTYPE=PARENT:1ddf87ddc7f18d9d84e59e9edd23@julian-wintersport
 X-JULIAN-PHASE:SECOND-RUN
 CATEGORIES:Ski alpin
 TRANSP:TRANSPARENT
 LOCATION:Gran Risa\, Alta Badia\, Italien
-DTSTART;TZID=Europe/Berlin:20261220T133000
-DTEND;TZID=Europe/Berlin:20261220T143000
+DTSTART;TZID=Europe/Berlin:20261220T140000
 STATUS:CONFIRMED
 X-JULIAN-TIME-STATUS:OFFICIAL-SCHEDULE
 SUMMARY:Ski Alpin Alta Badia Riesenslalom (Männer) – 2. Durchgang
-DESCRIPTION:Separater 2. Durchgang. Start laut offiziellem Zeitplan. Geprü
- ft am 25.10.2026. Änderungen durch Jury/Wetter möglich. Endzeit als Plan
- ungswert.
-URL:https://assets.fis-ski.com/f/252177/x/8399f37ec9/complett_finaldoc_26_2
- 7_v1_21-10-2026.pdf
+DESCRIPTION:Nachträgliche Zeitkorrektur des zweiten Wertungsdurchgangs aus
+ drücklich laut aktueller FIS-Datenbank (Run 2 loc / Round 2 loc). Keine g
+ eschätzte Start-/Endzeit\; kein zweiter Qualifikationsdurchgang. Geprüft
+  24.12.2026. Österreichische Zeit. Ende nicht bestätigt.
+URL:https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=13
+ 1713
+LAST-MODIFIED:20261224T071604Z
 END:VEVENT
 BEGIN:VEVENT
 UID:29b9ff9e7c41514797865fd6427c@julian-wintersport
@@ -7445,6 +7476,48 @@ DESCRIPTION:Zusätzliche Damen-Qualifikation am 20.12.2026 laut neuem FIS-D
  atenbankeintrag JP8047. Offizielles Engelberger Programm bestätigt Beginn
   12:00 MEZ. Geprüft 10.12.2026. Kein zweiter Qualifikationsdurchgang\; ke
  ine geschätzte Endzeit.
+END:VEVENT
+BEGIN:VEVENT
+UID:fis-AL135937@julian-wintersport
+DTSTAMP:20261224T071604Z
+LAST-MODIFIED:20261224T071604Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Berlin:20270120T103000
+SUMMARY:Ski alpin Kronplatz – Riesenslalom (Damen) – Nachholrennen Trem
+ blant
+CATEGORIES:Ski alpin
+LOCATION:Kronplatz / St. Vigil\, Italien
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-JULIAN-TIME-STATUS:OFFICIAL-SCHEDULE
+URL:https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=13
+ 5937
+DESCRIPTION:Offizielles Nachholrennen für Tremblant 05.12.2026. FIS AL1359
+ 37 und FISI-Meldung vom 18.12.2026 bestätigen 20.01.2027\, erster Lauf 10
+ :30\, zweiter Lauf 13:30 MEZ. Geprüft 24.12.2026. Keine geschätzten Endz
+ eiten. Abgesagter Originaltermin bleibt mit alter UID erhalten.
+END:VEVENT
+BEGIN:VEVENT
+UID:29557a0e582d0b0d2fc790e2a1fe@julian-wintersport
+DTSTAMP:20261224T071604Z
+LAST-MODIFIED:20261224T071604Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Berlin:20270120T133000
+SUMMARY:Ski alpin Kronplatz – Riesenslalom (Damen) – Nachholrennen Trem
+ blant – 2. Durchgang
+CATEGORIES:Ski alpin
+LOCATION:Kronplatz / St. Vigil\, Italien
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-JULIAN-TIME-STATUS:OFFICIAL-SCHEDULE
+URL:https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=13
+ 5937
+DESCRIPTION:Offizielles Nachholrennen für Tremblant 05.12.2026. FIS AL1359
+ 37 und FISI-Meldung vom 18.12.2026 bestätigen 20.01.2027\, erster Lauf 10
+ :30\, zweiter Lauf 13:30 MEZ. Geprüft 24.12.2026. Keine geschätzten Endz
+ eiten. Abgesagter Originaltermin bleibt mit alter UID erhalten.
+RELATED-TO:fis-AL135937@julian-wintersport
+X-JULIAN-PHASE:SECOND-RUN
 END:VEVENT
 END:VCALENDAR
 
