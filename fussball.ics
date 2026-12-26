@@ -1464,15 +1464,16 @@ LAST-MODIFIED:20261219T095001Z
 END:VEVENT
 BEGIN:VEVENT
 UID:3acd4934@fussball-kalender.julian
-DTSTAMP:20261215T060754Z
-LAST-MODIFIED:20261215T060754Z
-SEQUENCE:1
-DTSTART:20270214T133000Z
-DTEND:20270214T153000Z
+DTSTAMP:20261226T094721Z
+LAST-MODIFIED:20261226T094721Z
+SEQUENCE:2
+DTSTART:20270213T160000Z
+DTEND:20270213T180000Z
 SUMMARY:SCR Altach – LASK
 LOCATION:Stadion Schnabelholz
-DESCRIPTION:LASK – Bundesliga. Anstoß offiziell bestätigt. Quelle: http
- s://www.lask.at/de/m/news/spieltermine-fuer-die-runden-17-bis-22-fixiert
+DESCRIPTION:LASK – Bundesliga. Neuer Anstoß: 13.02.2027 um 17:00 Uhr (Eu
+ rope/Vienna). Quelle: https://www.lask.at/de/m/matches/pros/admiral-bundes
+ liga-26-27/20-runde-10
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -2576,268 +2577,220 @@ LAST-MODIFIED:20261017T081125Z
 END:VEVENT
 BEGIN:VEVENT
 UID:bw-2liga-2026-27-56923@fussball-kalender.julian
-DTSTAMP:20261031T094922Z
-DTSTART:20270226T173000Z
-DTEND:20270228T113000Z
-SUMMARY:Zeitfenster vorläufig: FAC WIEN – FC Blau-Weiß Linz
+DTSTAMP:20261226T094721Z
+DTSTART:20270226T193000Z
+DTEND:20270226T213000Z
+SUMMARY:Termin vorläufig: FAC WIEN – FC Blau-Weiß Linz
 LOCATION:FAC Platz
-DESCRIPTION:Blau-Weiß Linz – ADMIRAL 2. Liga 2026/27\, Runde 17. Offizie
- lles Terminfenster: 26.02.2027 bis 28.02.2027. Anstoßzeit noch nicht fest
- gelegt. Vorläufiges durchgehendes Auswahlfenster anhand der offiziellen A
- nstoß-Slots (Europe/Vienna)\; kein bestätigter Anstoß und keine tatsäc
- hliche Spieldauer. Ende enthält 2 Stunden Planungsreserve nach dem späte
- sten regulären Anstoß. Sonderansetzungen bleiben möglich. Quelle: https
- ://www.2liga.at/de/spielbericht/saison-2026-2027/56923/vorbericht\nZeitfen
- ster-Quellen: https://www.2liga.at/de/news/artikel/spielplan-der-admiral-2
- -liga-2026-27 sowie Spielbetriebsrichtlinien §6 (Stand 18.10.2026).
+DESCRIPTION:FC Blau-Weiß Linz – ADMIRAL 2. Liga 2026/27. Geplanter Ansto
+ ß gemäß Vereinsveröffentlichung vom 23.12.2026. Termin bleibt bis zur 
+ endgültigen TV-Auswahl vorläufig. Kalenderdauer: 2 Stunden Planungsreser
+ ve. Quelle: https://blauweiss-linz.at/news/neuigkeiten/spielplan-fuer-die-
+ fruehjahrssaison-2027-fixiert/
 URL:https://www.2liga.at/de/spielbericht/saison-2026-2027/56923/vorbericht
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
-SEQUENCE:2
-LAST-MODIFIED:20261031T094922Z
+SEQUENCE:3
+LAST-MODIFIED:20261226T094721Z
 END:VEVENT
 BEGIN:VEVENT
 UID:bw-2liga-2026-27-56929@fussball-kalender.julian
-DTSTAMP:20261031T094922Z
-DTSTART:20270305T173000Z
-DTEND:20270307T113000Z
-SUMMARY:Zeitfenster vorläufig: FC Blau-Weiß Linz – First Vienna FC 1894
+DTSTAMP:20261226T094721Z
+DTSTART:20270305T193000Z
+DTEND:20270305T213000Z
+SUMMARY:Termin vorläufig: FC Blau-Weiß Linz – First Vienna FC 1894
 LOCATION:Hofmann Personal Stadion
-DESCRIPTION:Blau-Weiß Linz – ADMIRAL 2. Liga 2026/27\, Runde 18. Offizie
- lles Terminfenster: 05.03.2027 bis 07.03.2027. Anstoßzeit noch nicht fest
- gelegt. Vorläufiges durchgehendes Auswahlfenster anhand der offiziellen A
- nstoß-Slots (Europe/Vienna)\; kein bestätigter Anstoß und keine tatsäc
- hliche Spieldauer. Ende enthält 2 Stunden Planungsreserve nach dem späte
- sten regulären Anstoß. Sonderansetzungen bleiben möglich. Quelle: https
- ://www.2liga.at/de/spielbericht/saison-2026-2027/56929/vorbericht\nZeitfen
- ster-Quellen: https://www.2liga.at/de/news/artikel/spielplan-der-admiral-2
- -liga-2026-27 sowie Spielbetriebsrichtlinien §6 (Stand 18.10.2026).
+DESCRIPTION:FC Blau-Weiß Linz – ADMIRAL 2. Liga 2026/27. Geplanter Ansto
+ ß gemäß Vereinsveröffentlichung vom 23.12.2026. Termin bleibt bis zur 
+ endgültigen TV-Auswahl vorläufig. Kalenderdauer: 2 Stunden Planungsreser
+ ve. Quelle: https://blauweiss-linz.at/news/neuigkeiten/spielplan-fuer-die-
+ fruehjahrssaison-2027-fixiert/
 URL:https://www.2liga.at/de/spielbericht/saison-2026-2027/56929/vorbericht
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
-SEQUENCE:2
-LAST-MODIFIED:20261031T094922Z
+SEQUENCE:3
+LAST-MODIFIED:20261226T094721Z
 END:VEVENT
 BEGIN:VEVENT
 UID:bw-2liga-2026-27-56941@fussball-kalender.julian
-DTSTAMP:20261031T094922Z
+DTSTAMP:20261226T094721Z
 DTSTART:20270312T173000Z
-DTEND:20270314T113000Z
-SUMMARY:Zeitfenster vorläufig: FC Hertha Wels – FC Blau-Weiß Linz
+DTEND:20270312T193000Z
+SUMMARY:Termin vorläufig: FC Hertha Wels – FC Blau-Weiß Linz
 LOCATION:eww Stadion
-DESCRIPTION:Blau-Weiß Linz – ADMIRAL 2. Liga 2026/27\, Runde 19. Offizie
- lles Terminfenster: 12.03.2027 bis 14.03.2027. Anstoßzeit noch nicht fest
- gelegt. Vorläufiges durchgehendes Auswahlfenster anhand der offiziellen A
- nstoß-Slots (Europe/Vienna)\; kein bestätigter Anstoß und keine tatsäc
- hliche Spieldauer. Ende enthält 2 Stunden Planungsreserve nach dem späte
- sten regulären Anstoß. Sonderansetzungen bleiben möglich. Quelle: https
- ://www.2liga.at/de/spielbericht/saison-2026-2027/56941/vorbericht\nZeitfen
- ster-Quellen: https://www.2liga.at/de/news/artikel/spielplan-der-admiral-2
- -liga-2026-27 sowie Spielbetriebsrichtlinien §6 (Stand 18.10.2026).
+DESCRIPTION:FC Blau-Weiß Linz – ADMIRAL 2. Liga 2026/27. Geplanter Ansto
+ ß gemäß Vereinsveröffentlichung vom 23.12.2026. Termin bleibt bis zur 
+ endgültigen TV-Auswahl vorläufig. Kalenderdauer: 2 Stunden Planungsreser
+ ve. Quelle: https://blauweiss-linz.at/news/neuigkeiten/spielplan-fuer-die-
+ fruehjahrssaison-2027-fixiert/
 URL:https://www.2liga.at/de/spielbericht/saison-2026-2027/56941/vorbericht
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
-SEQUENCE:2
-LAST-MODIFIED:20261031T094922Z
+SEQUENCE:3
+LAST-MODIFIED:20261226T094721Z
 END:VEVENT
 BEGIN:VEVENT
 UID:bw-2liga-2026-27-56945@fussball-kalender.julian
-DTSTAMP:20261031T094922Z
-DTSTART:20270319T173000Z
-DTEND:20270321T113000Z
-SUMMARY:Zeitfenster vorläufig: FC Blau-Weiß Linz – KSV 1919
+DTSTAMP:20261226T094721Z
+DTSTART:20270320T163000Z
+DTEND:20270320T183000Z
+SUMMARY:Termin vorläufig: FC Blau-Weiß Linz – KSV 1919
 LOCATION:Hofmann Personal Stadion
-DESCRIPTION:Blau-Weiß Linz – ADMIRAL 2. Liga 2026/27\, Runde 20. Offizie
- lles Terminfenster: 19.03.2027 bis 21.03.2027. Anstoßzeit noch nicht fest
- gelegt. Vorläufiges durchgehendes Auswahlfenster anhand der offiziellen A
- nstoß-Slots (Europe/Vienna)\; kein bestätigter Anstoß und keine tatsäc
- hliche Spieldauer. Ende enthält 2 Stunden Planungsreserve nach dem späte
- sten regulären Anstoß. Sonderansetzungen bleiben möglich. Quelle: https
- ://www.2liga.at/de/spielbericht/saison-2026-2027/56945/vorbericht\nZeitfen
- ster-Quellen: https://www.2liga.at/de/news/artikel/spielplan-der-admiral-2
- -liga-2026-27 sowie Spielbetriebsrichtlinien §6 (Stand 18.10.2026).
+DESCRIPTION:FC Blau-Weiß Linz – ADMIRAL 2. Liga 2026/27. Geplanter Ansto
+ ß gemäß Vereinsveröffentlichung vom 23.12.2026. Termin bleibt bis zur 
+ endgültigen TV-Auswahl vorläufig. Kalenderdauer: 2 Stunden Planungsreser
+ ve. Quelle: https://blauweiss-linz.at/news/neuigkeiten/spielplan-fuer-die-
+ fruehjahrssaison-2027-fixiert/
 URL:https://www.2liga.at/de/spielbericht/saison-2026-2027/56945/vorbericht
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
-SEQUENCE:2
-LAST-MODIFIED:20261031T094922Z
+SEQUENCE:3
+LAST-MODIFIED:20261226T094721Z
 END:VEVENT
 BEGIN:VEVENT
 UID:bw-2liga-2026-27-56960@fussball-kalender.julian
-DTSTAMP:20261031T094922Z
+DTSTAMP:20261226T094721Z
 DTSTART:20270402T163000Z
-DTEND:20270404T103000Z
-SUMMARY:Zeitfenster vorläufig: FC Wacker Innsbruck – FC Blau-Weiß Linz
+DTEND:20270402T183000Z
+SUMMARY:Termin vorläufig: FC Wacker Innsbruck – FC Blau-Weiß Linz
 LOCATION:Tivoli Stadion
-DESCRIPTION:Blau-Weiß Linz – ADMIRAL 2. Liga 2026/27\, Runde 21. Offizie
- lles Terminfenster: 02.04.2027 bis 04.04.2027. Anstoßzeit noch nicht fest
- gelegt. Vorläufiges durchgehendes Auswahlfenster anhand der offiziellen A
- nstoß-Slots (Europe/Vienna)\; kein bestätigter Anstoß und keine tatsäc
- hliche Spieldauer. Ende enthält 2 Stunden Planungsreserve nach dem späte
- sten regulären Anstoß. Sonderansetzungen bleiben möglich. Quelle: https
- ://www.2liga.at/de/spielbericht/saison-2026-2027/56960/vorbericht\nZeitfen
- ster-Quellen: https://www.2liga.at/de/news/artikel/spielplan-der-admiral-2
- -liga-2026-27 sowie Spielbetriebsrichtlinien §6 (Stand 18.10.2026).
+DESCRIPTION:FC Blau-Weiß Linz – ADMIRAL 2. Liga 2026/27. Geplanter Ansto
+ ß gemäß Vereinsveröffentlichung vom 23.12.2026. Termin bleibt bis zur 
+ endgültigen TV-Auswahl vorläufig. Kalenderdauer: 2 Stunden Planungsreser
+ ve. Quelle: https://blauweiss-linz.at/news/neuigkeiten/spielplan-fuer-die-
+ fruehjahrssaison-2027-fixiert/
 URL:https://www.2liga.at/de/spielbericht/saison-2026-2027/56960/vorbericht
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
-SEQUENCE:2
-LAST-MODIFIED:20261031T094922Z
+SEQUENCE:3
+LAST-MODIFIED:20261226T094721Z
 END:VEVENT
 BEGIN:VEVENT
 UID:bw-2liga-2026-27-56961@fussball-kalender.julian
-DTSTAMP:20261031T094922Z
-DTSTART:20270406T163000Z
-DTEND:20270407T203000Z
-SUMMARY:Zeitfenster vorläufig: FC Blau-Weiß Linz – SV Austria Salzburg
+DTSTAMP:20261226T094721Z
+DTSTART:20270407T163000Z
+DTEND:20270407T183000Z
+SUMMARY:Termin vorläufig: FC Blau-Weiß Linz – SV Austria Salzburg
 LOCATION:Hofmann Personal Stadion
-DESCRIPTION:Blau-Weiß Linz – ADMIRAL 2. Liga 2026/27\, Runde 22. Offizie
- lles Terminfenster: 06.04.2027 bis 07.04.2027. Anstoßzeit noch nicht fest
- gelegt. Vorläufiges durchgehendes Auswahlfenster anhand der offiziellen A
- nstoß-Slots (Europe/Vienna)\; kein bestätigter Anstoß und keine tatsäc
- hliche Spieldauer. Ende enthält 2 Stunden Planungsreserve nach dem späte
- sten regulären Anstoß. Sonderansetzungen bleiben möglich. Quelle: https
- ://www.2liga.at/de/spielbericht/saison-2026-2027/56961/vorbericht\nZeitfen
- ster-Quellen: https://www.2liga.at/de/news/artikel/spielplan-der-admiral-2
- -liga-2026-27 sowie Spielbetriebsrichtlinien §6 (Stand 18.10.2026).
+DESCRIPTION:FC Blau-Weiß Linz – ADMIRAL 2. Liga 2026/27. Geplanter Ansto
+ ß gemäß Vereinsveröffentlichung vom 23.12.2026. Termin bleibt bis zur 
+ endgültigen TV-Auswahl vorläufig. Kalenderdauer: 2 Stunden Planungsreser
+ ve. Quelle: https://blauweiss-linz.at/news/neuigkeiten/spielplan-fuer-die-
+ fruehjahrssaison-2027-fixiert/
 URL:https://www.2liga.at/de/spielbericht/saison-2026-2027/56961/vorbericht
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
-SEQUENCE:2
-LAST-MODIFIED:20261031T094922Z
+SEQUENCE:3
+LAST-MODIFIED:20261226T094721Z
 END:VEVENT
 BEGIN:VEVENT
 UID:bw-2liga-2026-27-56969@fussball-kalender.julian
-DTSTAMP:20261031T094922Z
-DTSTART:20270409T163000Z
-DTEND:20270411T103000Z
-SUMMARY:Zeitfenster vorläufig: Admira Wacker – FC Blau-Weiß Linz
+DTSTAMP:20261226T094721Z
+DTSTART:20270410T133000Z
+DTEND:20270410T153000Z
+SUMMARY:Termin vorläufig: Admira Wacker – FC Blau-Weiß Linz
 LOCATION:DATENPOL ARENA
-DESCRIPTION:Blau-Weiß Linz – ADMIRAL 2. Liga 2026/27\, Runde 23. Offizie
- lles Terminfenster: 09.04.2027 bis 11.04.2027. Anstoßzeit noch nicht fest
- gelegt. Vorläufiges durchgehendes Auswahlfenster anhand der offiziellen A
- nstoß-Slots (Europe/Vienna)\; kein bestätigter Anstoß und keine tatsäc
- hliche Spieldauer. Ende enthält 2 Stunden Planungsreserve nach dem späte
- sten regulären Anstoß. Sonderansetzungen bleiben möglich. Quelle: https
- ://www.2liga.at/de/spielbericht/saison-2026-2027/56969/vorbericht\nZeitfen
- ster-Quellen: https://www.2liga.at/de/news/artikel/spielplan-der-admiral-2
- -liga-2026-27 sowie Spielbetriebsrichtlinien §6 (Stand 18.10.2026).
+DESCRIPTION:FC Blau-Weiß Linz – ADMIRAL 2. Liga 2026/27. Geplanter Ansto
+ ß gemäß Vereinsveröffentlichung vom 23.12.2026. Termin bleibt bis zur 
+ endgültigen TV-Auswahl vorläufig. Kalenderdauer: 2 Stunden Planungsreser
+ ve. Quelle: https://blauweiss-linz.at/news/neuigkeiten/spielplan-fuer-die-
+ fruehjahrssaison-2027-fixiert/
 URL:https://www.2liga.at/de/spielbericht/saison-2026-2027/56969/vorbericht
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
-SEQUENCE:2
-LAST-MODIFIED:20261031T094922Z
+SEQUENCE:3
+LAST-MODIFIED:20261226T094721Z
 END:VEVENT
 BEGIN:VEVENT
 UID:bw-2liga-2026-27-56977@fussball-kalender.julian
-DTSTAMP:20261031T094922Z
-DTSTART:20270416T163000Z
-DTEND:20270418T103000Z
-SUMMARY:Zeitfenster vorläufig: FC Blau-Weiß Linz – Young Violets Austri
- a Wien
+DTSTAMP:20261226T094721Z
+DTSTART:20270417T153000Z
+DTEND:20270417T173000Z
+SUMMARY:Termin vorläufig: FC Blau-Weiß Linz – Young Violets Austria Wie
+ n
 LOCATION:Hofmann Personal Stadion
-DESCRIPTION:Blau-Weiß Linz – ADMIRAL 2. Liga 2026/27\, Runde 24. Offizie
- lles Terminfenster: 16.04.2027 bis 18.04.2027. Anstoßzeit noch nicht fest
- gelegt. Vorläufiges durchgehendes Auswahlfenster anhand der offiziellen A
- nstoß-Slots (Europe/Vienna)\; kein bestätigter Anstoß und keine tatsäc
- hliche Spieldauer. Ende enthält 2 Stunden Planungsreserve nach dem späte
- sten regulären Anstoß. Sonderansetzungen bleiben möglich. Quelle: https
- ://www.2liga.at/de/spielbericht/saison-2026-2027/56977/vorbericht\nZeitfen
- ster-Quellen: https://www.2liga.at/de/news/artikel/spielplan-der-admiral-2
- -liga-2026-27 sowie Spielbetriebsrichtlinien §6 (Stand 18.10.2026).
+DESCRIPTION:FC Blau-Weiß Linz – ADMIRAL 2. Liga 2026/27. Geplanter Ansto
+ ß gemäß Vereinsveröffentlichung vom 23.12.2026. Termin bleibt bis zur 
+ endgültigen TV-Auswahl vorläufig. Kalenderdauer: 2 Stunden Planungsreser
+ ve. Quelle: https://blauweiss-linz.at/news/neuigkeiten/spielplan-fuer-die-
+ fruehjahrssaison-2027-fixiert/
 URL:https://www.2liga.at/de/spielbericht/saison-2026-2027/56977/vorbericht
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
-SEQUENCE:2
-LAST-MODIFIED:20261031T094922Z
+SEQUENCE:3
+LAST-MODIFIED:20261226T094721Z
 END:VEVENT
 BEGIN:VEVENT
 UID:bw-2liga-2026-27-56985@fussball-kalender.julian
-DTSTAMP:20261031T094922Z
-DTSTART:20270423T163000Z
-DTEND:20270425T103000Z
-SUMMARY:Zeitfenster vorläufig: FC Blau-Weiß Linz – SKN St. Pölten
+DTSTAMP:20261226T094721Z
+DTSTART:20270424T153000Z
+DTEND:20270424T173000Z
+SUMMARY:Termin vorläufig: FC Blau-Weiß Linz – SKN St. Pölten
 LOCATION:Hofmann Personal Stadion
-DESCRIPTION:Blau-Weiß Linz – ADMIRAL 2. Liga 2026/27\, Runde 25. Offizie
- lles Terminfenster: 23.04.2027 bis 25.04.2027. Anstoßzeit noch nicht fest
- gelegt. Vorläufiges durchgehendes Auswahlfenster anhand der offiziellen A
- nstoß-Slots (Europe/Vienna)\; kein bestätigter Anstoß und keine tatsäc
- hliche Spieldauer. Ende enthält 2 Stunden Planungsreserve nach dem späte
- sten regulären Anstoß. Sonderansetzungen bleiben möglich. Quelle: https
- ://www.2liga.at/de/spielbericht/saison-2026-2027/56985/vorbericht\nZeitfen
- ster-Quellen: https://www.2liga.at/de/news/artikel/spielplan-der-admiral-2
- -liga-2026-27 sowie Spielbetriebsrichtlinien §6 (Stand 18.10.2026).
+DESCRIPTION:FC Blau-Weiß Linz – ADMIRAL 2. Liga 2026/27. Geplanter Ansto
+ ß gemäß Vereinsveröffentlichung vom 23.12.2026. Termin bleibt bis zur 
+ endgültigen TV-Auswahl vorläufig. Kalenderdauer: 2 Stunden Planungsreser
+ ve. Quelle: https://blauweiss-linz.at/news/neuigkeiten/spielplan-fuer-die-
+ fruehjahrssaison-2027-fixiert/
 URL:https://www.2liga.at/de/spielbericht/saison-2026-2027/56985/vorbericht
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
-SEQUENCE:2
-LAST-MODIFIED:20261031T094922Z
+SEQUENCE:3
+LAST-MODIFIED:20261226T094721Z
 END:VEVENT
 BEGIN:VEVENT
 UID:bw-2liga-2026-27-56999@fussball-kalender.julian
-DTSTAMP:20261031T094922Z
+DTSTAMP:20261226T094721Z
 DTSTART:20270430T163000Z
-DTEND:20270502T103000Z
-SUMMARY:Zeitfenster vorläufig: SK Sturm Graz II – FC Blau-Weiß Linz
+DTEND:20270430T183000Z
+SUMMARY:Termin vorläufig: SK Sturm Graz II – FC Blau-Weiß Linz
 LOCATION:Solarstadion Gleisdorf
-DESCRIPTION:Blau-Weiß Linz – ADMIRAL 2. Liga 2026/27\, Runde 26. Offizie
- lles Terminfenster: 30.04.2027 bis 02.05.2027. Anstoßzeit noch nicht fest
- gelegt. Vorläufiges durchgehendes Auswahlfenster anhand der offiziellen A
- nstoß-Slots (Europe/Vienna)\; kein bestätigter Anstoß und keine tatsäc
- hliche Spieldauer. Ende enthält 2 Stunden Planungsreserve nach dem späte
- sten regulären Anstoß. Sonderansetzungen bleiben möglich. Quelle: https
- ://www.2liga.at/de/spielbericht/saison-2026-2027/56999/vorbericht\nZeitfen
- ster-Quellen: https://www.2liga.at/de/news/artikel/spielplan-der-admiral-2
- -liga-2026-27 sowie Spielbetriebsrichtlinien §6 (Stand 18.10.2026).
+DESCRIPTION:FC Blau-Weiß Linz – ADMIRAL 2. Liga 2026/27. Geplanter Ansto
+ ß gemäß Vereinsveröffentlichung vom 23.12.2026. Termin bleibt bis zur 
+ endgültigen TV-Auswahl vorläufig. Kalenderdauer: 2 Stunden Planungsreser
+ ve. Quelle: https://blauweiss-linz.at/news/neuigkeiten/spielplan-fuer-die-
+ fruehjahrssaison-2027-fixiert/
 URL:https://www.2liga.at/de/spielbericht/saison-2026-2027/56999/vorbericht
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
-SEQUENCE:2
-LAST-MODIFIED:20261031T094922Z
+SEQUENCE:3
+LAST-MODIFIED:20261226T094721Z
 END:VEVENT
 BEGIN:VEVENT
 UID:bw-2liga-2026-27-57002@fussball-kalender.julian
-DTSTAMP:20261031T094922Z
+DTSTAMP:20261226T094721Z
 DTSTART:20270507T163000Z
-DTEND:20270509T103000Z
-SUMMARY:Zeitfenster vorläufig: FC Liefering – FC Blau-Weiß Linz
+DTEND:20270507T183000Z
+SUMMARY:Termin vorläufig: FC Liefering – FC Blau-Weiß Linz
 LOCATION:Red Bull Arena
-DESCRIPTION:Blau-Weiß Linz – ADMIRAL 2. Liga 2026/27\, Runde 27. Offizie
- lles Terminfenster: 07.05.2027 bis 09.05.2027. Anstoßzeit noch nicht fest
- gelegt. Vorläufiges durchgehendes Auswahlfenster anhand der offiziellen A
- nstoß-Slots (Europe/Vienna)\; kein bestätigter Anstoß und keine tatsäc
- hliche Spieldauer. Ende enthält 2 Stunden Planungsreserve nach dem späte
- sten regulären Anstoß. Sonderansetzungen bleiben möglich. Quelle: https
- ://www.2liga.at/de/spielbericht/saison-2026-2027/57002/vorbericht\nZeitfen
- ster-Quellen: https://www.2liga.at/de/news/artikel/spielplan-der-admiral-2
- -liga-2026-27 sowie Spielbetriebsrichtlinien §6 (Stand 18.10.2026).
+DESCRIPTION:FC Blau-Weiß Linz – ADMIRAL 2. Liga 2026/27. Geplanter Ansto
+ ß gemäß Vereinsveröffentlichung vom 23.12.2026. Termin bleibt bis zur 
+ endgültigen TV-Auswahl vorläufig. Kalenderdauer: 2 Stunden Planungsreser
+ ve. Quelle: https://blauweiss-linz.at/news/neuigkeiten/spielplan-fuer-die-
+ fruehjahrssaison-2027-fixiert/
 URL:https://www.2liga.at/de/spielbericht/saison-2026-2027/57002/vorbericht
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
-SEQUENCE:2
-LAST-MODIFIED:20261031T094922Z
+SEQUENCE:3
+LAST-MODIFIED:20261226T094721Z
 END:VEVENT
 BEGIN:VEVENT
 UID:bw-2liga-2026-27-57009@fussball-kalender.julian
-DTSTAMP:20261031T094922Z
+DTSTAMP:20261226T094721Z
 DTSTART:20270514T163000Z
-DTEND:20270514T203000Z
-SUMMARY:Zeitfenster vorläufig: FC Blau-Weiß Linz – SK Rapid II
+DTEND:20270514T183000Z
+SUMMARY:Termin vorläufig: FC Blau-Weiß Linz – SK Rapid II
 LOCATION:Hofmann Personal Stadion
-DESCRIPTION:Blau-Weiß Linz – ADMIRAL 2. Liga 2026/27\, Runde 28. Offizie
- lles Terminfenster: 14.05.2027. Anstoßzeit noch nicht festgelegt. Vorläu
- figes durchgehendes Auswahlfenster anhand der offiziellen Anstoß-Slots (E
- urope/Vienna)\; kein bestätigter Anstoß und keine tatsächliche Spieldau
- er. Ende enthält 2 Stunden Planungsreserve nach dem spätesten regulären
-  Anstoß. Sonderansetzungen bleiben möglich. Quelle: https://www.2liga.at
- /de/spielbericht/saison-2026-2027/57009/vorbericht\nZeitfenster-Quellen: h
- ttps://www.2liga.at/de/news/artikel/spielplan-der-admiral-2-liga-2026-27 s
- owie Spielbetriebsrichtlinien §6 (Stand 18.10.2026).
+DESCRIPTION:FC Blau-Weiß Linz – ADMIRAL 2. Liga 2026/27. Geplanter Ansto
+ ß gemäß Vereinsveröffentlichung vom 23.12.2026. Termin bleibt bis zur 
+ endgültigen TV-Auswahl vorläufig. Kalenderdauer: 2 Stunden Planungsreser
+ ve. Quelle: https://blauweiss-linz.at/news/neuigkeiten/spielplan-fuer-die-
+ fruehjahrssaison-2027-fixiert/
 URL:https://www.2liga.at/de/spielbericht/saison-2026-2027/57009/vorbericht
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
-SEQUENCE:2
-LAST-MODIFIED:20261031T094922Z
+SEQUENCE:3
+LAST-MODIFIED:20261226T094721Z
 END:VEVENT
 BEGIN:VEVENT
 UID:bw-2liga-2026-27-57024@fussball-kalender.julian
