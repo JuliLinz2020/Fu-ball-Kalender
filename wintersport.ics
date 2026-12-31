@@ -309,20 +309,23 @@ URL:https://calovo.de/f/sportschau/biathlon
 END:VEVENT
 BEGIN:VEVENT
 UID:437aae0aac05829ea8590fbe6f83@julian-wintersport
-DTSTAMP:20261203T075436Z
+DTSTAMP:20261231T074324Z
 DTSTART;TZID=Europe/Berlin:20261128T203000
 STATUS:CANCELLED
-SEQUENCE:265
+SEQUENCE:266
 LOCATION:East Village\, Copper Mountain\, CO\, USA
 SUMMARY:ABGESAGT – Ski Alpin Copper Mountain Super-G (Männer)
 CATEGORIES:Ski alpin
 TRANSP:TRANSPARENT
-DESCRIPTION:Herren-Super-G Copper Mountain am 28.11.2026 laut FIS abgesagt.
-  Letzte FIS-Planzeit 20:30 MEZ\; keine tatsächlich erfolgte Startzeit. Na
- chgetragen 03.12.2026. UID als Absagemeldung erhalten.
+DESCRIPTION:Copper Mountain Herren-Super-G am 28.11.2026 abgesagt. Bestäti
+ gtes Nachholrennen Wengen am 14.01.2027\, 12:30 MEZ laut FIS AL135967 und 
+ Lauberhorn-Veranstalterprogramm\, separat eingetragen. Angezeigte Uhrzeit 
+ des abgesagten Originals bleibt die letzte Planzeit\, keine tatsächlich e
+ rfolgte Startzeit. Geprüft 31.12.2026\; ursprüngliche UID als Absagemeld
+ ung erhalten.
 URL:https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=13
  1697
-LAST-MODIFIED:20261203T075436Z
+LAST-MODIFIED:20261231T074324Z
 END:VEVENT
 BEGIN:VEVENT
 UID:7ef3faef4538a32de5b129954cef@julian-wintersport
@@ -1246,23 +1249,23 @@ URL:https://calovo.de/f/sportschau/skispringen
 END:VEVENT
 BEGIN:VEVENT
 UID:f99d0f7b426eed8e5865363220e3@julian-wintersport
-DTSTAMP:20261224T071604Z
+DTSTAMP:20261231T074324Z
 DTSTART;TZID=Europe/Berlin:20261219T133000
 STATUS:CANCELLED
-SEQUENCE:265
+SEQUENCE:266
 LOCATION:Saslong\, Gröden\, Italien
 SUMMARY:ABGESAGT – Ski Alpin Val Gardena / Gröden Abfahrt (Männer)
 CATEGORIES:Ski alpin
 TRANSP:TRANSPARENT
-DESCRIPTION:Wettbewerb laut aktueller FIS-Datenbank und Veranstalter abgesa
- gt. Absage gilt auch für den zugehörigen zweiten Durchgang. Geprüft 24.
- 12.2026\; bestehende UID als Absagemeldung erhalten. Angezeigte Uhrzeit is
- t die letzte veröffentlichte Planzeit\, keine tatsächlich erfolgte Start
- zeit. Noch kein ausreichend konkretisierter Ersatztermin für diesen Bewer
- b in den geprüften FIS-Einträgen.
+DESCRIPTION:Gröden Herren-Abfahrt am 19.12.2026 abgesagt. Bestätigtes Nac
+ hholrennen Saalbach am 26.02.2027\, 11:30 MEZ laut FIS AL135968 (Datum)\, 
+ ÖSV und aktuellem Veranstalterprogramm (Uhrzeit)\, separat eingetragen. A
+ ngezeigte Uhrzeit des abgesagten Originals bleibt die letzte Planzeit\, ke
+ ine tatsächlich erfolgte Startzeit. Geprüft 31.12.2026\; ursprüngliche 
+ UID als Absagemeldung erhalten.
 URL:https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=13
  1712
-LAST-MODIFIED:20261224T071604Z
+LAST-MODIFIED:20261231T074324Z
 END:VEVENT
 BEGIN:VEVENT
 UID:10e7940d641ac6de1b9124135126@julian-wintersport
@@ -5385,27 +5388,25 @@ URL:https://assets.fis-ski.com/f/252177/x/8399f37ec9/complett_finaldoc_26_2
 END:VEVENT
 BEGIN:VEVENT
 UID:c7ae36fb0e4e443d4e12531917e0@julian-wintersport
-DTSTAMP:20261025T153149Z
-SEQUENCE:1
+DTSTAMP:20261231T074324Z
+SEQUENCE:2
 RELATED-TO;RELTYPE=PARENT:2e9ac5d796b8db000d1039a76d6c@julian-wintersport
 X-JULIAN-PHASE:SECOND-RUN
 CATEGORIES:Skispringen
 TRANSP:TRANSPARENT
 LOCATION:Schattenbergschanze HS 137\, Oberstdorf\, Deutschland
-DTSTART;VALUE=DATE:20261228
-DTEND;VALUE=DATE:20261229
-STATUS:TENTATIVE
-X-JULIAN-TIME-STATUS:UNCONFIRMED
+DTSTART;TZID=Europe/Berlin:20261228T161000
+STATUS:CONFIRMED
+X-JULIAN-TIME-STATUS:OFFICIAL-SCHEDULE
 SUMMARY:Skispringen Vierschanzentournee Oberstdorf (Frauen) – 2. Durchgan
- g – Uhrzeit offen
-DESCRIPTION:Terminmarker\, kein ganztägiger Wettkampf. Startzeit des 2. Du
- rchgang noch nicht verifiziert\; Start nach dem ersten Durchgang gemäß o
- ffiziellem Ablauf und Wetter. Keine geschätzte Uhrzeit. Der Marker erhäl
- t nach Bekanntgabe der Zeit dieselbe UID. Datum/Ort wie beim Haupttermin\;
-  Änderungen möglich. Zweiter Wertungsdurchgang dieses Tages\; nicht auto
- matisch Finaldurchgang. Je nach Wettkampfformat sind weitere Durchgänge m
- öglich\; kein zweiter Qualifikationsdurchgang.
-URL:https://calovo.de/f/sportschau/skispringen
+ g
+DESCRIPTION:Nachträglich bestätigte Startzeit des zweiten Wertungsdurchga
+ ngs Oberstdorf ausdrücklich laut Round 2 loc der aktuellen FIS-Datenbank.
+  Geprüft 31.12.2026\; österreichische Zeit. Ende nicht bestätigt. Kein 
+ zweiter Qualifikationsdurchgang und keine geschätzte Start-/Endzeit.
+URL:https://www.fis-ski.com/DB/general/results.html?sectorcode=JP&raceid=78
+ 29
+LAST-MODIFIED:20261231T074324Z
 END:VEVENT
 BEGIN:VEVENT
 UID:26b6d16e11da7db67a26fe59ae61@julian-wintersport
@@ -5429,27 +5430,25 @@ URL:https://assets.fis-ski.com/f/252177/x/8399f37ec9/complett_finaldoc_26_2
 END:VEVENT
 BEGIN:VEVENT
 UID:b81760bbdab83b49c525dc5db114@julian-wintersport
-DTSTAMP:20261025T153149Z
-SEQUENCE:1
+DTSTAMP:20261231T074324Z
+SEQUENCE:2
 RELATED-TO;RELTYPE=PARENT:a2f06aeddce38531c64bf3c51baf@julian-wintersport
 X-JULIAN-PHASE:SECOND-RUN
 CATEGORIES:Skispringen
 TRANSP:TRANSPARENT
 LOCATION:Schattenbergschanze HS 137\, Oberstdorf\, Deutschland
-DTSTART;VALUE=DATE:20261229
-DTEND;VALUE=DATE:20261230
-STATUS:TENTATIVE
-X-JULIAN-TIME-STATUS:UNCONFIRMED
+DTSTART;TZID=Europe/Berlin:20261229T175000
+STATUS:CONFIRMED
+X-JULIAN-TIME-STATUS:OFFICIAL-SCHEDULE
 SUMMARY:Skispringen Vierschanzentournee Oberstdorf (Männer) – 2. Durchga
- ng – Uhrzeit offen
-DESCRIPTION:Terminmarker\, kein ganztägiger Wettkampf. Startzeit des 2. Du
- rchgang noch nicht verifiziert\; Start nach dem ersten Durchgang gemäß o
- ffiziellem Ablauf und Wetter. Keine geschätzte Uhrzeit. Der Marker erhäl
- t nach Bekanntgabe der Zeit dieselbe UID. Datum/Ort wie beim Haupttermin\;
-  Änderungen möglich. Zweiter Wertungsdurchgang dieses Tages\; nicht auto
- matisch Finaldurchgang. Je nach Wettkampfformat sind weitere Durchgänge m
- öglich\; kein zweiter Qualifikationsdurchgang.
-URL:https://calovo.de/f/sportschau/skispringen
+ ng
+DESCRIPTION:Nachträglich bestätigte Startzeit des zweiten Wertungsdurchga
+ ngs Oberstdorf ausdrücklich laut Round 2 loc der aktuellen FIS-Datenbank.
+  Geprüft 31.12.2026\; österreichische Zeit. Ende nicht bestätigt. Kein 
+ zweiter Qualifikationsdurchgang und keine geschätzte Start-/Endzeit.
+URL:https://www.fis-ski.com/DB/general/results.html?sectorcode=JP&raceid=78
+ 30
+LAST-MODIFIED:20261231T074324Z
 END:VEVENT
 BEGIN:VEVENT
 UID:976e3074ebb1060ca03177414cd4@julian-wintersport
@@ -7518,6 +7517,46 @@ DESCRIPTION:Offizielles Nachholrennen für Tremblant 05.12.2026. FIS AL1359
  eiten. Abgesagter Originaltermin bleibt mit alter UID erhalten.
 RELATED-TO:fis-AL135937@julian-wintersport
 X-JULIAN-PHASE:SECOND-RUN
+END:VEVENT
+BEGIN:VEVENT
+UID:fis-AL135967@julian-wintersport
+DTSTAMP:20261231T074324Z
+LAST-MODIFIED:20261231T074324Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Berlin:20270114T123000
+SUMMARY:Ski alpin Wengen – Super-G (Herren) – Nachholrennen Copper Moun
+ tain
+CATEGORIES:Ski alpin
+LOCATION:Wengen\, Schweiz
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-JULIAN-TIME-STATUS:OFFICIAL-SCHEDULE
+URL:https://www.lauberhorn.ch/rennen/
+DESCRIPTION:FIS AL135967 bestätigt Ersatz für Copper Mountain 28.11.2026 
+ und Startzeit 12:30 MEZ\, übereinstimmend mit aktuellem Lauberhorn-Verans
+ talterprogramm. Geprüft 31.12.2026. Abgesagter Originaltermin bleibt mit 
+ bisheriger UID erhalten. Offizielle Planzeit\, Änderungen möglich. Keine
+  bestätigte Endzeit.
+END:VEVENT
+BEGIN:VEVENT
+UID:fis-AL135968@julian-wintersport
+DTSTAMP:20261231T074324Z
+LAST-MODIFIED:20261231T074324Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Berlin:20270226T113000
+SUMMARY:Ski alpin Saalbach – Abfahrt (Herren) – Nachholrennen Gröden
+CATEGORIES:Ski alpin
+LOCATION:Saalbach\, Österreich
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-JULIAN-TIME-STATUS:OFFICIAL-SCHEDULE
+URL:https://www.saalbach.com/skiweltcup
+DESCRIPTION:FIS AL135968 bestätigt Datum und Ersatz für Gröden 19.12.202
+ 6\; aktuelles offizielles Veranstalterprogramm bestätigt 11:30 MEZ. FIS-D
+ atenbank enthält noch keine Uhrzeit\; Veranstalterzeit ausdrücklich als 
+ Quelle verwendet. Geprüft 31.12.2026. Abgesagter Originaltermin bleibt mi
+ t bisheriger UID erhalten. Offizielle Planzeit\, Änderungen möglich. Kei
+ ne bestätigte Endzeit.
 END:VEVENT
 END:VCALENDAR
 
