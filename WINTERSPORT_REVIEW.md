@@ -1,3 +1,39 @@
+# Wintersportkalender – geprüfter Stand 31.12.2026
+
+Aktuell **424 Einträge**. Alle 422 bisherigen UIDs erhalten; vier bestehende VEVENT-Blöcke gezielt aktualisiert, 418 unverändert, zwei neue bestätigte Nachholrennen ergänzt. Abo-Adresse unverändert.
+
+## Prüfung 31.12.2026
+
+- Veröffentlichte ICS, Generator und Prüfdokumentation zuerst frisch aus main gelesen. Generator wegen der dokumentierten sekundären Dubletten-/UID-Probleme nicht blind ausgeführt. Änderungen ausschließlich gegen die veröffentlichte Datei vorgenommen.
+- Alle vier offiziellen FIS-Dateien frisch abgerufen: AL/WC 87, AL/WSC 15, JP/WC 115, JP/WSC 11. Datum, Geschlecht, Disziplin, Startzeit, ausdrückliche zweite Lauf-/Durchgangszeiten und Absagehinweise geprüft. Zwei neue eindeutige alpine Wettbewerbe AL135967/AL135968, keine neue eindeutige Skisprung-Qualifikation. JP7914 bezeichnet die Tourneegesamtwertung.
+- **Wengen Herren-Super-G am 14.01.2027, 12:30 MEZ** ergänzt, UID fis-AL135967@julian-wintersport. Nachholrennen für Copper Mountain 28.11.2026 laut aktuellem FIS-Eintrag. FIS-UTC 11:30 und aktuelles Lauberhorn-Veranstalterprogramm 12:30 stimmen überein. Swiss-Ski bestätigt die Ersatzveranstaltung; seine beiläufige Nennung des ursprünglichen 29.11. ist gegenüber FIS/ursprünglichem Renntermin 28.11. nicht übernommen worden.
+- **Saalbach Herren-Abfahrt am 26.02.2027, 11:30 MEZ** ergänzt, UID fis-AL135968@julian-wintersport. Nachholrennen für Gröden 19.12.2026. FIS bestätigt Datum/Disziplin/Ersatzzuordnung, ÖSV bestätigt das Datum. Der FIS-Eintrag ist noch ohne Uhrzeit; die 11:30 stammen ausdrücklich aus dem aktuellen offiziellen Veranstalterprogramm auf saalbach.com/skiweltcup. Keine geschätzte Uhrzeit. Detail-Unterseite enthält einen Jahreszahl-Tippfehler „26.02.2026“; für das Datum sind FIS/ÖSV und die korrekt datierte Hauptseite maßgeblich.
+- Beide abgesagten Originaltermine Copper Mountain und Gröden als CANCELLED mit bisherigen UIDs erhalten; Beschreibung um das jeweils separat eingetragene Nachholrennen ergänzt. Bestehende Absagemeldungen nicht gelöscht und nicht als zusätzliche stattgefundene Rennen dargestellt.
+- Zwei nachträglich bestätigte zweite Oberstdorfer Durchgänge mit vorhandenen Kind-UIDs konkretisiert: **Damen 28.12.2026, 16:10 MEZ** (FIS JP7829), **Herren 29.12.2026, 17:50 MEZ** (FIS JP7830). Aus expliziten Round-2-Ortszeiten der FIS, keine pauschalen Intervalle und keine zweite Qualifikationsrunde. Unbestätigte Endzeiten entfernt.
+- Aktuelle Tourneedaten einschließlich der bereits eingetragenen Qualifikations-/Hauptzeiten Garmisch, Innsbruck und Bischofshofen geprüft; keine belegte weitere Änderung in den gelesenen Daten. Noch nicht veröffentlichte zweite Durchgangszeiten bleiben transparente Datumsmarker. Frühere Absagen erhalten; keine neue belegte Absage festgestellt.
+- Åre Herren-GS 13.03.2027 bleibt Quellenkonflikt: aktuelle FIS-Datenbank 09:30, aktuelle Veranstalterseite 10:00. Vorläufige 10:00/SOURCE-CONFLICT erhalten; zweiter Lauf 13:00.
+- **IBU-Detail-API erneut gesperrt: HTTP 401 Unauthorized** bei Events und allen elf Competitions-Abfragen. Keine vollständige neue Prüfung aller 70 Biathlon-Rennstartzeiten/-status behauptet. Vollständiger erfolgreicher Abgleich vom 24.12. bleibt dokumentiert.
+- Öffentliche IBU-Kalenderseite erfolgreich frisch gelesen: alle elf Veranstaltungsblöcke nach Start-/Enddatum, erstem Rennen, EventStatus und Notes unverändert gegenüber 24.12. Die vier öffentlichen Pokljuka-Rennen sind einschließlich ihrer UTC-Startzeiten und Status identisch: 02.01. Herren-Sprint 11:25 / Damen-Sprint 14:10 MEZ, 03.01. Herren-Staffel 11:35 / Damen-Staffel 14:15 MEZ. Alle Biathlon-UIDs unverändert. Die übrigen 66 Rennstartzeiten/-status heute nicht vollständig erneut aktuell prüfbar.
+- Vor Veröffentlichung geprüft: 424 eindeutige UIDs, alle 422 bisherigen erhalten; ausschließlich vier alte Blöcke geändert, 418 unverändert, zwei neue. Datumsformate, Beginn/Ende, Verknüpfungen und UTF-8-Faltung der Änderungen gültig. SEQUENCE bei allen Änderungen erhöht. Keine geschätzten Endzeiten ergänzt.
+
+Primärquellen:
+- https://www.fis-ski.com/DB/services/public/icalendar-feed-fis-events.html?seasoncode=2027&sectorcode=AL&categorycode=WC (zusätzlich AL/WSC, JP/WC, JP/WSC)
+- https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=135967
+- https://www.lauberhorn.ch/rennen/
+- https://www.swiss-ski.ch/ski-alpin/news/news/wengen-uebernimmt-den-abgesagten-super-g-von-copper-mountain
+- https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=135968
+- https://www.skiaustria.at/de/news/saalbach-uebernimmt-abgesagte-abfahrt-von-groeden
+- https://www.saalbach.com/skiweltcup
+- https://www.fis-ski.com/DB/general/results.html?sectorcode=JP&raceid=7829
+- https://www.fis-ski.com/DB/general/results.html?sectorcode=JP&raceid=7830
+- https://www.vierschanzentournee.com/en/garmisch-partenkirchen/
+- https://worldcupare.com/en/info-programme/
+- https://biathlonresults.com/modules/sportapi/api/Events?SeasonId=2627&Level=1
+- https://biathlonresults.com/modules/sportapi/api/Competitions?EventId=BT2627SWRLCP04 (alle CP01–CP10 sowie CH__ versucht)
+- https://www.biathlonworld.com/calendar
+
+---
+
 # Wintersportkalender – geprüfter Stand 24.12.2026
 
 Aktuell **422 Einträge**. Alle 420 bisherigen UIDs erhalten; elf bestehende VEVENT-Blöcke gezielt aktualisiert, 409 unverändert, zwei neue Einträge (Nachholrennen samt zweitem Lauf) ergänzt. Abo-Adresse unverändert.
